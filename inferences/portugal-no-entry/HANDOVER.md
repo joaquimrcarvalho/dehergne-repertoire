@@ -275,3 +275,25 @@ obter o ARSI **Lus. 48/49** (Zusätze), ou uma cópia, para fechar estes casos.
 - **Tarefa seguinte**: obter o ARSI **Lus. 48/49** (Zusätze, citadas por Dehergne e Wicki) para
   confirmar Arroios; rever a transcrição de `deh-manuel-de-silva` (data de entrada) e
   `deh-inacio-francisco` (nascimento posterior à entrada).
+
+### Lote seguinte (2026-11-13, manhã) — 8 casos do grupo «?» + LUS
+
+Seleccionados da lista de trabalho os casos com entrada 1711-1758 e inicial A-J (os que o
+registo impresso BNP 231 pode cobrir) e o único «sem atributo» com E. nesse intervalo.
+
+- **Resolvido**: `deh-jose-de-sousa` → **Coimbra**, 12-II-1712, confiança alta.
+  BNP 231, n.º 532 (pha doc 208, p. 16): «José de Souza | Murga (Braga) | … | Coimbra |
+  12 fev. | Schol.» no ano de 1712 (herdado do n.º 531). Dehergne dava «E. 26 févr. 1712
+  (Lus. 47, 192)» sem lugar — o registo dá o noviciado e corrige o dia.
+- **Não determinado com documentação** (ausentes do registo A-J; cotas Lus. 49/JS 134 não
+  digitalizadas; hipótese Arroios): agostinho-de-avellar (E. 7-XII-1745, JS 134); 
+  antonio-simoes-ii (E. 15-I-1746, Lus. 49,58); domingos-da-silva (E. 31-X-1734, JS 134);
+  francisco-pina (E. 30-IX-1745, Lus. 49,59); joaquim-de-azevedo (E. 15-VI-1746, Lus. 49,56v).
+- **Casos com problema de identificação** (não resolvidos de propósito):
+  `deh-jose-de-almeida-iii` — candidato no registo (n.º 830, doc 208 p. 38: Arcos, Coimbra,
+  b. 3-I-1729, noviciado Coimbra, maio 1745, «para a Prov. de Goa»), mas conflitua com
+  Dehergne («E. vers 1750 pour la mission de Chine», Lus. 49, 87/103) e com Wicki (noviço
+  de 2.º ano para a China em 1753); `deh-jose-de-lima` — dois homónimos (E. 1741 Lisboa vs
+  E. 1754 Aguiar), nenhum localizável no registo.
+- **Índice**: 136 pessoas (51 alta · 39 média · 9 baixa · 37 não determinado).
+- **Ferramenta**: `packets_build.py` passou a 136 entradas.

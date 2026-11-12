@@ -1,6 +1,6 @@
 ---
 title: Índice - Portugal no entry
-created: 2026-11-12
+created: 2026-11-13
 tags: [dehergne, jesuita-entrada, portugal, china, indice]
 source: "[[0 Portugal no entry]]"
 ---
@@ -11,17 +11,17 @@ Notas de inferência para os missionários portugueses da China cujo `jesuita-en
 
 ## Resumo
 
-- pessoas tratadas: **128**
-- lugar proposto com confiança **alta**: **50** · **média**: **39** · **baixa**: **9** · **não determinado**: **30**
+- pessoas tratadas: **136**
+- lugar proposto com confiança **alta**: **51** · **média**: **39** · **baixa**: **9** · **não determinado**: **37**
 - vinham com sugestão na tabela [[0 Portugal no entry]]: **37** (das quais **35** ficaram com lugar fundamentado)
 
 ### Lugares propostos
 
 | lugar | nº de pessoas |
 |---|---:|
-| Coimbra | 43 |
+| Coimbra | 44 |
 | Lisboa | 39 |
-| não determinado | 15 |
+| não determinado | 22 |
 | Évora | 14 |
 | «in mari» — admitido a bordo, na viagem de Portugal para a Índia | 1 |
 
@@ -79,6 +79,7 @@ Notas de inferência para os missionários portugueses da China cujo `jesuita-en
 | [[deh-gil-de-abreu]] | Gil de Abreu | 3 | Évora | **Évora (Real Colégio do Espírito Santo — noviciado)** | 1611-07-13 | alta |
 | [[deh-jeronimo-rodrigues-junior]] | Jerónimo Rodrigues, júnior | 704 | noviço em Évora em 1593 | **Évora (noviciado do Colégio de Évora)** | 1592 (c. Setembro de 1592; o catálogo de Abril de 1593 dá-lhe «7 meses» de Companhia) | alta |
 | [[deh-jose-rosado]] | José Rosado | 721 | — | **Évora (Noviciado de Évora)** | 1729-10-26 | alta |
+| [[deh-jose-de-sousa]] | José de Sousa | 808 | — | **Coimbra (Noviciado de Coimbra)** | 1712-02-12 | alta |
 | [[deh-joao-ferreira]] | João Ferreira | 304 | Coimbra em 1614 noviço | **Coimbra (Colégio de Jesus — noviciado)** | 1614 (Dehergne); o catálogo de Janeiro de 1614 atribui-lhe 19 meses de Companhia, o que aponta para entrada em meados de 1612 | alta |
 | [[deh-joao-francisco-cardoso]] | João Francisco Cardoso | 141 | — | **Lisboa (Casa de Provação / Domus Probationis)** | 22 de Dezembro de 1692 (noviço da Domus Probationis, catálogo de 1693, n.º 420) | alta |
 | [[deh-joao-lopes]] | João Lopes | 490 | — | **Lisboa (Casa de Provação — Domus Probationis Ulyssiponensis)** | 1688-03-16 | alta |
@@ -150,19 +151,26 @@ Notas de inferência para os missionários portugueses da China cujo `jesuita-en
 | [[deh-pedro-de-lis]] | Pedro de Lis | 475 | — | **Lisboa (noviciado da Companhia na corte) — inferência** | 1649-08-15 | baixa |
 | [[deh-simao-rodrigues]] | Simão Rodrigues | 719 | — | **Coimbra (noviciado) — inferência, com Lisboa e Évora como alternativas não excluídas** | 15 de Outubro de 1659 (Dehergne; compatível com o catálogo de 1665: 5-6 anos de Companhia) | baixa |
 | [[deh-agostinho-da-silva]] | Agostinho da Silva | 767 | — | **não determinado** | 1740 | nenhuma |
+| [[deh-agostinho-de-avellar]] | Agostinho de Avellar | 54 | — | **não determinado** | 17451207 | nenhuma |
 | [[deh-andre-pereira]] | André Pereira | 615 | — | **— não determinado —** | 17 de Junho de 1707 (Dehergne; catálogo de 1711: «ingressus Societ. 17 Jun. 1707») | nenhuma |
 | [[deh-antonio-saverio-falcao]] | António Saverio Falcão | 281 | — | **não determinado** | 17430710 | nenhuma |
 | [[deh-antonio-simoes-i]] | António Simões | 782 | — | **— não determinado —** | 1678 (Dehergne) | nenhuma |
+| [[deh-antonio-simoes-ii]] | António Simões | 783 | — | **não determinado** | 17460115 | nenhuma |
 | [[deh-antonio-simoes-iii]] | António Simões | 784 | — | **não determinado** | 17460615 | nenhuma |
+| [[deh-domingos-da-silva]] | Domingos da Silva | 769 | — | **não determinado** | 17341031 | nenhuma |
+| [[deh-francisco-pina]] | Francisco Pina | 637 | — | **não determinado** | 17450930 | nenhuma |
 | [[deh-francisco-pinto-ii]] | Francisco Pinto | 643 | — | **não determinado** | 17490131 | nenhuma |
 | [[deh-francisco-da-silva-iii]] | Francisco da Silva | 775 | — | **não determinado** | 17451103 | nenhuma |
 | [[deh-gregorio-seco]] | Gregório Seco | 751 | — | **não determinado** | 1740 | nenhuma |
 | [[deh-inacio-francisco]] | Inácio Francisco | 334 | — | **não determinado** | 17240824 | nenhuma |
 | [[deh-inacio-lobo]] | Inácio Lobo | 479 | ? Não é claro, provavelmente Coimbra o verdadeiro nome será [Inácio Simões](Inácio%20Simões) | **— não determinado —** | 1624 (Dehergne) — não confirmada nos catálogos; reentrada de 1635 não verificada | nenhuma |
+| [[deh-joaquim-de-azevedo]] | Joaquim de Azevedo | 59 | — | **não determinado** | 17460615 | nenhuma |
 | [[deh-jose-galvao]] | José Galvão | 348 | — | **não determinado** | 17431016 | nenhuma |
 | [[deh-jose-soares]] | José Soares | 796 | — | **— não determinado —** | Março de 1673 (Dehergne; «63 anos de Religião» em 1736 confirmam 1673) | nenhuma |
 | [[deh-jose-da-silva]] | José da Silva | 778 | — | **não determinado** | 17400225 | nenhuma |
+| [[deh-jose-de-almeida-iii]] | José de Almeida | 22 | — | **não determinado** | 1750 | nenhuma |
 | [[deh-jose-de-araujo]] | José de Araújo | 46 | — | **não determinado** | 17410327 | nenhuma |
+| [[deh-jose-de-lima]] | José de Lima | 473 | — | **não determinado** | — | nenhuma |
 | [[deh-joao-fernandes-fou]] | João Fernandes Fou | 292 | — | **— não determinado —** | indeterminada — os dados do Dehergne (n. 1640, E. 1663) pertencem a **Inácio Pereira**; o único dado seguro é a morte a 18 de Abril de 1673, a caminho da Índia | nenhuma |
 | [[deh-joao-simoes]] | João Simões | 786 | — | **— não determinado —** | 1734-05-17 (data confirmada em fonte primária e no registo da província, que no entanto o não nomeia) | nenhuma |
 | [[deh-joao-da-fonseca-ii]] | João da Fonseca | 323 | — | **não determinado** | 17480518 | nenhuma |

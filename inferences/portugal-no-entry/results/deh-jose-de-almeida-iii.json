@@ -1,0 +1,36 @@
+{
+ "id": "deh-jose-de-almeida-iii",
+ "name": "José de Almeida",
+ "lugar": "não determinado",
+ "data": "1750",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Identificação duvidosa no próprio Dehergne («si c'est bien lui»). O registo A-J tem um candidato em 1745 (n.º 830, doc 208 p. 38: José de Almeida, Arcos, Coimbra, b. 3 Jan 1729, noviciado = Coimbra, maio de 1745, «entrou para a Prov. de Goa»), mas Dehergne dá «E. vers 1750 pour la mission de Chine (Lus. 49, 87 et 103)» e Wicki fala de um noviço de 2.º ano destinado à China em 1753 — destino e ano incompatíveis. Fica «não determinado» até se fixar a identificação.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Identificação duvidosa no próprio Dehergne («si c'est bien lui»). O registo A-J tem um candidato em 1745 (n.º 830, doc 208 p. 38: José de Almeida, Arcos, Coimbra, b. 3 Jan 1729, noviciado = Coimbra, maio de 1745, «entrou para a Prov. de Goa»), mas Dehergne dá «E. vers 1750 pour la mission de Chine (Lus. 49, 87 et 103)» e Wicki fala de um noviço de 2.º ano destinado à China em 1753 — destino e ano incompatíveis. Fica «não determinado» até se fixar a identificação."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Candidato no registo A-J (doc 208 p. 38, n.º 830): Coimbra, maio de 1745, para a Prov. de Goa — mas conflitua com a data (~1750) e o destino (China) de Dehergne. A cota Lus. 49, 87/103 não está digitalizada. Resolver a identificação antes de propor lugar.",
+ "evidencias": [
+  {
+   "citacao": "BNP, Pombalina 231, n.º 830 — doc 208 p. 38: «José de Almeida (1) | Arcos (Coimbra) | Capitão Diogo de Almeida ; Brites de S. José | » | maio | Schol. | 3 jan. 1729» (noviciado herdado do n.º 829: Coimbra; nota (1) «Entraram para a Prov. de Goa»)",
+   "comando": "pha page 208 38 --edited",
+   "o_que_prova": "candidato: Coimbra, maio de 1745, para Goa",
+   "forca": "candidata"
+  },
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 22 — «N. 29 déc. 1728, Arcos… E. vers 1750 pour la mission de Chine (Lus. 49, 87 et 103)»",
+   "comando": "python3 tools/packet.py deh-jose-de-almeida-iii",
+   "o_que_prova": "data/destino segundo Dehergne, em conflito com o candidato",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

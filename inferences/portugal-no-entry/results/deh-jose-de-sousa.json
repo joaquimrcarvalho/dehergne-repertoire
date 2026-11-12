@@ -1,0 +1,36 @@
+{
+ "id": "deh-jose-de-sousa",
+ "name": "José de Sousa",
+ "lugar": "Coimbra (Noviciado de Coimbra)",
+ "data": "1712-02-12",
+ "confianca": "alta",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Entrou no Noviciado de Coimbra a 12 de Fevereiro de 1712 (registo dos entrantes da província, BNP Pombalina 231, ed. impressa, n.º 532); natural de Murga/Múrcia, diocese de Braga. Dehergne dava «E. 26 févr. 1712 (Lus. 47, 192)» sem lugar — o registo esclarece o noviciado e corrige o dia (12, não 26).",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "O registo dos entrantes da província (BNP, Pombalina 231; edição impressa de 1911, pha doc 208, p. 16, n.º 532) regista «José de Souza | Murga (Braga) | … | Coimbra | 12 fev. | Schol.», no ano de 1712 (ano herdado do n.º 531). A identificação é segura pela naturalidade (diocese de Braga), ano e mês de entrada; o dia difere do de Dehergne (26 de Fevereiro)."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "",
+ "evidencias": [
+  {
+   "citacao": "BNP, Pombalina 231, «Catalogo dos Sogeitos… 1711-1758», n.º 532 — ed. impressa (ARSI 1911), pha doc 208, p. 16: «José de Souza | Murga (Braga) | João Baptista de Menezes ; D. J.ª de Moraes Pimentel | Coimbra | 12 fev. | Schol.» (ano 1712, herdado do n.º 531)",
+   "comando": "pha page 208 16 --edited",
+   "o_que_prova": "noviciado de Coimbra e data de entrada em Fevereiro de 1712",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 808 — «N. Murcia, d. de Braga 1696 -E. 26 févr. 1712 (Lus. 47, 192)»",
+   "comando": "python3 tools/packet.py deh-jose-de-sousa",
+   "o_que_prova": "data de entrada segundo Dehergne, sem lugar",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

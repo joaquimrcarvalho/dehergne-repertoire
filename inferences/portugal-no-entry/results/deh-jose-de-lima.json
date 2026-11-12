@@ -1,0 +1,36 @@
+{
+ "id": "deh-jose-de-lima",
+ "name": "José de Lima",
+ "lugar": "não determinado",
+ "data": "",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Homonímia não resolvida no próprio Dehergne: um José de Lima n. 29-3-1732 em Lisboa, «E. 1 ou 10 abril 1741 (Lus. 41, 98)»; outro n. 15-11-1739 em Aguiar, «E. 24 nov. 1754». O nosso embarcou para a China entre 1755 e 1758. Nenhum dos dois aparece no registo dos entrantes A-J (não há «José de Lima» simples; só José de Lima Coelho, de 1717?).",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Homonímia não resolvida no próprio Dehergne: um José de Lima n. 29-3-1732 em Lisboa, «E. 1 ou 10 abril 1741 (Lus. 41, 98)»; outro n. 15-11-1739 em Aguiar, «E. 24 nov. 1754». O nosso embarcou para a China entre 1755 e 1758. Nenhum dos dois aparece no registo dos entrantes A-J (não há «José de Lima» simples; só José de Lima Coelho, de 1717?)."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Homonímia em Dehergne (dois candidatos, entradas 1741 e 1754; Lus. 41 não digitalizado — e Lus. 41 é o catálogo da Assistência de 1768, não o registo de noviciados). Ausente do registo A-J. Fixar primeiro qual dos dois é o embarcado.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 473 — dois homónimos: «E. 1 ou 10 avril 1741 (Lus. 41, 98)» e «E. 24 nov. 1754»",
+   "comando": "python3 tools/packet.py deh-jose-de-lima",
+   "o_que_prova": "homonímia e datas possíveis",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "Ausente do registo dos entrantes A-J (BNP Pombalina 231, pha docs 157/208) — procura por todas as grafias do nome.",
+   "comando": "pha page 157 2-28 --edited; pha page 208 1-46 --edited",
+   "o_que_prova": "ausência do registo dos noviciados regulares",
+   "forca": "contrária"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

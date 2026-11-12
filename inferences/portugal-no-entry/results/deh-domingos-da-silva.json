@@ -1,0 +1,42 @@
+{
+ "id": "deh-domingos-da-silva",
+ "name": "Domingos da Silva",
+ "lugar": "não determinado",
+ "data": "17341031",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Dehergne: «E. 31 oct. 1734 (JS 134, 438v)», com o catálogo da China como fonte, não o registo dos noviciados. Ausente do registo A-J (o Domingos da Silva de 1739 é outro, de Coimbra). Entrada de 1734: Arroios (existente desde 1705) é possível; JS 134 não digitalizado.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Dehergne: «E. 31 oct. 1734 (JS 134, 438v)», com o catálogo da China como fonte, não o registo dos noviciados. Ausente do registo A-J (o Domingos da Silva de 1739 é outro, de Coimbra). Entrada de 1734: Arroios (existente desde 1705) é possível; JS 134 não digitalizado."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Ausente do registo dos entrantes A-J: o único Domingos da Silva é o n.º 317 (1739, Coimbra, natural de S. Martinho de Oumel). Dehergne cita JS 134, 438v (Japonica-Sinica, não digitalizada). Hipótese: Arroios.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 769 — «E. 31 oct. 1734 (JS 134, 438v)»",
+   "comando": "python3 tools/packet.py deh-domingos-da-silva",
+   "o_que_prova": "data de entrada segundo Dehergne",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "Ausente do registo dos entrantes A-J (BNP Pombalina 231, pha docs 157/208) — procura por todas as grafias do nome.",
+   "comando": "pha page 157 2-28 --edited; pha page 208 1-46 --edited",
+   "o_que_prova": "ausência do registo dos noviciados regulares",
+   "forca": "contrária"
+  },
+  {
+   "citacao": "Noviciado de Arroios (Lisboa), para as missões, fundado em 1705; em 1749 tinha 23 noviços (doc 129 p. 86 e pp. 92-93; doc 64 pp. 32-36). O registo dos entrantes regista «Arroios» como noviciado em dois assentos (doc 208 p. 10 n.º 458; p. 32 n.º 750), pelo que a ausência é significativa mas não conclusiva.",
+   "comando": "pha page 129 86 --edited; pha page 64 34 --edited",
+   "o_que_prova": "existência e âmbito do noviciado de Arroios",
+   "forca": "contexto"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

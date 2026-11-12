@@ -20268,5 +20268,758 @@
    }
   ],
   "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-joao-da-fonseca-ii.md"
+ },
+ "deh-agostinho-de-avellar": {
+  "pid": "deh-agostinho-de-avellar",
+  "name": "Agostinho de Avellar",
+  "sex": "m",
+  "source": "dehergne-a",
+  "inside": "dehergne-notices-a",
+  "line": 1499,
+  "groupname": "n",
+  "current_jesuita_entrada": [
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "17451207",
+    "obs": ""
+   }
+  ],
+  "dehergne_no": "54",
+  "dehergne_text": "Avellar, Agostinho de (port.) P. 54 Ting (lettre de Lamathe, 28 déc. 1783). N. 8 août 1725, Lisbonne -E. 7 déc. 1745 (JS 134, 443). On le trouve au catalogue de la vice-province de Chine de 1752., missionnaire au Hunan (Hou-nan) en 1761 (SOCP 55, f° 77 et 355., à « U Cham fu » (Wuchang) en 1767 (Hisp. 34 II, 476). P. il est dit déjà prêtre en 1752, quand il entre en seconde année de théologie à Goa (Goa 27, 168v et 169v). M. 1788 au Hukwang (lettre du P. Ant. de Gouvea, 8 nov. 1788). Pf. 879.",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Padre",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nome-chines",
+    "v": "Ting",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q597",
+    "d": "17250808",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Lisboa",
+    "d": "17250808",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "17451207",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q1171",
+    "d": "17520000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Goa",
+    "d": "17520000",
+    "obs": ""
+   },
+   {
+    "t": "tarefa",
+    "v": "Estuda Teologia - 2º ano",
+    "d": "17520000",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q148",
+    "d": "17520000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "China",
+    "d": "17520000",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q45761",
+    "d": "17610000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Hunan",
+    "d": "17610000",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q1014420",
+    "d": "17670000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Wuchang",
+    "d": "17670000",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-ordenacao-padre",
+    "v": "?",
+    "d": "17520000",
+    "obs": ""
+   },
+   {
+    "t": "morte@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q2235155",
+    "d": "17880000",
+    "obs": ""
+   },
+   {
+    "t": "morte",
+    "v": "Hukwang",
+    "d": "17880000",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "54",
+    "d": "0",
+    "obs": "Avellar, Agostinho de (port.) P. 54 Ting (lettre de Lamathe, 28 déc. 1783). N. 8 août 1725, Lisbonne -E. 7 déc. 1745 (JS 134, 443). On le trouve au catalogue de la vice-province de Chine de 1752., missionnaire au Hunan (Hou-nan) en 1761 (SOCP 55, f° 77 et 355., à « U Cham fu » (Wuchang) en 1767 (Hisp. 34 II, 476). P. il est dit déjà prêtre en 1752, quand il entre en seconde année de théologie à Goa (Goa 27, 168v et 169v). M. 1788 au Hukwang (lettre du P. Ant. de Gouvea, 8 nov. 1788). Pf. 879."
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-agostinho-de-avellar.md"
+ },
+ "deh-antonio-simoes-ii": {
+  "pid": "deh-antonio-simoes-ii",
+  "name": "António Simões",
+  "sex": "m",
+  "source": "dehergne-s",
+  "inside": "dehergne-notices-s",
+  "line": 1503,
+  "groupname": "n",
+  "current_jesuita_entrada": [
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "17460115",
+    "obs": ""
+   }
+  ],
+  "dehergne_no": "783",
+  "dehergne_text": "Simôes, Antonio (port.) (II) scol. 783 N. Vouzela, d. « Visensis », de Viseu, 16 janv. 1728 -E. 15 janv. 1746 pour la Chine (Lus. 49, 58). Il n'est pas au catal. de Chine de 1751 (JS 134, 438), ni à celui du Portugal de 1754 (Lus. 49, 120). Et est distinct d'un homonyme N. à Godelim, 1712, E. 30 juill. 1730.",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Escolástico",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q1012714",
+    "d": "17280116",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Vouzela, diocese de Viseu",
+    "d": "17280116",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "17460115",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "783",
+    "d": "0",
+    "obs": "Simôes, Antonio (port.) (II) scol. 783 N. Vouzela, d. « Visensis », de Viseu, 16 janv. 1728 -E. 15 janv. 1746 pour la Chine (Lus. 49, 58). Il n'est pas au catal. de Chine de 1751 (JS 134, 438), ni à celui du Portugal de 1754 (Lus. 49, 120). Et est distinct d'un homonyme N. à Godelim, 1712, E. 30 juill. 1730."
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-antonio-simoes-ii.md"
+ },
+ "deh-domingos-da-silva": {
+  "pid": "deh-domingos-da-silva",
+  "name": "Domingos da Silva",
+  "sex": "m",
+  "source": "dehergne-s",
+  "inside": "dehergne-notices-s",
+  "line": 1165,
+  "groupname": "n",
+  "current_jesuita_entrada": [
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "17341031",
+    "obs": ""
+   }
+  ],
+  "dehergne_no": "769",
+  "dehergne_text": "Silva, Domingos da (port.) P. 769 Lin (M 443, 678) N. Braga, 13 oct. 1717 -E. 31 oct. 1734 (JS 134, 438v). Arr. 1743, Hou-pei (Krahl, p. 17)., 1745, Hou-nan (M 443, 187)., le catàl. 1751 le dit retourné à Goa rétablir sa santé (JS 134, 438v)., le catàl. Goa 1752 le met curé de Salsette et le dit de la vice-province de Chine (Goa 27, 169). Inconnu de Pf.., de W., de HS 53a., des catal. Lus. 1737, Goa 1735.",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Padre",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nome-chines",
+    "v": "Lin",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q83247",
+    "d": "17171013",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Braga",
+    "d": "17171013",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "17341031",
+    "obs": ""
+   },
+   {
+    "t": "chegada@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q46862",
+    "d": "17430000",
+    "obs": ""
+   },
+   {
+    "t": "chegada",
+    "v": "Hou-pei",
+    "d": "1743",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q45761",
+    "d": "17450000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Hou-nan",
+    "d": "1745",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q1171",
+    "d": "17510000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Goa",
+    "d": "1751",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q256847",
+    "d": "17520000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Salcete, Índia",
+    "d": "1752",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "769",
+    "d": "0",
+    "obs": "Silva, Domingos da (port.) P. 769 Lin (M 443, 678) N. Braga, 13 oct. 1717 -E. 31 oct. 1734 (JS 134, 438v). Arr. 1743, Hou-pei (Krahl, p. 17)., 1745, Hou-nan (M 443, 187)., le catàl. 1751 le dit retourné à Goa rétablir sa santé (JS 134, 438v)., le catàl. Goa 1752 le met curé de Salsette et le dit de la vice-province de Chine (Goa 27, 169). Inconnu de Pf.., de W., de HS 53a., des catal. Lus. 1737, Goa 1735."
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-domingos-da-silva.md"
+ },
+ "deh-francisco-pina": {
+  "pid": "deh-francisco-pina",
+  "name": "Francisco Pina",
+  "sex": "m",
+  "source": "dehergne-p",
+  "inside": "dehergne-notices-p",
+  "line": 1246,
+  "groupname": "n",
+  "current_jesuita_entrada": [
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "17450930",
+    "obs": ""
+   }
+  ],
+  "dehergne_no": "637",
+  "dehergne_text": "Pina, Francisco de (port.) 637 N. à Evora, 18 déc. 1730 -E. 30 sept. 1745 pour le Japon (Lus. 49, 59)., mais en 1754, quand il entre en seconde année de théologie à Evora, il est marqué « miss[ionnarius] Sinensis » (Lus. 49, 109). Distinct, par conséquent, des homonymes, partis aux Indes orientales, l'un d'Aviz (Portalegre) N. 1520 et M. en 1581 (Goa 47, 245) et l'autre M. en 1625, ce dernier ayant composé un écrit sur les termes chinois (Sommervogel, VI col. 762).",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Padre",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q179948",
+    "d": "17301218",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Évora",
+    "d": "17301218",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "17450930",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q179948",
+    "d": "17540000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Évora",
+    "d": "17540000",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "637",
+    "d": "0",
+    "obs": "Pina, Francisco de (port.) 637 N. à Evora, 18 déc. 1730 -E. 30 sept. 1745 pour le Japon (Lus. 49, 59)., mais en 1754, quand il entre en seconde année de théologie à Evora, il est marqué « miss[ionnarius] Sinensis » (Lus. 49, 109). Distinct, par conséquent, des homonymes, partis aux Indes orientales, l'un d'Aviz (Portalegre) N. 1520 et M. en 1581 (Goa 47, 245) et l'autre M. en 1625, ce dernier ayant composé un écrit sur les termes chinois (Sommervogel, VI col. 762)."
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-francisco-pina.md"
+ },
+ "deh-joaquim-de-azevedo": {
+  "pid": "deh-joaquim-de-azevedo",
+  "name": "Joaquim de Azevedo",
+  "sex": "m",
+  "source": "dehergne-a",
+  "inside": "dehergne-notices-a",
+  "line": 1609,
+  "groupname": "n",
+  "current_jesuita_entrada": [
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "17460615",
+    "obs": ""
+   }
+  ],
+  "dehergne_no": "59",
+  "dehergne_text": "\"\"\"\n            Azevedo, Joaquim de (port.) fr.? 59\n            N. 22 sept. 1730, Coïmbre\n            - E. pour la mission de Chine, 15 juin 1746, (Lus. 49, 56v).,\n            - destiné à la Chine en 1747 (W, p. 425).\n            - Il n'est plus au catalogue de 1754.\"\"\"",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Frade",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q45412",
+    "d": "17300922",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Coimbra",
+    "d": "17300922",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "17460615",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-tarefa",
+    "v": "Destinado à China",
+    "d": "17470000",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "59",
+    "d": "0",
+    "obs": "\"\"\"\n            Azevedo, Joaquim de (port.) fr.? 59\n            N. 22 sept. 1730, Coïmbre\n            - E. pour la mission de Chine, 15 juin 1746, (Lus. 49, 56v).,\n            - destiné à la Chine en 1747 (W, p. 425).\n            - Il n'est plus au catalogue de 1754.\"\"\""
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-joaquim-de-azevedo.md"
+ },
+ "deh-jose-de-almeida-iii": {
+  "pid": "deh-jose-de-almeida-iii",
+  "name": "José de Almeida",
+  "sex": "m",
+  "source": "dehergne-a",
+  "inside": "dehergne-notices-a",
+  "line": 626,
+  "groupname": "n",
+  "current_jesuita_entrada": [
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "1750",
+    "obs": ""
+   }
+  ],
+  "dehergne_no": "22",
+  "dehergne_text": "Almeida (Almeyda), José de (port.) (III) P. 22 N. 29 déc. 1728, Arcos, d. de Coïmbre (si c'est bien lui). E. vers 1750 pour la mission de Chine (Lus. 49, 87 et 103). W p. 427 cite un Joseph de Almeida, novice de seconde année destiné à la Chine en 1753. Nous ignorons s'il est arrivé en Chine et ce qu'il y a fait. V. d'un P. J. de Almeida",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Padre",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nome",
+    "v": "José de Almeyda",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q1910956",
+    "d": "17281229",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Arcos, diocese de Coimbra",
+    "d": "17281229",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "1750",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos",
+    "v": "4V",
+    "d": "17630202",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos-local@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q220",
+    "d": "17630202",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos-local",
+    "v": "Roma (in sacristia collegii Anglicani)",
+    "d": "17630202",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "22",
+    "d": "0",
+    "obs": "Almeida (Almeyda), José de (port.) (III) P. 22 N. 29 déc. 1728, Arcos, d. de Coïmbre (si c'est bien lui). E. vers 1750 pour la mission de Chine (Lus. 49, 87 et 103). W p. 427 cite un Joseph de Almeida, novice de seconde année destiné à la Chine en 1753. Nous ignorons s'il est arrivé en Chine et ce qu'il y a fait. V. d'un P. J. de Almeida"
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-jose-de-almeida-iii.md"
+ },
+ "deh-jose-de-lima": {
+  "pid": "deh-jose-de-lima",
+  "name": "José de Lima",
+  "sex": "m",
+  "source": "dehergne-l",
+  "inside": "dehergne-notices-l",
+  "line": 1197,
+  "groupname": "n",
+  "current_jesuita_entrada": [],
+  "dehergne_no": "473",
+  "dehergne_text": "\"\"\"\n            Lima, José de (port.) P. 473\n            Emb. pour la Chine v. 1755-1758 (W 2103),\n               attaché à la vice-province de Chine.\n            Nous connaissons deux Pères de ce nom,\n            l'un né le 29 mars 1732 à Lisbonne,\n               E. 1 ou 10 avril 1741 (Lus. 41, 98)\n            et l'autre N. 15 nov. 1739 à Aguiar,\n               E. 24 nov. 1754, P. vers 1756.\n            L'un de ces deux était (en 1767?) en Italie,\n               ancien missionnaire de Chine (Lus. 49, 106v).\n            Il redemande la Chine en tant qu'astronome (Krahl, 132).\n            \"\"\"",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Padre",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "embarque",
+    "v": "[Para a China]",
+    "d": ">1755:<1758",
+    "obs": ""
+   },
+   {
+    "t": "wicky",
+    "v": "2103",
+    "d": ">1755:<1758",
+    "obs": ""
+   },
+   {
+    "t": "wicky-viagem",
+    "v": "?",
+    "d": "17561231",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "473",
+    "d": "0",
+    "obs": "\"\"\"\n            Lima, José de (port.) P. 473\n            Emb. pour la Chine v. 1755-1758 (W 2103),\n               attaché à la vice-province de Chine.\n            Nous connaissons deux Pères de ce nom,\n            l'un né le 29 mars 1732 à Lisbonne,\n               E. 1 ou 10 avril 1741 (Lus. 41, 98)\n            et l'autre N. 15 nov. 1739 à Aguiar,\n               E. 24 nov. 1754, P. vers 1756.\n            L'un de ces deux était (en 1767?) en Italie,\n               ancien missionnaire de Chine (Lus. 49, 106v).\n            Il redemande la Chine en tant qu'astronome (Krahl, 132).\n            \"\"\""
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "[Para a China] — >1755:<1758",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-jose-de-lima.md"
+ },
+ "deh-jose-de-sousa": {
+  "pid": "deh-jose-de-sousa",
+  "name": "José de Sousa",
+  "sex": "m",
+  "source": "dehergne-s",
+  "inside": "dehergne-notices-s",
+  "line": 2116,
+  "groupname": "n",
+  "current_jesuita_entrada": [
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "17120226",
+    "obs": ""
+   }
+  ],
+  "dehergne_no": "808",
+  "dehergne_text": "Sousa, José de (port.) P. 808 Lin (M 443, 677)., B. Evora Cod. CXVI-2-6 n* 4). N. Murcia, d. de Braga 1696 -E. 26 févr. 1712 (Lus. 47, 192). Arr. en Chine en 1726 (M 443, 677). V. Macao, 18 janv. 1733, pr. (Lus. 15, 146). M. 13 sept. 1733 en Cochinchine, mais marqué de la vice-province de Chine (HS 52, 144., 53a, 6).",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Padre",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nome-chines",
+    "v": "Lin",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Múrcia, diocese de Braga",
+    "d": "1696",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "17120226",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q148",
+    "d": "17260000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "China",
+    "d": "1726",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos",
+    "v": "4V",
+    "d": "17330118",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos-local@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q14773",
+    "d": "17330118",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos-local",
+    "v": "Macau",
+    "d": "17330118",
+    "obs": ""
+   },
+   {
+    "t": "morte@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q505503",
+    "d": "17330913",
+    "obs": ""
+   },
+   {
+    "t": "morte",
+    "v": "Cochinchina",
+    "d": "17330913",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "808",
+    "d": "0",
+    "obs": "Sousa, José de (port.) P. 808 Lin (M 443, 677)., B. Evora Cod. CXVI-2-6 n* 4). N. Murcia, d. de Braga 1696 -E. 26 févr. 1712 (Lus. 47, 192). Arr. en Chine en 1726 (M 443, 677). V. Macao, 18 janv. 1733, pr. (Lus. 15, 146). M. 13 sept. 1733 en Cochinchine, mais marqué de la vice-province de Chine (HS 52, 144., 53a, 6)."
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-jose-de-sousa.md"
  }
 }

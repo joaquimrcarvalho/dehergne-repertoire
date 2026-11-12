@@ -1,0 +1,42 @@
+{
+ "id": "deh-francisco-pina",
+ "name": "Francisco Pina",
+ "lugar": "não determinado",
+ "data": "17450930",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Dehergne: «E. 30 sept. 1745 pour le Japon (Lus. 49, 59)». Ausente do registo dos entrantes A-J (nem Pina nem Pinta com esse perfil). Entrada missionária de 1745: compatível com Arroios; Lus. 49 não digitalizado.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Dehergne: «E. 30 sept. 1745 pour le Japon (Lus. 49, 59)». Ausente do registo dos entrantes A-J (nem Pina nem Pinta com esse perfil). Entrada missionária de 1745: compatível com Arroios; Lus. 49 não digitalizado."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Ausente do registo dos entrantes A-J. A cota de Dehergne é Lus. 49, 59 — volume não digitalizado. Hipótese: noviciado de Arroios.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 637 — «E. 30 sept. 1745 pour le Japon (Lus. 49, 59)»",
+   "comando": "python3 tools/packet.py deh-francisco-pina",
+   "o_que_prova": "data e destino missionário",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "Ausente do registo dos entrantes A-J (BNP Pombalina 231, pha docs 157/208) — procura por todas as grafias do nome.",
+   "comando": "pha page 157 2-28 --edited; pha page 208 1-46 --edited",
+   "o_que_prova": "ausência do registo dos noviciados regulares",
+   "forca": "contrária"
+  },
+  {
+   "citacao": "Noviciado de Arroios (Lisboa), para as missões, fundado em 1705; em 1749 tinha 23 noviços (doc 129 p. 86 e pp. 92-93; doc 64 pp. 32-36). O registo dos entrantes regista «Arroios» como noviciado em dois assentos (doc 208 p. 10 n.º 458; p. 32 n.º 750), pelo que a ausência é significativa mas não conclusiva.",
+   "comando": "pha page 129 86 --edited; pha page 64 34 --edited",
+   "o_que_prova": "existência e âmbito do noviciado de Arroios",
+   "forca": "contexto"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}
