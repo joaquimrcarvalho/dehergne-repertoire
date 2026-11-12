@@ -337,3 +337,31 @@ entry_date: "1 de Março de 1710 (Dehergne; catálogo de 1711: «ingressus Socie
 ```
 
 Regra para quando escreveres front matter à mão numa ficha: **valores com `:` vão entre aspas**, senão o YAML (e o Obsidian) corta o valor no primeiro `:`. O mesmo vale para valores que comecem por `-`, `?`, `#`, `[`, `{`, ou que tenham espaços no início/fim.
+
+## 4 ter. A lista «sem lugar na BD» (nota de trabalho actual)
+
+A nota `Portugal no entry - sem lugar na BD` (vault, `04 Biographies/dehergne/portugal_noentry/`)
+é, desde 2026-11-12, a **lista de trabalho do projecto** — cobre **todos** os jesuítas
+portugueses com `jesuita-entrada` = `?` ou **sem** esse atributo (a antiga
+`[[0 Portugal no entry]]` só tinha os missionários da China com registo de embarque).
+
+É regenerada a partir da BD com:
+
+```bash
+python3 tools/sem_lugar.py            # reescreve a nota no vault
+python3 tools/sem_lugar.py --check    # mostra o diff, sem escrever
+python3 tools/sem_lugar.py --out /tmp/x.md   # escreve noutro sítio
+```
+
+- BD: `$DEHERGNE_DB`, senão a `*.sqlite` mais recente em `<repo>/database/sqlite/`
+  (aberta em modo só-leitura).
+- Pessoas já presentes na tabela antiga ficam marcadas **✓** e a célula `nome`
+  copia a célula `name` da tabela antiga — mantém o link para a nota de análise
+  em `portugal_noentry/`, o lugar proposto com a bandeira de confiança e o
+  «see also: 📝» para a nota de pesquisa. Quem não está na tabela antiga fica com
+  **✓ vazio** (ex.: `deh-francisco-cabral`, que a tabela antiga nunca teve).
+- Ordem: secção «Com valor `?`» por `(nome, data de entrada)`; secção «Sem atributo
+  `jesuita-entrada`» por nome. Linhas por **atributo de entrada** (uma pessoa com
+  duas entradas `?` aparece duas vezes: Bento de Góis, Inácio Lobo, Luís Pinheiro).
+- Limitações conhecidas: os links de índice dos resumos de tipo com `)` no valor
+  continuam partidos (problema do gerador de markdown, não desta lista).
