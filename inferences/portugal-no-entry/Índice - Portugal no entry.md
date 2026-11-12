@@ -12,16 +12,16 @@ Notas de inferência para os missionários portugueses da China cujo `jesuita-en
 ## Resumo
 
 - pessoas tratadas: **128**
-- lugar proposto com confiança **alta**: **49** · **média**: **39** · **baixa**: **9** · **não determinado**: **31**
+- lugar proposto com confiança **alta**: **50** · **média**: **39** · **baixa**: **9** · **não determinado**: **30**
 - vinham com sugestão na tabela [[0 Portugal no entry]]: **37** (das quais **35** ficaram com lugar fundamentado)
 
 ### Lugares propostos
 
 | lugar | nº de pessoas |
 |---|---:|
-| Coimbra | 42 |
+| Coimbra | 43 |
 | Lisboa | 39 |
-| não determinado | 16 |
+| não determinado | 15 |
 | Évora | 14 |
 | «in mari» — admitido a bordo, na viagem de Portugal para a Índia | 1 |
 
@@ -90,6 +90,7 @@ Notas de inferência para os missionários portugueses da China cujo `jesuita-en
 | [[deh-manuel-de-carvalho-i]] | Manuel Carvalho | 148 | — | **Lisboa (Casa de Provação do Monte Olivete)** | 1647 (Dehergne, a partir do catálogo do Japão de 1659); o catálogo de 1649 dá-lhe «Societ. Mens. 11» ⇒ entrada em 1648 (registam-se as duas versões) | alta |
 | [[deh-manuel-pinto-iii]] | Manuel Pinto | 647 | — | **Coimbra (noviciado do Colégio de Coimbra)** | 1704-12-30 | alta |
 | [[deh-manuel-viegas]] | Manuel Viegas | 885 | — | **Évora (Noviciado de Évora)** | 1729-07-31 | alta |
+| [[deh-manuel-da-motta]] | Manuel da Motta | 575 | — | **Coimbra (Noviciado de Coimbra)** | 1736-05-19 | alta |
 | [[deh-manuel-de-azevedo]] | Manuel de Azevedo | 60 | em Évora 1611 | **Lisboa (Casa de Provação — noviciado)** | 1597-05-10 | alta |
 | [[deh-manuel-de-carvalho]] | Manuel de Carvalho | 150 | — | **Coimbra (Noviciado de Coimbra)** | 1724-04-02 | alta |
 | [[deh-martim-correa]] | Martim Correa | 197 | — | **Lisboa (Noviciado de Lisboa)** | 1720-08-15 | alta |
@@ -174,7 +175,6 @@ Notas de inferência para os missionários portugueses da China cujo `jesuita-en
 | [[deh-manuel-pinto-ii]] | Manuel Pinto | 646 | — | **— não determinado —** | inconsistente (Dehergne: E. 14 de Março de 1652 «Lus. 46, 322» — mas essa cota é do catálogo de 1696) | nenhuma |
 | [[deh-manuel-ribeiro-junior]] | Manuel Ribeiro, junior | 680 | — | **— não determinado —** | — | nenhuma |
 | [[deh-manuel-teles]] | Manuel Teles | 838 | — | **— não determinado —** | — | nenhuma |
-| [[deh-manuel-da-motta]] | Manuel da Motta | 575 | — | **não determinado** | 17360519 | nenhuma |
 | [[deh-manuel-de-silva]] | Manuel de Silva | 771 | — | **não determinado** | 17470406 | nenhuma |
 | [[deh-simao-pinto]] | Simão Pinto | 648 | — | **— não determinado —** | 1675 (Dehergne; confirmado pelo «fuit 3» do catálogo de 1678) | nenhuma |
 | [[deh-teotonio-leitao]] | Teotónio Leitão | 462 | — | **— não determinado —** | — | nenhuma |

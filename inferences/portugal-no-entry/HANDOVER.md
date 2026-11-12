@@ -210,3 +210,68 @@ na edição impressa com coluna NOVICIADO — pha **doc 157** (1910, n.os 1-351,
 - Seguir por: (1) descarregar do BNP 231 os fólios das secções M/L/T e ler os 5 assentos;
   (2) procurar Lus. 48/49 (ou outra cópia) para confirmar Arroios nos 10 casos; (3) abrir
   o manuscrito BNP para os A-J ausentes, para excluir lacunas de transcrição.
+
+### Actualização 2026-11-13 (madrugada, 2.ª parte) — BNP 231 e Arroios
+
+**Resolvido:** `deh-manuel-da-motta` → **Coimbra**, 19-V-1736, confiança alta. Manuscrito
+BNP 231, **f. 136r** (imagem `hires_000279.jpg`): «Manoel de Motta alim M.el de Sylva
+Motta n.º de Braga … entrou em Coimbra p.º Estud.ª desta Prov.ª aos 19 de Maio de 1736».
+
+**Secções do manuscrito lidas** (imagens em `results/_scratch/bnp47525/`):
+- **L** (imagens 243–251, ff. 149–150): lida integralmente; **não há entrada em 1746**
+  (salta de 16-I-1745 para 31-VII-1747). O único «Luiz Duarte» é outro (b. 1740,
+  Lisboa, entrou em Évora 1757). `deh-luis-duarte` fica «não determinado».
+- **M** (imagens 265–291, ff. 129–141): `deh-manuel-da-motta` resolvido acima;
+  `deh-manuel-de-silva` (1747) **não encontrado** — há uma entrada fortemente
+  cancelada em f. 138v-139r (imagem 284), ilegível; notar que o .cli tem 17470406
+  mas o `obs` da mesma linha diz «E. 6 août 1747 (Lus. 48, 364)»; `deh-manuel-gomes-formao`
+  (13-II-1734) **não encontrado** no bloco de 1734 (f. 135v).
+- **T**: o bloco não está nas imagens 435–465 (esse trecho é sobretudo folhas em branco,
+  pp. 205–232; a secção V começa em p. 233 e X termina em p. 239). Descarregadas as
+  imagens 395–434 (pp. ~165–204) para localizar o bloco Tomé/Tomás.
+- **V** (imagens 463–464, pp. 233–234) e **X** (imagem 483, p. 239) lidos para
+  calibração; o registo termina em X.
+
+**Arroios — o que o pha diz (e não diz):**
+- **Não há listas nominais de noviços de Arroios no arquivo.**
+- Notas-memória do pha: `noviciados-da-provincia-portuguesa.md` (dois noviciados
+  separados em Lisboa — Monte Olivete, o da Província, e **Arroios, para as missões,
+  fundado em 1705**; em **1749: 23 noviços em Arroios**; fontes doc 64 pp. 32-36 e
+  doc 129 pp. 86, 92-93); `novicos-de-coimbra.md` (lista de Coimbra, só até ~1719).
+- Descrições: **doc 16** (Franco, *Synopsis Annalium*, p. 16) — «Domus tironum
+  Ulysipone pro missionibus Indicis ad fontem Arroyum», fundação 1705, casa quase
+  concluída em 1721; **doc 64** p. 32 — os dois noviciados de Lisboa.
+- O **próprio registo BNP 231 regista «Arroios» como noviciado** em pelo menos dois
+  assentos da edição impressa: **doc 208 p. 10, n.º 458** (Francisco da Cunha) e
+  **doc 208 p. 32, n.º 750** (José Lourenço). Logo o registo não exclui
+  sistematicamente os noviços de Arroios; a ausência dos nossos nomes é significativa,
+  mas **não conclusiva**.
+- **Wicki (doc 66)**: não menciona «Arroios» (procura no texto completo sem resultados),
+  mas as suas entradas remetem para **«Zus. 48, …»** — as *Zusätze* do ARSI **Lus. 48**,
+  exactamente os volumes citados por Dehergne e **não digitalizados** no SSD.
+  É aí que se confirmaria Arroios (ou outra casa).
+
+**Consequência:** os 10 casos A-J sem assento no registo ficam «não determinado» com a
+hipótese **Arroios (Lisboa)** documentada (fundação 1705, 23 noviços em 1749, registo
+que inclui Arroios duas vezes, Zusätze do Lus. 48 em Wicki). Próximo passo obrigatório:
+obter o ARSI **Lus. 48/49** (Zusätze), ou uma cópia, para fechar estes casos.
+
+### Actualização 2026-11-13 (madrugada, 3.ª parte) — fecho do piloto
+
+- **Tomé da Silva**: bloco **T** do BNP 231 lido integralmente (f. 214-215; imagens 433-435).
+  Os assentos Tomé/Tomás/Thomé vão de 1711 a **1755** e **não há nenhum de 1746** (o último é
+  Thomaz da Fonseca, nascido em 1739, entrado em 1755). Confirmada a ausência → «não determinado»,
+  com a hipótese Arroios (como os restantes).
+- **Manuel de Silva**: ausente do bloco de 1747 da secção M; há uma entrada fortemente cancelada
+  em f. 138v-139r. O `.cli` tem 17470406 mas o `obs` diz «E. 6 août 1747 (Lus. 48, 364)» —
+  incoerência a rever na transcrição.
+- **Secção L**: lida (imagens 243-251); não há entrada em 1746 — salta de 16-I-1745 para
+  31-VII-1747. Único «Luiz Duarte» do volume é outro (b. 1740, Lisboa, entrou em Évora em 1757).
+- **Contagem final do Índice** (128 pessoas): **50 alta · 39 média · 9 baixa · 30 não determinado**
+  (o `deh-manuel-da-motta` passou a alta: Coimbra, 19-V-1736).
+- **Estado do piloto**: 18 casos — 3 resolvidos com alta (Fernando Pereira Coimbra 1721;
+  José Rosado Évora 1729; Manuel da Motta Coimbra 1736), 15 «não determinado» com evidência
+  negativa documentada e a hipótese Arroios para os missionários de 1705+.
+- **Tarefa seguinte**: obter o ARSI **Lus. 48/49** (Zusätze, citadas por Dehergne e Wicki) para
+  confirmar Arroios; rever a transcrição de `deh-manuel-de-silva` (data de entrada) e
+  `deh-inacio-francisco` (nascimento posterior à entrada).

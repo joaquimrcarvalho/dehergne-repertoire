@@ -10,7 +10,7 @@
  "lugar": "não determinado",
  "data": "17430710",
  "confianca": "nenhuma",
- "resumo": "Ausente do registo dos entrantes da província (BNP, Pombalina 231 / edição impressa, docs 157-208), que cobre as letras A-J de 1711 a 1758. Entrada posterior a 27 de Abril de 1735: é compatível com o Noviciado das Missões da Índia (Arroios, Lisboa), criado nessa data para as missões de Goa, Malabar, Japão e China — noviciado cujos assentos o registo BNP exclui. Falta a confirmação por ARSI Lus. 48/49, volumes não digitados no SSD.",
+ "resumo": "Ausente do registo dos entrantes da província (BNP, Pombalina 231 / edição impressa, docs 157-208), que cobre as letras A-J de 1711 a 1758. Entrada posterior a 27 de Abril de 1735: é compatível com o Noviciado das Missões da Índia (Arroios, Lisboa), criado nessa data para as missões de Goa, Malabar, Japão e China — noviciado cujos assentos o registo BNP exclui. O noviciado de Arroios existia desde 1705 e destinava-se precisamente aos missionários; o registo BNP regista «Arroios» como noviciado em pelo menos dois assentos, pelo que a ausência do nosso nome é significativa mas não conclusiva. A confirmação exigiria as Zusätze do ARSI Lus. 48/49, citadas por Dehergne e por Wicki e não digitalizadas.",
  "nao_encontrado": "Ausente do registo dos entrantes A-J (docs 157/208; procura em toda a secção respetiva). ARSI Lus. 48/49 (cota de Dehergne) não digitados no SSD. Hipótese institucional: Noviciado das Missões da Índia (Arroios, Lisboa, aberto a 27 de Abril de 1735), cujos noviços não figuram no registo BNP; confirmar em Lus. 48/49 quando estiverem disponíveis.",
  "evidencias": [
   {
@@ -29,6 +29,24 @@
    "citacao": "Noviciado das Missões da Índia (Arroios, Lisboa), aberto a 27 de Abril de 1735 — Rodrigues, História da Companhia de Jesus na Assistência de Portugal, t. IV, vol. 1 (doc 64), e nota `results/NOTA-imagens-registo-BNP.md` (o registo BNP exclui os seus noviços)",
    "comando": "pha page 64 196 --edited",
    "o_que_prova": "existência e âmbito do noviciado de Arroios, compatível com a ausência do registo BNP",
+   "forca": "contexto"
+  },
+  {
+   "citacao": "Noviciado de Arroios (Lisboa), fundado em 1705 para as missões: Teresa Rosa, Monumenta Historica — O Ensino… I (doc 129, p. 86); Sínodo/descrição da casa em Antonio Franco, Synopsis Annalium (doc 16, p. 16); em 1749 tinha 23 noviços (Rodrigues, HCJAP t. IV vol. I, doc 64, p. 34 / impr. 6)",
+   "comando": "pha page 129 86 --edited; pha page 16 16 --edited; pha page 64 34 --edited",
+   "o_que_prova": "existência, âmbito missionário e dimensão do noviciado de Arroios, compatível com a ausência do nosso registo dos entrantes",
+   "forca": "contexto"
+  },
+  {
+   "citacao": "O próprio registo dos entrantes (BNP, Pombalina 231; ed. impressa, pha doc 208) regista «Arroios» como noviciado: n.º 458, Francisco da Cunha (p. 10) e n.º 750, José Lourenço (p. 32)",
+   "comando": "pha page 208 10 --edited; pha page 208 32 --edited",
+   "o_que_prova": "o registo não exclui sistematicamente os noviços de Arroios; a ausência do nosso nome é, por isso, significativa mas não conclusiva",
+   "forca": "contrária"
+  },
+  {
+   "citacao": "Wicki, Liste der Jesuiten-Indienfahrer 1541-1758 (doc 66), p. 167 — as entradas remetem para «Zus. 48, …» (Zusätze do ARSI Lus. 48), exactamente o volume citado por Dehergne e não digitalizado",
+   "comando": "pha page 66 167 --edited",
+   "o_que_prova": "os dados de entrada que faltam estão nas Zusätze do Lus. 48, fonte em falta",
    "forca": "contexto"
   }
  ],

@@ -4,9 +4,9 @@ person_id: deh-manuel-da-motta
 name: Manuel da Motta
 dehergne_no: 575
 nationality: Portugal
-entry_place: não determinado
-entry_date: 17360519
-confidence: nenhuma
+entry_place: Coimbra (Noviciado de Coimbra)
+entry_date: 1736-05-19
+confidence: alta
 source: "[[0 Portugal no entry]]"
 created: 2026-11-12
 tags: [dehergne, jesuita-entrada, portugal, china]
@@ -14,9 +14,9 @@ tags: [dehergne, jesuita-entrada, portugal, china]
 
 # Manuel da Motta (`deh-manuel-da-motta`)
 
-**Lugar de entrada: não determinado** — 17360519 (confiança: **nenhuma**).
+**Lugar de entrada: Coimbra (Noviciado de Coimbra)** — 1736-05-19 (confiança: **alta**).
 
-Entrada posterior a Abril de 1735 e ausência do registo impresso (que só publica as letras A-J): o assento só pode ser confirmado no manuscrito BNP Pombalina 231, secção M; as imagens foram apagadas e têm de ser re-descarregadas de https://purl.pt/47525.
+Entrou no Noviciado de Coimbra a 19 de Maio de 1736, como estudante; o registo dos entrantes da província (BNP, Pombalina 231, f. 136r) regista-o com o alias «Manoel de Sylva Motta», natural de Braga, baptizado a 25 de Julho de 1720.
 
 ## Identificação
 
@@ -35,7 +35,7 @@ Entrada posterior a Abril de 1735 e ausência do registo impresso (que só publi
 | Dehergne, entrada (`E.`) | 19 mai 1736 |
 | Base Timelink (actual) | `?` / 17360519 |
 | Tabela Obsidian (sugestão) | — |
-| **Proposta desta nota** | **não determinado** — 17360519 (nenhuma) |
+| **Proposta desta nota** | **Coimbra (Noviciado de Coimbra)** — 1736-05-19 (alta) |
 
 ## 1. Notícia de Dehergne (base Timelink)
 
@@ -79,20 +79,14 @@ _a completar com a notícia do Dehergne._
 
 ### 4.1 A entrada na Companhia
 
-Entrada posterior a Abril de 1735 e ausência do registo impresso (que só publica as letras A-J): o assento só pode ser confirmado no manuscrito BNP Pombalina 231, secção M; as imagens foram apagadas e têm de ser re-descarregadas de https://purl.pt/47525.
-
-### O que não foi encontrado
-
-O registo impresso dos entrantes (ARSI 1910/1911; pha docs 157/208) cobre apenas A-J, pelo que não serve para a letra M. Única via: manuscrito BNP Pombalina 231 (secção M/L/T; mapeamento imagem≈2×fólio+7/8; falta o f. 106v = Maio 1734). ARSI Lus. 48/49 (cota de Dehergne) não digitados no SSD.
+O registo dos entrantes da província (BNP, Pombalina 231, f. 136r) regista-o no Noviciado de Coimbra a 19 de Maio de 1736, com o alias «Manoel de Sylva Motta». Dehergne limitava-se a «E. 19 mai 1736» sem lugar.
 
 ## 5. Evidência
 
-- Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 575 — «E. 17360519» sem lugar (cotes: Lus. 48, 149, Lus. 48, 214, Lus. 48, 214) · `python3 tools/packet.py deh-manuel-da-motta` · prova indireta
-  - data de entrada; Dehergne não indica o lugar
-- BnP, Pombalina 231, «Catalogo dos Sogeitos... 1711-1758» — edição impressa (ARSI 1910/1911; pha docs 157/208) — ausência do nome nas secções A-J · `pha page 157 2-28 --edited; pha page 208 1-46 --edited` · prova contrária
-  - não entrou num noviciado regular registado (Coimbra/Évora/Lisboa) entre 1711 e 1758
-- Noviciado das Missões da Índia (Arroios, Lisboa), aberto a 27 de Abril de 1735 — Rodrigues, História da Companhia de Jesus na Assistência de Portugal, t. IV, vol. 1 (doc 64), e nota `results/NOTA-imagens-registo-BNP.md` (o registo BNP exclui os seus noviços) · `pha page 64 196 --edited` · prova contexto
-  - existência e âmbito do noviciado de Arroios, compatível com a ausência do registo BNP
+- BNP, Pombalina 231, «Catalogo dos Sogeitos… 1711-1758», f. 136r (imagem hires_000279.jpg) · registo: «Manoel de Motta alim M.el de Sylva Motta n.º de Braga, f.º leg.º de Pedro de Sylva e de Anna M.ª da Costa, entrou em Coimbra p.º Estud.ª desta Prov.ª aos 19 de Maio de 1736; foi baptizado aos 25 de Julho de 1720» · `open "/Users/jrc/develop/dehergne-repertoire-mbook-air/inferences/portugal-no-entry/results/_scratch/bnp47525/hires_000279.jpg"` · prova direta
+  - noviciado de Coimbra e data de entrada 19 de Maio de 1736
+- Dehergne, Répertoire (doc 65), notícia n.º 575 — «E. 19 mai 1736 (Lus. 48, 214)» sem lugar · `python3 tools/packet.py deh-manuel-da-motta` · prova indireta
+  - data de entrada segundo Dehergne, sem lugar
 
 ## 6. Referências
 

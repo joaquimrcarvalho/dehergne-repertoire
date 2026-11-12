@@ -7,35 +7,29 @@
   "[[0 Portugal no entry]]",
   "[[Portugal no entry - sem lugar na BD]]"
  ],
- "lugar": "não determinado",
- "data": "17360519",
- "confianca": "nenhuma",
- "resumo": "Entrada posterior a Abril de 1735 e ausência do registo impresso (que só publica as letras A-J): o assento só pode ser confirmado no manuscrito BNP Pombalina 231, secção M; as imagens foram apagadas e têm de ser re-descarregadas de https://purl.pt/47525.",
- "nao_encontrado": "O registo impresso dos entrantes (ARSI 1910/1911; pha docs 157/208) cobre apenas A-J, pelo que não serve para a letra M. Única via: manuscrito BNP Pombalina 231 (secção M/L/T; mapeamento imagem≈2×fólio+7/8; falta o f. 106v = Maio 1734). ARSI Lus. 48/49 (cota de Dehergne) não digitados no SSD.",
+ "lugar": "Coimbra (Noviciado de Coimbra)",
+ "data": "1736-05-19",
+ "confianca": "alta",
+ "resumo": "Entrou no Noviciado de Coimbra a 19 de Maio de 1736, como estudante; o registo dos entrantes da província (BNP, Pombalina 231, f. 136r) regista-o com o alias «Manoel de Sylva Motta», natural de Braga, baptizado a 25 de Julho de 1720.",
+ "nao_encontrado": "",
  "evidencias": [
   {
-   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 575 — «E. 17360519» sem lugar (cotes: Lus. 48, 149, Lus. 48, 214, Lus. 48, 214)",
+   "citacao": "BNP, Pombalina 231, «Catalogo dos Sogeitos… 1711-1758», f. 136r (imagem hires_000279.jpg) · registo: «Manoel de Motta alim M.el de Sylva Motta n.º de Braga, f.º leg.º de Pedro de Sylva e de Anna M.ª da Costa, entrou em Coimbra p.º Estud.ª desta Prov.ª aos 19 de Maio de 1736; foi baptizado aos 25 de Julho de 1720»",
+   "comando": "open \"/Users/jrc/develop/dehergne-repertoire-mbook-air/inferences/portugal-no-entry/results/_scratch/bnp47525/hires_000279.jpg\"",
+   "o_que_prova": "noviciado de Coimbra e data de entrada 19 de Maio de 1736",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 575 — «E. 19 mai 1736 (Lus. 48, 214)» sem lugar",
    "comando": "python3 tools/packet.py deh-manuel-da-motta",
-   "o_que_prova": "data de entrada; Dehergne não indica o lugar",
+   "o_que_prova": "data de entrada segundo Dehergne, sem lugar",
    "forca": "indireta"
-  },
-  {
-   "citacao": "BnP, Pombalina 231, «Catalogo dos Sogeitos... 1711-1758» — edição impressa (ARSI 1910/1911; pha docs 157/208) — ausência do nome nas secções A-J",
-   "comando": "pha page 157 2-28 --edited; pha page 208 1-46 --edited",
-   "o_que_prova": "não entrou num noviciado regular registado (Coimbra/Évora/Lisboa) entre 1711 e 1758",
-   "forca": "contrária"
-  },
-  {
-   "citacao": "Noviciado das Missões da Índia (Arroios, Lisboa), aberto a 27 de Abril de 1735 — Rodrigues, História da Companhia de Jesus na Assistência de Portugal, t. IV, vol. 1 (doc 64), e nota `results/NOTA-imagens-registo-BNP.md` (o registo BNP exclui os seus noviços)",
-   "comando": "pha page 64 196 --edited",
-   "o_que_prova": "existência e âmbito do noviciado de Arroios, compatível com a ausência do registo BNP",
-   "forca": "contexto"
   }
  ],
  "analise": [
   {
    "titulo": "A entrada na Companhia",
-   "texto": "Entrada posterior a Abril de 1735 e ausência do registo impresso (que só publica as letras A-J): o assento só pode ser confirmado no manuscrito BNP Pombalina 231, secção M; as imagens foram apagadas e têm de ser re-descarregadas de https://purl.pt/47525."
+   "texto": "O registo dos entrantes da província (BNP, Pombalina 231, f. 136r) regista-o no Noviciado de Coimbra a 19 de Maio de 1736, com o alias «Manoel de Sylva Motta». Dehergne limitava-se a «E. 19 mai 1736» sem lugar."
   }
  ],
  "biografia": "_a completar com a notícia do Dehergne._"

@@ -10,8 +10,8 @@
  "lugar": "não determinado",
  "data": "17460719",
  "confianca": "nenhuma",
- "resumo": "Entrada posterior a Abril de 1735 e ausência do registo impresso (que só publica as letras A-J): o assento só pode ser confirmado no manuscrito BNP Pombalina 231, secção T; as imagens foram apagadas e têm de ser re-descarregadas de https://purl.pt/47525.",
- "nao_encontrado": "O registo impresso dos entrantes (ARSI 1910/1911; pha docs 157/208) cobre apenas A-J, pelo que não serve para a letra T. Única via: manuscrito BNP Pombalina 231 (secção M/L/T; mapeamento imagem≈2×fólio+7/8; falta o f. 106v = Maio 1734). ARSI Lus. 48/49 (cota de Dehergne) não digitados no SSD.",
+ "resumo": "Bloco T do registo dos entrantes da província (BNP, Pombalina 231) lido integralmente: não há assento de Tomé da Silva em 1746. Entrada posterior a 1705 e vocação missionária tornam provável o noviciado de Arroios (Lisboa), cujos assentos não estão confirmados neste registo; faltam as Zusätze do ARSI Lus. 48/49 (não digitalizadas).",
+ "nao_encontrado": "Bloco T do registo BNP 231 lido integralmente (f. 214-215; imagens hires_000433-435): os assentos de Tomé/Tomás/Thomé vão de 1711 a 1755 e não existe nenhum com entrada em 19 de Julho de 1746. O último assento do bloco é Thomaz da Fonseca, nascido em 1739 e entrado em 1755. O noviciado de Arroios (missionários, desde 1705) é a hipótese compatível com a ausência; confirmação exigiria as Zusätze do ARSI Lus. 48/49 (citadas por Dehergne e Wicki), não digitalizadas.",
  "evidencias": [
   {
    "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 779 — «E. 17460719» sem lugar (cotes: Lus. 49, 58v, Lus. 48, 364, Lus. 41, 92)",
@@ -30,6 +30,30 @@
    "comando": "pha page 64 196 --edited",
    "o_que_prova": "existência e âmbito do noviciado de Arroios, compatível com a ausência do registo BNP",
    "forca": "contexto"
+  },
+  {
+   "citacao": "Noviciado de Arroios (Lisboa), fundado em 1705 para as missões: Teresa Rosa, Monumenta Historica — O Ensino… I (doc 129, p. 86); Sínodo/descrição da casa em Antonio Franco, Synopsis Annalium (doc 16, p. 16); em 1749 tinha 23 noviços (Rodrigues, HCJAP t. IV vol. I, doc 64, p. 34 / impr. 6)",
+   "comando": "pha page 129 86 --edited; pha page 16 16 --edited; pha page 64 34 --edited",
+   "o_que_prova": "existência, âmbito missionário e dimensão do noviciado de Arroios, compatível com a ausência do nosso registo dos entrantes",
+   "forca": "contexto"
+  },
+  {
+   "citacao": "O próprio registo dos entrantes (BNP, Pombalina 231; ed. impressa, pha doc 208) regista «Arroios» como noviciado: n.º 458, Francisco da Cunha (p. 10) e n.º 750, José Lourenço (p. 32)",
+   "comando": "pha page 208 10 --edited; pha page 208 32 --edited",
+   "o_que_prova": "o registo não exclui sistematicamente os noviços de Arroios; a ausência do nosso nome é, por isso, significativa mas não conclusiva",
+   "forca": "contrária"
+  },
+  {
+   "citacao": "Wicki, Liste der Jesuiten-Indienfahrer 1541-1758 (doc 66), p. 167 — as entradas remetem para «Zus. 48, …» (Zusätze do ARSI Lus. 48), exactamente o volume citado por Dehergne e não digitalizado",
+   "comando": "pha page 66 167 --edited",
+   "o_que_prova": "os dados de entrada que faltam estão nas Zusätze do Lus. 48, fonte em falta",
+   "forca": "contexto"
+  },
+  {
+   "citacao": "BNP, Pombalina 231, «Catalogo dos Sogeitos… 1711-1758» — bloco T, f. 214-215 (imagens hires_000433-435): sequência de assentos Tomé/Tomás/Thomé de 1711 a 1755; nenhum com entrada em 1746 (o último é Thomaz da Fonseca, 1755)",
+   "comando": "open \"/Users/jrc/develop/dehergne-repertoire-mbook-air/inferences/portugal-no-entry/results/_scratch/bnp47525/hires_000434.jpg\"",
+   "o_que_prova": "ausência de assento em 1746 — logo, não entrou num noviciado registado (Coimbra/Évora/Lisboa/Arroios registados)",
+   "forca": "contrária"
   }
  ],
  "analise": [

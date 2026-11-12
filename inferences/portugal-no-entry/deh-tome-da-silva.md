@@ -16,7 +16,7 @@ tags: [dehergne, jesuita-entrada, portugal, china]
 
 **Lugar de entrada: não determinado** — 17460719 (confiança: **nenhuma**).
 
-Entrada posterior a Abril de 1735 e ausência do registo impresso (que só publica as letras A-J): o assento só pode ser confirmado no manuscrito BNP Pombalina 231, secção T; as imagens foram apagadas e têm de ser re-descarregadas de https://purl.pt/47525.
+Bloco T do registo dos entrantes da província (BNP, Pombalina 231) lido integralmente: não há assento de Tomé da Silva em 1746. Entrada posterior a 1705 e vocação missionária tornam provável o noviciado de Arroios (Lisboa), cujos assentos não estão confirmados neste registo; faltam as Zusätze do ARSI Lus. 48/49 (não digitalizadas).
 
 ## Identificação
 
@@ -72,7 +72,7 @@ Entrada posterior a Abril de 1735 e ausência do registo impresso (que só publi
 
 ### O que não foi encontrado
 
-O registo impresso dos entrantes (ARSI 1910/1911; pha docs 157/208) cobre apenas A-J, pelo que não serve para a letra T. Única via: manuscrito BNP Pombalina 231 (secção M/L/T; mapeamento imagem≈2×fólio+7/8; falta o f. 106v = Maio 1734). ARSI Lus. 48/49 (cota de Dehergne) não digitados no SSD.
+Bloco T do registo BNP 231 lido integralmente (f. 214-215; imagens hires_000433-435): os assentos de Tomé/Tomás/Thomé vão de 1711 a 1755 e não existe nenhum com entrada em 19 de Julho de 1746. O último assento do bloco é Thomaz da Fonseca, nascido em 1739 e entrado em 1755. O noviciado de Arroios (missionários, desde 1705) é a hipótese compatível com a ausência; confirmação exigiria as Zusätze do ARSI Lus. 48/49 (citadas por Dehergne e Wicki), não digitalizadas.
 
 ## 5. Evidência
 
@@ -82,12 +82,23 @@ O registo impresso dos entrantes (ARSI 1910/1911; pha docs 157/208) cobre apenas
   - não entrou num noviciado regular registado (Coimbra/Évora/Lisboa) entre 1711 e 1758
 - Noviciado das Missões da Índia (Arroios, Lisboa), aberto a 27 de Abril de 1735 — Rodrigues, História da Companhia de Jesus na Assistência de Portugal, t. IV, vol. 1 (doc 64), e nota `results/NOTA-imagens-registo-BNP.md` (o registo BNP exclui os seus noviços) · `pha page 64 196 --edited` · prova contexto
   - existência e âmbito do noviciado de Arroios, compatível com a ausência do registo BNP
+- Noviciado de Arroios (Lisboa), fundado em 1705 para as missões: Teresa Rosa, Monumenta Historica — O Ensino… I (doc 129, p. 86); Sínodo/descrição da casa em Antonio Franco, Synopsis Annalium (doc 16, p. 16); em 1749 tinha 23 noviços (Rodrigues, HCJAP t. IV vol. I, doc 64, p. 34 / impr. 6) · `pha page 129 86 --edited; pha page 16 16 --edited; pha page 64 34 --edited` · prova contexto
+  - existência, âmbito missionário e dimensão do noviciado de Arroios, compatível com a ausência do nosso registo dos entrantes
+- O próprio registo dos entrantes (BNP, Pombalina 231; ed. impressa, pha doc 208) regista «Arroios» como noviciado: n.º 458, Francisco da Cunha (p. 10) e n.º 750, José Lourenço (p. 32) · `pha page 208 10 --edited; pha page 208 32 --edited` · prova contrária
+  - o registo não exclui sistematicamente os noviços de Arroios; a ausência do nosso nome é, por isso, significativa mas não conclusiva
+- Wicki, Liste der Jesuiten-Indienfahrer 1541-1758 (doc 66), p. 167 — as entradas remetem para «Zus. 48, …» (Zusätze do ARSI Lus. 48), exactamente o volume citado por Dehergne e não digitalizado · `pha page 66 167 --edited` · prova contexto
+  - os dados de entrada que faltam estão nas Zusätze do Lus. 48, fonte em falta
+- BNP, Pombalina 231, «Catalogo dos Sogeitos… 1711-1758» — bloco T, f. 214-215 (imagens hires_000433-435): sequência de assentos Tomé/Tomás/Thomé de 1711 a 1755; nenhum com entrada em 1746 (o último é Thomaz da Fonseca, 1755) · `open "/Users/jrc/develop/dehergne-repertoire-mbook-air/inferences/portugal-no-entry/results/_scratch/bnp47525/hires_000434.jpg"` · prova contrária
+  - ausência de assento em 1746 — logo, não entrou num noviciado registado (Coimbra/Évora/Lisboa/Arroios registados)
 
 ## 6. Referências
 
 - [[0 Portugal no entry]]
 - [[Portugal no entry - sem lugar na BD]]
 - **doc 65** — Dehergne, Joseph. Répertoire des Jésuites de Chine de 1552 à 1800. vol. 37. (Roma : Paris: Institutum historicum ; Letouzey & Ané, 1973). (fetched-from-zotero-unverified (Zotero item 6SXPRBXS; title read on the book's own title page — « de 1552 à 1800 » — and the edition confirmed against AHSI 43 (1974) n. 353. NOTE: this document's file name says «de 1542 à 1800»; the printed title is 1552))
+- **doc 129** — Monumenta histórica: O ensino e a companhia de Jesus (séculos XVI a XVIII): 1540-1580. (Lisboa: Instituto de Educação, Universidade de Lisboa, 2015-12). Zotero (item 7RWLFKWW). (imported-from-zotero-unverified)
+- **doc 208** — Companhia de Jesus. Província de Portugal. Catalogo dos Sojeitos que entraram em a Companhia de Jesus na Provincia de Portugal : 1711-1758 — continuação (n.º 352-940, letras F-J). (Lisboa: Typographia Domus Catholica, 1911). Archivum Romanum Societatis Iesu (ARSI). (agent-drafted-unverified)
+- **doc 66** — Wicki, Josef. Liste der Jesuiten-Indienfahrer 1541-1758. vol. 7. (Münster Westfalen: Aschendorff, 1967). (fetched-from-zotero-unverified)
 
 ---
 
