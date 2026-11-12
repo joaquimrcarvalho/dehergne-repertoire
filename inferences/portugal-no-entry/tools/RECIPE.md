@@ -406,6 +406,5 @@ Protocolo por caso:
    estado de um caso novo lê-se pela célula `nome` (lugar + bandeira) e pelo
    `results/<id>.json`.
 
-Falta ainda: gerar `tools/packets.json` para os ids novos (o ficheiro atual foi
-gerado fora do repo, para os 110 antigos) — pode ser reconstruído a partir da BD
-e da tabela antiga.
+`tools/packets.json` para os ids novos gera-se com `python3 tools/packets_build.py <id> …`
+(a partir da BD, só-leitura) — já não é preciso reconstruí-lo à mão.

@@ -1,0 +1,42 @@
+{
+ "id": "deh-francisco-da-silva-iii",
+ "name": "Francisco da Silva",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ],
+ "lugar": "não determinado",
+ "data": "17451103",
+ "confianca": "nenhuma",
+ "resumo": "Ausente do registo dos entrantes da província (BNP, Pombalina 231 / edição impressa, docs 157-208), que cobre as letras A-J de 1711 a 1758. Entrada posterior a 27 de Abril de 1735: é compatível com o Noviciado das Missões da Índia (Arroios, Lisboa), criado nessa data para as missões de Goa, Malabar, Japão e China — noviciado cujos assentos o registo BNP exclui. Falta a confirmação por ARSI Lus. 48/49, volumes não digitados no SSD.",
+ "nao_encontrado": "Ausente do registo dos entrantes A-J (docs 157/208; procura em toda a secção respetiva). ARSI Lus. 48/49 (cota de Dehergne) não digitados no SSD. Hipótese institucional: Noviciado das Missões da Índia (Arroios, Lisboa, aberto a 27 de Abril de 1735), cujos noviços não figuram no registo BNP; confirmar em Lus. 48/49 quando estiverem disponíveis.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 775 — «E. 17451103» sem lugar (cotes: Lus. 49, 58, Lus. 41, 100, Lus. 49, 78, Lus. 24, 283, Lus. 41, 100)",
+   "comando": "python3 tools/packet.py deh-francisco-da-silva-iii",
+   "o_que_prova": "data de entrada; Dehergne não indica o lugar",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "BnP, Pombalina 231, «Catalogo dos Sogeitos... 1711-1758» — edição impressa (ARSI 1910/1911; pha docs 157/208) — ausência do nome nas secções A-J",
+   "comando": "pha page 157 2-28 --edited; pha page 208 1-46 --edited",
+   "o_que_prova": "não entrou num noviciado regular registado (Coimbra/Évora/Lisboa) entre 1711 e 1758",
+   "forca": "contrária"
+  },
+  {
+   "citacao": "Noviciado das Missões da Índia (Arroios, Lisboa), aberto a 27 de Abril de 1735 — Rodrigues, História da Companhia de Jesus na Assistência de Portugal, t. IV, vol. 1 (doc 64), e nota `results/NOTA-imagens-registo-BNP.md` (o registo BNP exclui os seus noviços)",
+   "comando": "pha page 64 196 --edited",
+   "o_que_prova": "existência e âmbito do noviciado de Arroios, compatível com a ausência do registo BNP",
+   "forca": "contexto"
+  }
+ ],
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Ausente do registo dos entrantes da província (BNP, Pombalina 231 / edição impressa, docs 157-208), que cobre as letras A-J de 1711 a 1758. Entrada posterior a 27 de Abril de 1735: é compatível com o Noviciado das Missões da Índia (Arroios, Lisboa), criado nessa data para as missões de Goa, Malabar, Japão e China — noviciado cujos assentos o registo BNP exclui. Falta a confirmação por ARSI Lus. 48/49, volumes não digitados no SSD."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._"
+}

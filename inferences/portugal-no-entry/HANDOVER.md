@@ -159,3 +159,54 @@ Os fólios da coluna «Próximo catálogo a ler» vêm do índice do pacote (`in
 - Relatório de fólios: `01 Notes/ARSI Lusitania - fólios em falta - Portugal no entry.md`.
 - Nota de método: `Determining college or noviciate from catalog reference 2026-10-19.md`.
 - Inventário dos catálogos da Documenta Indica: `01 Notes/Documenta Indica - catálogos.md`.
+
+## 11. Lote novo (2026-11-13, madrugada) — lista «sem lugar na BD»
+
+O trabalho passou a usar como lista de trabalho a nota do vault
+`Portugal no entry - sem lugar na BD` (regenerada por `tools/sem_lugar.py`), que cobre
+**todos** os jesuítas portugueses com `jesuita-entrada` = `?` ou ausente (83 casos sem ✓;
+a antiga `0 Portugal no entry` só tinha os 110 missionários da China com embarque).
+
+### Piloto: os 18 casos com LUS + embarque (entradas 1721-1749)
+
+Fonte primária: **registo dos entrantes da província, BNP Pombalina 231** (1711-1758),
+na edição impressa com coluna NOVICIADO — pha **doc 157** (1910, n.os 1-351, A-E) e
+**doc 208** (1911, n.os 352-940, F-J). Lido nas variantes `--edited` (`jesuit-cat-1900`).
+
+- **Resolvidos (alta)**:
+  - `deh-fernando-pereira` → **Coimbra** (Noviciado), 1721-04-22 — doc 208 p. 3, n.º 376
+    («Fernando Pereira | Rio Tinto (Porto) | … | Coimbra | 22 abril»).
+  - `deh-jose-rosado` → **Évora** (Noviciado), 1729-10-26 — doc 208 p. 27, n.º 693
+    («José Rozado | Vimieiro (Evora) | … | Evora | 26 out.»).
+- **Ausentes do registo A-J (10)**: agostinho-da-silva, antonio-saverio-falcao,
+  antonio-simoes-iii, francisco-da-silva-iii, francisco-pinto-ii, gregorio-seco,
+  jose-da-silva, jose-de-araujo, jose-galvao, joao-da-fonseca-ii. Todos com entrada
+  posterior a 27-Abr-1735 e destinados às missões: é compatível com o **Noviciado das
+  Missões da Índia (Arroios, Lisboa)**, cujos noviços o registo BNP exclui. **Sem prova
+  direta**: as cotas de Dehergne são Lus. 48/49, volumes **não digitados** no SSD.
+  Registados como «não determinado» com a hipótese e os fólios negativos.
+- **Letras M-L-T (5)**: luis-duarte, manuel-da-motta, manuel-de-silva,
+  manuel-gomes-formao, tome-da-silva. O impresso só publica A-J; é preciso o
+  **manuscrito BNP 231** (secções L/M/T; imagens apagadas — re-descarregar de
+  https://purl.pt/47525, mapeamento imagem≈2×fólio+7/8; falta o f. 106v).
+- **Dados inconsistentes (1)**: `deh-inacio-francisco` — nascimento (1725-08-14)
+  posterior à entrada (1724-08-24); ausente do registo A-J. Rever a transcrição.
+
+### Ferramentas novas
+
+- `tools/packets_build.py` — gera/actualiza `packets.json` a partir da BD (o pipeline
+  de `assemble.py`/`index_note.py` já serve os ids novos); `packets.json` passou de 110
+  para 128 entradas.
+- `tools/sem_lugar.py` — regenere a lista «sem lugar na BD»; incorpora `results/<id>.json`
+  na coluna `nome` (link à nota de análise + lugar + bandeira).
+
+### Estado e próximo passo
+
+- `results/<id>.json` e `deh-<id>.md` escritos no repo para os 18; `Índice - Portugal no
+  entry.md` regenerado (128 pessoas: 49 alta · 39 média · 9 baixa · 31 não determinado).
+- **Pendente de aprovação** (escrita no vault): `tools/vault_copy.py` (copiar as 18 notas
+  novas) e `tools/sem_lugar.py` (regenerar a tabela de trabalho). O `--check` de ambos
+  foi verificado.
+- Seguir por: (1) descarregar do BNP 231 os fólios das secções M/L/T e ler os 5 assentos;
+  (2) procurar Lus. 48/49 (ou outra cópia) para confirmar Arroios nos 10 casos; (3) abrir
+  o manuscrito BNP para os A-J ausentes, para excluir lacunas de transcrição.

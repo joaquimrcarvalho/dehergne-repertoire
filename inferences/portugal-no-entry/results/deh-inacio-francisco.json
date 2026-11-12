@@ -1,0 +1,36 @@
+{
+ "id": "deh-inacio-francisco",
+ "name": "Inácio Francisco",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ],
+ "lugar": "não determinado",
+ "data": "17240824",
+ "confianca": "nenhuma",
+ "resumo": "A base tem uma inconsistência: a data de nascimento (1725-08-14) é posterior à data de entrada (1724-08-24) registada no Dehergne; não foi possível localizar o assento no registo dos entrantes.",
+ "nao_encontrado": "Procurado no registo dos entrantes da província (BNP, Pombalina 231; edição impressa, pha docs 157/208, secção I/J) — ausente. ARSI Lus. 48/49 (cota de Dehergne) não digitados no SSD. Dados de nascimento/entrada contraditórios: verificar a notícia e a transcrição antes de propor lugar.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 334 — «E. 17240824» sem lugar (cotes: Lus. 49, 59, Lus. 49, 79, Lus. 24, 291)",
+   "comando": "python3 tools/packet.py deh-inacio-francisco",
+   "o_que_prova": "data de entrada; Dehergne não indica o lugar",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "BnP, Pombalina 231, «Catalogo dos Sogeitos... 1711-1758» — edição impressa (ARSI 1910/1911; pha docs 157/208) — ausência do nome nas secções A-J",
+   "comando": "pha page 157 2-28 --edited; pha page 208 1-46 --edited",
+   "o_que_prova": "não entrou num noviciado regular registado (Coimbra/Évora/Lisboa) entre 1711 e 1758",
+   "forca": "contrária"
+  }
+ ],
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "A base tem uma inconsistência: a data de nascimento (1725-08-14) é posterior à data de entrada (1724-08-24) registada no Dehergne; não foi possível localizar o assento no registo dos entrantes."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._"
+}

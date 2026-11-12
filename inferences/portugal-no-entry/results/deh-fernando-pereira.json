@@ -1,0 +1,44 @@
+{
+ "id": "deh-fernando-pereira",
+ "name": "Fernando Pereira",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ],
+ "lugar": "Coimbra (Noviciado de Coimbra)",
+ "data": "1721-04-22",
+ "confianca": "alta",
+ "resumo": "Entrou no Noviciado de Coimbra a 22 de Abril de 1721, como escolar; o registo dos entrantes da província (BNP, Pombalina 231; edição impressa de 1911, n.º 376) dá expressamente o noviciado de Coimbra e a data.",
+ "ev_extra": [
+  {
+   "citacao": "BNP, Pombalina 231, «Catalogo dos Sogeitos que entrarão em a Comp.ª de Jesus na Provincia de Portugal 1711-1758», n.º 376 — edição impressa em ARSI, Catalogus Provinciae Lusitanae (1911), apêndice (pha doc 208, p. 3) · registo: «376 | 1721 | Fernando Pereira | Rio Tinto (Porto) | ... | Coimbra | 22 abril | Schol. | 17 abril 1704»",
+   "comando": "pha page 208 3 --edited",
+   "o_que_prova": "noviciado de Coimbra e data de entrada 22 de Abril de 1721",
+   "forca": "direta"
+  }
+ ],
+ "evidencias": [
+  {
+   "citacao": "BNP, Pombalina 231, «Catalogo dos Sogeitos que entrarão em a Comp.ª de Jesus na Provincia de Portugal 1711-1758», n.º 376 — edição impressa em ARSI, Catalogus Provinciae Lusitanae (1911), apêndice (pha doc 208, p. 3) · registo: «376 | 1721 | Fernando Pereira | Rio Tinto (Porto) | ... | Coimbra | 22 abril | Schol. | 17 abril 1704»",
+   "comando": "pha page 208 3 --edited",
+   "o_que_prova": "noviciado de Coimbra e data de entrada 22 de Abril de 1721",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 618 — «E. 17210422» sem lugar (cotes: Lus. 48, 30v, Lus. 15, 330)",
+   "comando": "python3 tools/packet.py deh-fernando-pereira",
+   "o_que_prova": "data de entrada segundo Dehergne, sem indicação do lugar (o dado a suprir)",
+   "forca": "indireta"
+  }
+ ],
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "O registo dos entrantes da província (BNP, Pombalina 231; edição impressa no apêndice do *Catalogus Provinciae Lusitanae* de 1911) regista-o no Noviciado de Coimbra a 22 de 04 de 1721. Dehergne limitava-se a «E. 17210422» sem lugar."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": ""
+}

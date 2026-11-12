@@ -1,0 +1,44 @@
+{
+ "id": "deh-jose-rosado",
+ "name": "José Rosado",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ],
+ "lugar": "Évora (Noviciado de Évora)",
+ "data": "1729-10-26",
+ "confianca": "alta",
+ "resumo": "Entrou no Noviciado de Évora a 26 de Outubro de 1729; o registo dos entrantes da província (BNP, Pombalina 231; edição impressa de 1911, n.º 693) dá expressamente o noviciado de Évora, a data e a naturalidade de Vimieiro (Évora).",
+ "ev_extra": [
+  {
+   "citacao": "BNP, Pombalina 231, «Catalogo dos Sogeitos...», n.º 693 — edição impressa em ARSI, Catalogus Provinciae Lusitanae (1911), apêndice (pha doc 208, p. 27) · registo: «693 | 1729 | José Rozado | Vimieiro (Evora) | | Evora | 26 out. | » | 26 mar. 1714»",
+   "comando": "pha page 208 27 --edited",
+   "o_que_prova": "noviciado de Évora e data de entrada 26 de Outubro de 1729",
+   "forca": "direta"
+  }
+ ],
+ "evidencias": [
+  {
+   "citacao": "BNP, Pombalina 231, «Catalogo dos Sogeitos...», n.º 693 — edição impressa em ARSI, Catalogus Provinciae Lusitanae (1911), apêndice (pha doc 208, p. 27) · registo: «693 | 1729 | José Rozado | Vimieiro (Evora) | | Evora | 26 out. | » | 26 mar. 1714»",
+   "comando": "pha page 208 27 --edited",
+   "o_que_prova": "noviciado de Évora e data de entrada 26 de Outubro de 1729",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 721 — «E. 17291026» sem lugar (cotes: Lus. 49, 43v, Lus. 49, 82v, Lus. 16, 288)",
+   "comando": "python3 tools/packet.py deh-jose-rosado",
+   "o_que_prova": "data de entrada segundo Dehergne, sem indicação do lugar (o dado a suprir)",
+   "forca": "indireta"
+  }
+ ],
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "O registo dos entrantes da província (BNP, Pombalina 231; edição impressa no apêndice do *Catalogus Provinciae Lusitanae* de 1911) regista-o no Noviciado de Évora a 26 de 10 de 1729. Dehergne limitava-se a «E. 17291026» sem lugar."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": ""
+}
