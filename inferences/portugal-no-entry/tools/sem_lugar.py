@@ -12,6 +12,12 @@ marked ``✓`` and the ``name`` cell of that table is copied over — keeping th
 link to the analysis note in ``portugal_noentry/``, the proposed place with its
 confidence flag and the ``see also: 📝`` link to the research note.
 
+For the new cases (not in the old table) a case is shown as researched once a
+``results/<id>.json`` exists: the ``nome`` cell then becomes
+``[[.../portugal_noentry/<id>|<Name>]] <lugar> <flag>`` (flag from
+``confianca``: alta 🟢, média/baixa 🟡, nenhuma/não determinado 🔴), so the
+analysis note is reachable from the table.
+
     python3 tools/sem_lugar.py                  # regenerate the vault note
     python3 tools/sem_lugar.py --check          # diff against the existing note
     python3 tools/sem_lugar.py --out /tmp/x.md  # write elsewhere
@@ -27,6 +33,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import difflib
+import json
 import os
 import re
 import sqlite3
@@ -174,6 +181,44 @@ def render_table(header: list[str], rows: list[list[str]]) -> list[str]:
     return out
 
 
+CONF_FLAG = {"alta": "🟢", "média": "🟡", "media": "🟡", "baixa": "🟡", "nenhuma": "🔴"}
+
+
+def load_results(path: Path) -> dict[str, dict]:
+    """Load the per-person research results: id -> {'lugar', 'confianca', ...}."""
+    out: dict[str, dict] = {}
+    if not path.exists():
+        return out
+    for f in sorted(path.glob("*.json")):
+        try:
+            obj = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        pid = obj.get("id") or f.stem
+        out[pid] = obj
+    return out
+
+
+def result_cell(pid: str, name: str, res: dict, notes_exist: set[str]) -> str:
+    """Name cell for a researched case: link to the analysis note + place + flag.
+
+    The link is only emitted when the analysis note already exists in the vault
+    (assemble.py + vault_copy.py); a negative result keeps the link too, so the
+    evidence gathered is reachable.
+    """
+    lugar = str(res.get("lugar") or "").strip()
+    conf = str(res.get("confianca") or "nenhuma").strip().lower()
+    flag = CONF_FLAG.get(conf, "🔴")
+    shown = (
+        f"[[04 Biographies/dehergne/portugal_noentry/{pid}\\|{name}]]"
+        if pid in notes_exist
+        else name
+    )
+    if not lugar or lugar.lower().startswith("não determinado") or conf == "nenhuma":
+        return f"{shown} {lugar or 'não determinado'} 🔴"
+    return f"{shown} {lugar} {flag}"
+
+
 def load_old_table(path: Path) -> dict[str, list[dict]]:
     """Parse the review table: id -> [{'name': name cell, 'edate': entry date}]."""
     if not path.exists():
@@ -204,7 +249,8 @@ def id_cell(pid: str, notes_found: dict[str, str]) -> str:
     return f"[[04 Biographies/dehergne/{target}\\|{pid}]]"
 
 
-def build_note(data: dict, old: dict[str, list[dict]], notes_found: dict[str, str]) -> str:
+def build_note(data: dict, old: dict[str, list[dict]], notes_found: dict[str, str],
+               results: dict[str, dict], notes_exist: set[str]) -> str:
     with_q = data["with_question"]
     without = data["without_entry"]
     total = len(with_q) + len(without)
@@ -224,6 +270,8 @@ def build_note(data: dict, old: dict[str, list[dict]], notes_found: dict[str, st
                 if exact:
                     pick = exact[0]
             rows1.append(["✓", cell, pick["name"], date])
+        elif pid in results:
+            rows1.append(["", cell, result_cell(pid, name, results[pid], notes_exist), date])
         else:
             rows1.append(["", cell, name, date])
 
@@ -233,6 +281,8 @@ def build_note(data: dict, old: dict[str, list[dict]], notes_found: dict[str, st
         if candidates:
             reviewed.add(pid)
             rows2.append(["✓", cell, candidates[0]["name"]])
+        elif pid in results:
+            rows2.append(["", cell, result_cell(pid, name, results[pid], notes_exist)])
         else:
             rows2.append(["", cell, name])
 
@@ -275,6 +325,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--vault", type=Path, default=VAULT, help=f"Obsidian vault (default: {VAULT})")
     parser.add_argument("--old-table", type=Path, default=None, help="old review table (0 Portugal no entry.md)")
     parser.add_argument("--out", type=Path, default=None, help="output note (default: the vault note)")
+    parser.add_argument("--results", type=Path, default=None,
+                        help="pasta results/ com os JSON de investigação (default: <repo>/inferences/portugal-no-entry/results)")
     parser.add_argument("--check", action="store_true", help="diff against the existing note instead of writing")
     args = parser.parse_args(argv)
 
@@ -301,7 +353,11 @@ def main(argv: list[str] | None = None) -> int:
             notes_found[pid] = name
 
     old = load_old_table(Path(old_path).expanduser())
-    note = build_note(data, old, notes_found)
+    results_dir = Path(args.results).expanduser() if args.results else (
+        Path(__file__).resolve().parents[1] / "results")
+    results = load_results(results_dir)
+    notes_exist = {f.stem for f in entry_dir.glob("*.md")} if entry_dir.exists() else set()
+    note = build_note(data, old, notes_found, results, notes_exist)
 
     if args.check:
         current = Path(out_path).expanduser().read_text(encoding="utf-8") if Path(out_path).exists() else ""

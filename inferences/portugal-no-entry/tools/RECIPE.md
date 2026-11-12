@@ -365,3 +365,47 @@ python3 tools/sem_lugar.py --out /tmp/x.md   # escreve noutro sítio
   duas entradas `?` aparece duas vezes: Bento de Góis, Inácio Lobo, Luís Pinheiro).
 - Limitações conhecidas: os links de índice dos resumos de tipo com `)` no valor
   continuam partidos (problema do gerador de markdown, não desta lista).
+
+## 5. Processar os casos novos (lote 2026-11 da lista «sem lugar na BD»)
+
+A partir de 2026-11-12 a lista de trabalho é a nota `Portugal no entry - sem lugar na BD`
+(ver §4 ter). **83 casos** não estão marcados ✓ — não têm investigação feita:
+**48** têm referência `Lus.` na notícia Dehergne e **35** não; **47** têm
+`jesuita-entrada` = `?` (ano conhecido) e **36** não têm o atributo.
+
+Protocolo por caso:
+
+1. **Referência LUS no Dehergne.** Extrair volume/fólio de `Lus. <vol>, <fol.>` no
+   texto da notícia (atributo `dehergne`). Sem referência LUS → ponto 5.
+2. **Localizar no índice da drive.** `python3 tools/arsi_index.py --year <ano>`
+   (catálogo do ano ou vizinho), ou `--volume <n>`, `--local <casa>`,
+   `--note <id>`. O índice cobre 289 catálogos entre 1548–1795, com lacunas
+   (na década de 1740 só há 1741 e 1742).
+3. **Abrir as imagens** no SSD `/Volumes/ARSI/ARSI Lusitania/v2-2025-01-19/`
+   (pasta `LUS. <vol>`), no fólio indicado: confirmar o nome **e em que comunidade
+   da lista aparece** — é isso que dá o colégio/noviciado. Tipos úteis: T1/T4
+   (listas por casa), T6/T7 (entrados no ano — noviços), T5 (índices).
+4. **Andar para trás.** Se o catálogo de Dehergne for muito posterior à data de
+   entrada, o lugar em que aparece já pode ser outro (mudou de casa). Recuar a
+   catálogos próximos do ano de entrada (T6/T7 desse ano, T1/T4 do ano seguinte)
+   e ver em que noviciado surge; só então atribuir o lugar de entrada.
+5. **Sem referência LUS → arquivo PHA.** `python3 tools/pha_research.py --name "…"`
+   com variantes (português/castelhano/italiano/latim) e restrição de anos; ler a
+   página completa antes de citar (`tools/read_page.py` ou MCP `pha_page`).
+6. **Registar o resultado** em `results/<id>.json` (mesmo schema do §4) e correr
+   `tools/assemble.py <id>` → `tools/index_note.py` → `tools/vault_copy.py` — a nota
+   de análise fica em `04 Biographies/dehergne/portugal_noentry/deh-<id>.md`.
+7. **A coluna `nome` da nota nova passa a apontar a análise**: assim que existe
+   `results/<id>.json`, o `tools/sem_lugar.py` escreve a célula no mesmo formato da
+   tabela antiga — `[[…/portugal_noentry/deh-<id>|<Nome>]] <lugar> <bandeira>` — com
+   a bandeira derivada de `confianca` (alta 🟢 · média/baixa 🟡 · nenhuma/não
+   determinado 🔴). Resultados negativos mantêm o link, para a evidência ficar
+   acessível. O link só é emitido quando a nota de análise já foi copiada para o
+   vault (`assemble.py` + `vault_copy.py`).
+   A coluna **✓** continua a significar apenas «já revisto na tabela antiga»; o
+   estado de um caso novo lê-se pela célula `nome` (lugar + bandeira) e pelo
+   `results/<id>.json`.
+
+Falta ainda: gerar `tools/packets.json` para os ids novos (o ficheiro atual foi
+gerado fora do repo, para os 110 antigos) — pode ser reconstruído a partir da BD
+e da tabela antiga.
