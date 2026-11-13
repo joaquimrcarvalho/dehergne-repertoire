@@ -1,0 +1,36 @@
+{
+ "id": "deh-domingos-pereira",
+ "name": "Domingos Pereira",
+ "lugar": "Évora (Noviciado de Évora) — provável",
+ "data": "1602-11-12",
+ "confianca": "média",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Provável noviciado de Évora: no Catalogus Primus de Abril de 1603 (ARSI Lus. 44 I, f. 190v, n.º 476) está um noviço «H. Domingos ferrera, natural de Alvito, arcebispado de Évora, entrou em Évora por estudante a 12 de Novembro de 1602, tendo 16 anos, 6 meses de Companhia» — todos os dados (Alvito, idade, data) coincidem com o Domingos Pereira do Dehergne, mas o apelido está escrito «ferrera» (Ferreira), não «Pereira». O catálogo de 1604 volta a listá-lo como irmão coadjutor em S. Antão (Lisboa). A identificação é provável, não certa.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "O catálogo de 1603 (Lus. 44 I) lista, na secção dos noviços de Évora («Provaçam / Hermanos Estudiantes Noviços»), n.º 476: «H. Domingos ferrera nat de Aluito Arçobispado de Euora entro en Euora por estudiante a 12 de Noviembre de 1602. Siendo de 16 anos… tiene de la Compª 6 meses…». O apelido lê-se claramente «ferrera»; Dehergne (n.º 616) dá «Pereira» e cita «Lus. 44 I, 200» (catálogo de 1604), onde este irmão figura como coadjutor em S. Antão. Admitindo que é o mesmo (Alvito + idade + entrada de 1602), o noviciado é Évora. Fica como provável, a confirmar por leitura da cota de Dehergne."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "O nome «Domingos Pereira» não aparece literalmente no catálogo de 1603; o candidato é «H. Domingos ferrera» (f. 190v, n.º 476), natural de Alvito, noviço em Évora desde 12-XI-1602. A grafia do apelido é a única divergência; rever a cota de Dehergne (Lus. 44 I, 200 = catálogo de 1604) e, se possível, imagens de melhor resolução.",
+ "evidencias": [
+  {
+   "citacao": "ARSI Lus. 44 I, Catalogus Primus de Abril de 1603, f. 190v (imagem 190.jpg), n.º 476 — «H. Domingos ferrera nat de Aluito Arçobispado de Euora entro en Euora por estudiante a 12 de Noviembre de 1602. Siendo de 16 anos … tiene de la Compª 6 meses»",
+   "comando": "open \"/Volumes/ARSI/ARSI Lusitania/v2-2025-01-19/LUS. 44 I/190.jpg\"",
+   "o_que_prova": "noviço de Évora, entrado a 12-XI-1602 (se a identificação com Domingos Pereira se confirmar)",
+   "forca": "candidata"
+  },
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 616 — «…l'un né 1587, E. 1603 (Lus. 44 I, 200, emb. 20 mars 1611 [W 585])»",
+   "comando": "python3 tools/packet.py deh-domingos-pereira",
+   "o_que_prova": "data de entrada e cota de Dehergne, sem lugar",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

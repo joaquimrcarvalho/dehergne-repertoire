@@ -11,18 +11,19 @@ Notas de inferência para os missionários portugueses da China cujo `jesuita-en
 
 ## Resumo
 
-- pessoas tratadas: **136**
-- lugar proposto com confiança **alta**: **51** · **média**: **39** · **baixa**: **9** · **não determinado**: **37**
+- pessoas tratadas: **145**
+- lugar proposto com confiança **alta**: **55** · **média**: **41** · **baixa**: **9** · **não determinado**: **40**
 - vinham com sugestão na tabela [[0 Portugal no entry]]: **37** (das quais **35** ficaram com lugar fundamentado)
 
 ### Lugares propostos
 
 | lugar | nº de pessoas |
 |---|---:|
-| Coimbra | 44 |
+| Coimbra | 47 |
 | Lisboa | 39 |
-| não determinado | 22 |
-| Évora | 14 |
+| não determinado | 25 |
+| Évora | 16 |
+| Paris | 1 |
 | «in mari» — admitido a bordo, na viagem de Portugal para a Índia | 1 |
 
 ## Achados transversais
@@ -64,6 +65,7 @@ Notas de inferência para os missionários portugueses da China cujo `jesuita-en
 | [[deh-bartolomeu-de-roboredo]] | Bartolomeu de Roboredo | 688 | Coimbra ou talvez Évora. | **Lisboa (Casa de Provação do Monte Olivete)** | 1625 (catálogo de 1625: «1 mês» de Companhia; confirma-o o catálogo de 1628, onde tem «3 annos» de Companhia) | alta |
 | [[deh-bento-monteiro]] | Bento Monteiro | 561 | — | **Coimbra (Noviciado de Coimbra)** | 1732-06-27 | alta |
 | [[deh-bernardo-osorio]] | Bernardo Osório | 599 | — | **Lisboa (Domus Probationis Ulyssiponensis — noviciado)** | 1689-03-09 | alta |
+| [[deh-diego-goncales]] | Diego Gonçales | 378 | — | **Évora (Noviciado de Évora)** | 1590-04-22 | alta |
 | [[deh-diogo-de-sotomaior]] | Diogo de Sotomaior | 804 | — | **Lisboa (Casa de Provação / Domus Probationis)** | 15 de Março de 1654 (admissão; catálogo trans-tagano de 1654/55, f. 116v, n.º 22) | alta |
 | [[deh-domingos-pinheiro]] | Domingos Pinheiro | 638 | — | **Lisboa (Casa de Provação / Monte Olivete, Cotovia)** | 1704-11-09 | alta |
 | [[deh-estevao-coelho]] | Estêvão Coelho | 185 | em Évora 1606 | **Évora (noviciado do Colégio de Jesus de Évora)** | 1604 (c. Junho de 1604; Dehergne: E. 1604) | alta |
@@ -73,6 +75,7 @@ Notas de inferência para os missionários portugueses da China cujo `jesuita-en
 | [[deh-francisco-barbosa]] | Francisco Barbosa | 72 | — | **Lisboa (Casa de Provação / Domus Probationis)** | 1686-01-21 (lido no catálogo de 1693) | alta |
 | [[deh-francisco-de-cordes]] | Francisco Cordes | 193 | — | **Lisboa (Casa de Provação / Monte Olivete, Cotovia)** | 1704-09-21 | alta |
 | [[deh-francisco-moreira]] | Francisco Moreira | 569 | — | **Coimbra (noviciado do Colégio de Coimbra)** | 1704-01-01 | alta |
+| [[deh-francisco-da-silva-i]] | Francisco da Silva | 773 | — | **Coimbra (Noviciado de Coimbra)** | 1681 | alta |
 | [[deh-francisco-de-lima]] | Francisco de Lima | 472 | — | **Coimbra (noviciado do Colégio de Coimbra)** | 1704-12-26 | alta |
 | [[deh-felix-da-rocha]] | Félix da Rocha | 692 | — | **Lisboa (Noviciado de Lisboa)** | 1728-05-01 | alta |
 | [[deh-felix-jose-pereira]] | Félix-José Pereira | 617 | — | **Lisboa (Casa de Provação / Monte Olivete)** | 14 de Janeiro de 1690 (Dehergne; confirmada pela data de entrada do noviço «Fr. Josephus Pereira», n.º 412, f. 208, da lista de noviços do catálogo de 1690) | alta |
@@ -85,6 +88,7 @@ Notas de inferência para os missionários portugueses da China cujo `jesuita-en
 | [[deh-joao-lopes]] | João Lopes | 490 | — | **Lisboa (Casa de Provação — Domus Probationis Ulyssiponensis)** | 1688-03-16 | alta |
 | [[deh-joao-de-lemos]] | João de Lemos | 463 | — | **Coimbra (Noviciado de Coimbra)** | 1726-06-02 | alta |
 | [[deh-joao-de-loureiro]] | João de Loureiro | 496 | — | **Lisboa (Noviciado de Lisboa)** | 1732-05-03 | alta |
+| [[deh-luis-pinheiro]] | Luís Pinheiro | 639 | — | **Coimbra (Noviciado de Coimbra)** | 1637 | alta |
 | [[deh-luis-de-moura]] | Luís de Moura | 576 | — | **Lisboa (Casa de Provação do Monte Olivete)** | 1635 (Dehergne; o catálogo de Abril de 1636 dá-lhe «10 mezes da Comp.ª») | alta |
 | [[deh-luis-de-sequeira]] | Luís de Sequeira | 761 | — | **Lisboa (Casa de Provação — Domus Probationis Ulyssiponensis)** | 1 de Setembro de 1709 (Dehergne; catálogo de 1711: «ingressus Societ. 1 Sept. 1709») | alta |
 | [[deh-manuel-camello]] | Manuel Camello | 132 | — | **Lisboa (Casa de Provação / Monte Olivete, Cotovia)** | 1699-05-28 (catálogo de 1700); Dehergne e a base dizem 1700 | alta |
@@ -100,6 +104,7 @@ Notas de inferência para os missionários portugueses da China cujo `jesuita-en
 | [[deh-paulo-de-campos]] | Paulo de Campos | 133 | — | **Coimbra (Noviciado de Coimbra)** | 1737-05-02 | alta |
 | [[deh-policarpo-de-sousa]] | Policarpo de Sousa | 811 | — | **Coimbra (Noviciado de Coimbra)** | 1712-10-31 | alta |
 | [[deh-silvestre-furtado]] | Silvestre Furtado | 343 | — | **Lisboa (Domus Probationis Ulyssiponensis — noviciado)** | 1688-11-28 | alta |
+| [[deh-simao-rodrigues-de-azevedo]] | Simão Rodrigues de Azevedo | 718 | — | **Paris** | 1534-08-15 | alta |
 | [[deh-xavier-duarte]] | Xavier Duarte | 269 | — | **Lisboa (Arroios — Noviciado das Missões da Índia, dito Noviciado do Oriente)** | 1736-11-03 (o Dehergne admitia 3 ou 4 de Novembro) | alta |
 | [[deh-alvaro-cabral]] | Álvaro Cabral | 124 | Coimbra 1614 | **Coimbra (Colégio de Jesus — noviciado)** | 1611 (Dehergne); o catálogo de Janeiro de 1614 dá-lhe 3 anos de Companhia → entrada em 1611 | alta |
 | [[deh-amador-fernandes]] | Amador Fernandes | 287 | Coimbra | **Coimbra (Colégio de Coimbra)** | 1651 (o catálogo de 1655 dá-lhe «Ann. Soc. 4») | média |
@@ -110,8 +115,10 @@ Notas de inferência para os missionários portugueses da China cujo `jesuita-en
 | [[deh-caetano-lopes]] | Caetano Lopes | 486 | — | **Coimbra (Colégio de Coimbra) — atribuição provisória** | 1707-02-17 (o catálogo de 1711 situa-o no Colégio de Coimbra) | média |
 | [[deh-diogo-pinto]] | Diogo Pinto | 641 | Santo Antão | **Lisboa (Santo Antão)** | 1561 (provável; ver conflito com a data de Dehergne) | média |
 | [[deh-dionisio-ferreira]] | Dionísio Ferreira | 300 | — | **Lisboa (Arroios — Noviciado das Missões da Índia, dito Noviciado do Oriente)** | 1738-02-05 | média |
+| [[deh-domingos-pereira]] | Domingos Pereira | 616 | — | **Évora (Noviciado de Évora) — provável** | 1602-11-12 | média |
 | [[deh-estevao-lopes]] | Estêvão Lopes | 487 | Coimbra, anotado no Dehergne | **Lisboa (Casa de Provação — noviciado da província; casa do Monte Olivete)** | 1708-03-21 | média |
 | [[deh-francisco-lopes]] | Francisco Lopes | 488 | noviço em Coimbra em 1590 | **Coimbra** | 1590-02 (data de Dehergne; confirmada apenas por via indireta) | média |
+| [[deh-francisco-roiz]] | Francisco Roiz | 702 | — | **Coimbra (Noviciado de Coimbra) — provável** | 1594 | média |
 | [[deh-francisco-simoes]] | Francisco Simões | 785 | — | **Lisboa (Casa de Provação do Monte Olivete)** | 28 de Outubro de 1666 (Dehergne — sem cota de catálogo da Lusitânia) | média |
 | [[deh-francisco-da-costa]] | Francisco da Costa | 210 | — | **Évora (Colégio de Évora)** | 1707-02-09 (o catálogo de 1711 situa-o em Évora) | média |
 | [[deh-goncalo-dias]] | Gonçalo Dias | 253 | Évora 1611 | **Évora (Colégio de Jesus / noviciado de Évora)** | 1608 (Dehergne: E. 1608) | média |
@@ -153,10 +160,12 @@ Notas de inferência para os missionários portugueses da China cujo `jesuita-en
 | [[deh-agostinho-da-silva]] | Agostinho da Silva | 767 | — | **não determinado** | 1740 | nenhuma |
 | [[deh-agostinho-de-avellar]] | Agostinho de Avellar | 54 | — | **não determinado** | 17451207 | nenhuma |
 | [[deh-andre-pereira]] | André Pereira | 615 | — | **— não determinado —** | 17 de Junho de 1707 (Dehergne; catálogo de 1711: «ingressus Societ. 17 Jun. 1707») | nenhuma |
+| [[deh-antonio-lopes-senior]] | António Lopes, sénior | 484 | — | **não determinado** | 1631 | nenhuma |
 | [[deh-antonio-saverio-falcao]] | António Saverio Falcão | 281 | — | **não determinado** | 17430710 | nenhuma |
 | [[deh-antonio-simoes-i]] | António Simões | 782 | — | **— não determinado —** | 1678 (Dehergne) | nenhuma |
 | [[deh-antonio-simoes-ii]] | António Simões | 783 | — | **não determinado** | 17460115 | nenhuma |
 | [[deh-antonio-simoes-iii]] | António Simões | 784 | — | **não determinado** | 17460615 | nenhuma |
+| [[deh-antonio-de-torres]] | António de Torres | 846 | — | **não determinado** | 1620 | nenhuma |
 | [[deh-domingos-da-silva]] | Domingos da Silva | 769 | — | **não determinado** | 17341031 | nenhuma |
 | [[deh-francisco-pina]] | Francisco Pina | 637 | — | **não determinado** | 17450930 | nenhuma |
 | [[deh-francisco-pinto-ii]] | Francisco Pinto | 643 | — | **não determinado** | 17490131 | nenhuma |
@@ -166,6 +175,7 @@ Notas de inferência para os missionários portugueses da China cujo `jesuita-en
 | [[deh-inacio-lobo]] | Inácio Lobo | 479 | ? Não é claro, provavelmente Coimbra o verdadeiro nome será [Inácio Simões](Inácio%20Simões) | **— não determinado —** | 1624 (Dehergne) — não confirmada nos catálogos; reentrada de 1635 não verificada | nenhuma |
 | [[deh-joaquim-de-azevedo]] | Joaquim de Azevedo | 59 | — | **não determinado** | 17460615 | nenhuma |
 | [[deh-jose-galvao]] | José Galvão | 348 | — | **não determinado** | 17431016 | nenhuma |
+| [[deh-jose-simoes]] | José Simões | 787 | — | **não determinado** | 1694-08-28 | nenhuma |
 | [[deh-jose-soares]] | José Soares | 796 | — | **— não determinado —** | Março de 1673 (Dehergne; «63 anos de Religião» em 1736 confirmam 1673) | nenhuma |
 | [[deh-jose-da-silva]] | José da Silva | 778 | — | **não determinado** | 17400225 | nenhuma |
 | [[deh-jose-de-almeida-iii]] | José de Almeida | 22 | — | **não determinado** | 1750 | nenhuma |

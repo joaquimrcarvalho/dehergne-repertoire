@@ -1,0 +1,36 @@
+{
+ "id": "deh-luis-pinheiro",
+ "name": "Luís Pinheiro",
+ "lugar": "Coimbra (Noviciado de Coimbra)",
+ "data": "1637",
+ "confianca": "alta",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Noviço em Coimbra: no «Catalogo 1 da Provincia de Portugal feito na Congregação de 1639» (ARSI Lus. 44 II, f. 581, n.º 327) está na secção «Noviços» que fecha a série do Colégio de Coimbra, imediatamente antes do Colégio de Évora: «Fr. Luiz Pinheiro de Esqueira, Bispado de Coimbra, idade 15 annos, forças mediocres.» Dehergne dava «E. 1637 (Lus. 44 II, 612v)» sem lugar.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "O catálogo da província de 1639 (Lus. 44 II, ff. 570-592v) está organizado por casas; cada colégio termina com a sua lista de noviços. O n.º 327 (f. 581, imagem 0580v-0581.jpg) — «Fr. Luiz Pinheiro de Esqueira, Bispado de Coimbra, idade 15 annos, forças mediocres» — está precisamente na secção «Noviços» que fecha a série do Colégio de Coimbra, antes do «Colégio de Évora». É o único Luís Pinheiro do catálogo, e a naturalidade (Esgueira) confirma a identificação. Portanto: noviciado de Coimbra, entrada de 1637."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "",
+ "evidencias": [
+  {
+   "citacao": "ARSI Lus. 44 II, «Catalogo 1 da Provincia de Portugal feito na Congregação de 1639», f. 581 (imagem 0580v-0581.jpg), n.º 327: «Fr. Luiz Pinheiro de Esqueira, Bispado de Coimbra, idade 15 annos, forças mediocres» — secção «Noviços» do Colégio de Coimbra (n.os 324-335), antes do Colégio de Évora",
+   "comando": "open \"/Volumes/ARSI/ARSI Lusitania/v2-2025-01-19/LUS. 44 II_continuação pedida no ARSI_Gato de Pinho, Inês/0580v-0581.jpg\"",
+   "o_que_prova": "noviciado de Coimbra e entrada de 1637",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 639 — «N. Esgueira, d. de Coïmbre, 1623 -E. 1637 (Lus. 44 II, 612v)»",
+   "comando": "python3 tools/packet.py deh-luis-pinheiro",
+   "o_que_prova": "data de entrada segundo Dehergne, sem lugar",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

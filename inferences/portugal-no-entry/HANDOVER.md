@@ -297,3 +297,46 @@ registo impresso BNP 231 pode cobrir) e o único «sem atributo» com E. nesse i
   E. 1754 Aguiar), nenhum localizável no registo.
 - **Índice**: 136 pessoas (51 alta · 39 média · 9 baixa · 37 não determinado).
 - **Ferramenta**: `packets_build.py` passou a 136 entradas.
+
+### Lote LUS ≤ 47 (2026-11-13, manhã) — casos anteriores a 1711 resolvidos nos catálogos do SSD
+
+Filtro: casos da lista sem nota e sem `-ref`, com cota `Lus. ≤ 47` cujo volume está no SSD
+(LUS 39, 40, 40a/b, 41, 41a/b, 42, 43 II a/b, 44 I/II, 45, 46, 46a, 47). Método: ler o
+catálogo **do ano de entrada ou do ano seguinte** (T1/T2/T3 por casas, com as listas de
+noviços no fim de cada colégio), ou os **suplementos** (T6/T7) imediatamente posteriores.
+
+**Resolvidos (6):**
+- `deh-francisco-da-silva-i` → **Coimbra**, 1681, alta. Lus. 46, f. 61 (img. 061.jpg), n.º 226,
+  «Fratres Novitii Scholares» do Colégio de Coimbra: «Fr. Franciscus da Sylva. Lamecensis…
+  an. 17. Societ. incipit 1.um Probationis an.».
+- `deh-simao-rodrigues-de-azevedo` → **Paris**, 15-VIII-1534, alta. Co-fundador; Dehergne n.º 718
+  diz «E. 15 août 1534, Paris et 27 sept. 1540, Rome» (a Companhia só foi aprovada em 1540).
+- `deh-diego-goncales` → **Évora**, 22-IV-1590, alta. Lus. 44 I, f. 34 (img. 053v.jpg), «Supplementa
+  I & II Catalogi» Jan. 1591, «Collegio de Euora / Nouiços estudantis», n.º 1: «Diego gz de la
+  ciudad de Tauira [Tavira]… Entró de la Compª a 22 de Abril de 90». (Idade lida 19 ≠ nasc. 1568 —
+  divergência registada.)
+- `deh-domingos-pereira` → **Évora**, 12-XI-1602, média (provável). Lus. 44 I, f. 190v (img. 190.jpg),
+  n.º 476: «H. Domingos ferrera nat de Aluito… entro en Euora por estudiante a 12 de Noviembre de 1602».
+  Tudo coincide (Alvito, idade, data) menos o apelido, escrito «ferrera»; Dehergne n.º 616 cita
+  Lus. 44 I, 200 (catálogo de 1604, onde figura como coadjutor em S. Antão).
+- `deh-francisco-roiz` → **Coimbra**, 1594, média (provável). Lus. 44 I, f. ~142 (img. 141.jpg), n.º 366,
+  «Hermanos Estudiantes» do Colégio de Coimbra: «H. Frco Roiz de Fan, Arcebapado de Braga… da Compª 3,
+  oye el 2º curso de Artes». Os suplementos de 1594 (ff. 105-108) só cobrem entradas de 1592-93.
+- `deh-luis-pinheiro` → **Coimbra**, 1637, alta. Lus. 44 II, f. 581 (img. 0580v-0581.jpg), n.º 327,
+  secção «Noviços» que fecha o Colégio de Coimbra: «Fr. Luiz Pinheiro de Esqueira, Bispado de Coimbra,
+  idade 15 annos». (A cota de Dehergne, f. 612v, é já do catálogo de 1642.)
+
+**Negativos documentados (3):**
+- `deh-antonio-de-torres` (E. 1620): ausente do T1 de 1622 (Lus. 44 II, ff. 383-404, leitura integral
+  + índice coevo f. 404v). Hipótese: entrada no Oriente (Goa/Macau); Dehergne não dá cota portuguesa.
+- `deh-antonio-lopes-senior` (E. 1631): ausente do catálogo de 1633 (Lus. 44 II, ff. 481-511),
+  incluindo as três listas de noviços. Dehergne cita só JS 25, 161. Hipótese: entrada no Oriente.
+- `deh-jose-simoes` (E. 28-VIII-1694): sem «Simões» no T1 de 1696 (Lus. 46, ff. 319-349); o único
+  bloco ilegível é o n.º 550-553 (f. 342). Dehergne cita JS 134, 435. Acção: pedir scan do f. 342.
+
+**Bloqueados (cotas em volumes ausentes do SSD):** bento-de-matos (Lus. 6), miguel-soares (Lus. 19),
+bento-de-gois (Lus. 25), joao-de-borgia-kouo (Lus. 24), manuel-ferreira e manuel-osorio-ii (Lus. 29),
+francisco-rodrigues (Lus. 13/15), luis-de-carvalho-i/ii e manuel-oliveira (Lus. 49),
+inacio-de-sousa (Lus. 48).
+
+**Índice após o lote:** 145 pessoas (55 alta · 41 média · 9 baixa · 40 não determinado).

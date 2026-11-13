@@ -1,0 +1,36 @@
+{
+ "id": "deh-diego-goncales",
+ "name": "Diego Gonçales",
+ "lugar": "Évora (Noviciado de Évora)",
+ "data": "1590-04-22",
+ "confianca": "alta",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Entrou na Companhia a 22 de Abril de 1590 e foi noviço estudante em Évora: no «Supplemento del primer Catalogo…» de Janeiro de 1591 (ARSI Lus. 44 I, f. 34) aparece como n.º 1 da secção «Collegio de Euora — Nouiços estudantis»: «Diego gz de la ciudad de Tauira [Tavira], bispado del Algarue, de 19 años… Entró de la Compª a 22 de Abril de 90». Dehergne dava «E. 1590 (Lus. 44 I, 234)» sem lugar.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "O suplemento de Janeiro de 1591 aos catálogos de 1590 (ARSI Lus. 44 I, ff. 34-37) lista os que entraram depois do catálogo trienal. O f. 34 (imagem 053v.jpg) abre com «Collegio de Euora / Nouiços estudantis»; o n.º 1 é «Diego gz de la ciudad de Tauira, bispado del Algarue, de 19 años… Entró de la Compª a 22 de Abril de 90». Nome, origem algarvia, data e secção (noviços de Évora) provam o noviciado. A idade lida (19 anos) não bate com o nascimento de 1568 que Dehergne dá — provável arredondamento ou erro do copista."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "",
+ "evidencias": [
+  {
+   "citacao": "ARSI Lus. 44 I, «Supplementa I & II Catalogi», Janeiro de 1591, f. 34 (imagem 053v.jpg) — «Collegio de Euora / Nouiços estudantis», n.º 1: «Diego gz de la ciudad de Tauira, bispado del Algarue, de 19 años, de buenas fuerças. Entró de la Compª a 22 de Abril de 90…»",
+   "comando": "open \"/Volumes/ARSI/ARSI Lusitania/v2-2025-01-19/LUS. 44 I/053v.jpg\"",
+   "o_que_prova": "noviciado de Évora e data de entrada 22-IV-1590",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 378 — «N. Tavila, d. d'Algarve, 1568 -E. 1590 (Lus. 44 I, 234)»",
+   "comando": "python3 tools/packet.py deh-diego-goncales",
+   "o_que_prova": "data de entrada segundo Dehergne, sem lugar",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

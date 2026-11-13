@@ -1,0 +1,30 @@
+{
+ "id": "deh-simao-rodrigues-de-azevedo",
+ "name": "Simão Rodrigues de Azevedo",
+ "lugar": "Paris",
+ "data": "1534-08-15",
+ "confianca": "alta",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Co-fundador da Companhia: entrou em Paris, a 15 de Agosto de 1534, com Santo Inácio e os primeiros companheiros — não num noviciado português (o noviciado só existe depois da aprovação da Companhia, em 1540). Dehergne dá «E. 15 août 1534, Paris».",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Simão Rodrigues de Azevedo foi um dos primeiros companheiros de Inácio de Loyola em Paris (1534); a Companhia só foi aprovada em 1540. O seu «lugar de entrada» é, por isso, Paris, e não qualquer casa de noviciado portuguesa. A notícia do Dehergne (n.º 718) diz expressamente: «E. 15 août 1534, Paris et 27 sept. 1540 [ignoramos], Rome»."
+  }
+ ],
+ "biografia": "Co-fundador da Companhia de Jesus (Paris, 1534); primeiro provincial de Portugal. Ver Rodrigues, HCJAP.",
+ "nao_encontrado": "",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 718 — «E. 15 août 1534, Paris et 27 sept. 1540 [ignoramos], Rome»",
+   "comando": "python3 tools/packet.py deh-simao-rodrigues-de-azevedo",
+   "o_que_prova": "entrada em Paris, a 15 de Agosto de 1534",
+   "forca": "direta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

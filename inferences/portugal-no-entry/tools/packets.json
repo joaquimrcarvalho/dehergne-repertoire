@@ -21021,5 +21021,1215 @@
    }
   ],
   "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-jose-de-sousa.md"
+ },
+ "deh-francisco-da-silva-i": {
+  "pid": "deh-francisco-da-silva-i",
+  "name": "Francisco da Silva",
+  "sex": "m",
+  "source": "dehergne-s",
+  "inside": "dehergne-notices-s",
+  "line": 1250,
+  "groupname": "n",
+  "current_jesuita_entrada": [
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "1681",
+    "obs": ""
+   }
+  ],
+  "dehergne_no": "773",
+  "dehergne_text": "Silva, Francisco da (port.) (I) P. 773 Tchang Fang-tsi K'al-Cheng (Pf.). N. 1665, Lamego -E. 1681 (Lus. 46, 126v), si c'est bien lui. En 1692, Nankin, Soochow, Shanghai, Sungkiang (confusion avec le P. Francisco Simôes?)., en 1702, il accompagne le P. Posateri qui va être sacré à Macao., 1724, Kiang-nan, exilé à la persécution (Pf.). P. (en 1700 et 1701, il était encore scolastique à Goa, JS 25, 246v). Pf. 465, citant LEP III, 365., la note de Pf. 466 laisse entendre, avec Colombel, mais à tort, qu'il pourrait bien s'agir de Mgr Ant. da Sylva. Il reste étonnant qu'on ne trouve pas ce P. Francisco aux catal. de Chine de 1691, 1692, 1702, 1706 (JS 26, 55., 134), ni à ceux du Japon de 1685, 1691.",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Padre",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nome-chines",
+    "v": "Tchang Fang-tsi K'ai-Cheng",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q117591",
+    "d": "16650000",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Lamego",
+    "d": "1665",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "1681",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q16666",
+    "d": "16920000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Nanquim",
+    "d": "1692",
+    "obs": "Dehergne pergunta e é confusão com Francisco Simões"
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q42622",
+    "d": "16920000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Soochow",
+    "d": "1692",
+    "obs": "Dehergne pergunta e é confusão com Francisco Simões"
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q8686",
+    "d": "16920000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Shanghai",
+    "d": "1692",
+    "obs": "Dehergne pergunta e é confusão com Francisco Simões"
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q11104671",
+    "d": "16920000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Sungkiang",
+    "d": "1692",
+    "obs": "Dehergne pergunta e é confusão com Francisco Simões"
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q1171",
+    "d": "17000000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Goa",
+    "d": "1700",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q1171",
+    "d": "17010000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Goa",
+    "d": "1701",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q14773",
+    "d": "17020000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Macau",
+    "d": "1702",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "773",
+    "d": "0",
+    "obs": "Silva, Francisco da (port.) (I) P. 773 Tchang Fang-tsi K'al-Cheng (Pf.). N. 1665, Lamego -E. 1681 (Lus. 46, 126v), si c'est bien lui. En 1692, Nankin, Soochow, Shanghai, Sungkiang (confusion avec le P. Francisco Simôes?)., en 1702, il accompagne le P. Posateri qui va être sacré à Macao., 1724, Kiang-nan, exilé à la persécution (Pf.). P. (en 1700 et 1701, il était encore scolastique à Goa, JS 25, 246v). Pf. 465, citant LEP III, 365., la note de Pf. 466 laisse entendre, avec Colombel, mais à tort, qu'il pourrait bien s'agir de Mgr Ant. da Sylva. Il reste étonnant qu'on ne trouve pas ce P. Francisco aux catal. de Chine de 1691, 1692, 1702, 1706 (JS 26, 55., 134), ni à ceux du Japon de 1685, 1691."
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-francisco-da-silva-i.md"
+ },
+ "deh-simao-rodrigues-de-azevedo": {
+  "pid": "deh-simao-rodrigues-de-azevedo",
+  "name": "Simão Rodrigues de Azevedo",
+  "sex": "m",
+  "source": "dehergne-r",
+  "inside": "dehergne-notices-r",
+  "line": 1572,
+  "groupname": "n",
+  "current_jesuita_entrada": [],
+  "dehergne_no": "718",
+  "dehergne_text": "\"\"\"\n            Rodrlgues de Azevedo, Simâo (port.) (I) P. 718\n            N. Vouzela (Beira Alta), 1510,\n            venu à Paris en 1527, devient compagnon de Saint Ignace de Loyola en 1532\n               (la Compagnie n'étant approuvée qu'en 1540 par la Bulle du 27 sept. 1540).\n            M. A. 5 oct. 1536, Paris.\n            E. 15 août 1534, Paris et 27 sept. 1540 [ignoramos], Rome.\n               « Fondateur et premier provincial de la province du Portugal, et, à ce\n               titre, supérieur et provincial des jésuites « des Indes », auxquels il\n               devait primitivement se joindre, sur l'ordre du fondateur de la\n               Compagnie, à la fin de 1547.\n            P. 24 juin 1537, Venise -\n            V. Evora, 25 déc. 1545, pr. (Lus. 1, 58 et 2, 341).\n            M. Lisbonne, 15 juill. 1579 (Lus. 58, 8v-9., HS 42, 19).\n            Xavier I, 4*., Scaduto.\n            Rodrigues, Francisco, Histôria da Companhia de Jésus na Assistência de Portugal, Porto, t. I, 1931, avec portrait. Etc. Nous le citons en tant que supérieur et organisateur de la mission « des Indes\"\"\"",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Padre",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q1012714",
+    "d": "15100000",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Vouzela, diocese de Viseu",
+    "d": "1510",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q90",
+    "d": "15270000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Paris",
+    "d": "1527",
+    "obs": ""
+   },
+   {
+    "t": "grau-academico",
+    "v": "Mestre em Artes",
+    "d": "1536",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q90",
+    "d": "15360000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Paris",
+    "d": "1536",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-fundador@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q90",
+    "d": "15340815",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-fundador",
+    "v": "Paris",
+    "d": "15340815",
+    "obs": "a ordem ainda não tinha sido aprovada, data do primeiro juramento"
+   },
+   {
+    "t": "jesuita-cargo",
+    "v": "Provincial da província de Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-cargo",
+    "v": "Superior dos jesuítas da Índia",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-cargo",
+    "v": "Provincial dos jesuítas da Índia",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-ordenacao-padre@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q641",
+    "d": "15370624",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-ordenacao-padre",
+    "v": "Veneza",
+    "d": "15370624",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos",
+    "v": "4V",
+    "d": "15451225",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos-local@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q179948",
+    "d": "15451225",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos-local",
+    "v": "Évora",
+    "d": "15451225",
+    "obs": ""
+   },
+   {
+    "t": "morte@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q597",
+    "d": "15790715",
+    "obs": ""
+   },
+   {
+    "t": "morte",
+    "v": "Lisboa",
+    "d": "15790715",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "718",
+    "d": "0",
+    "obs": "\"\"\"\n            Rodrlgues de Azevedo, Simâo (port.) (I) P. 718\n            N. Vouzela (Beira Alta), 1510,\n            venu à Paris en 1527, devient compagnon de Saint Ignace de Loyola en 1532\n               (la Compagnie n'étant approuvée qu'en 1540 par la Bulle du 27 sept. 1540).\n            M. A. 5 oct. 1536, Paris.\n            E. 15 août 1534, Paris et 27 sept. 1540 [ignoramos], Rome.\n               « Fondateur et premier provincial de la province du Portugal, et, à ce\n               titre, supérieur et provincial des jésuites « des Indes », auxquels il\n               devait primitivement se joindre, sur l'ordre du fondateur de la\n               Compagnie, à la fin de 1547.\n            P. 24 juin 1537, Venise -\n            V. Evora, 25 déc. 1545, pr. (Lus. 1, 58 et 2, 341).\n            M. Lisbonne, 15 juill. 1579 (Lus. 58, 8v-9., HS 42, 19).\n            Xavier I, 4*., Scaduto.\n            Rodrigues, Francisco, Histôria da Companhia de Jésus na Assistência de Portugal, Porto, t. I, 1931, avec portrait. Etc. Nous le citons en tant que supérieur et organisateur de la mission « des Indes\"\"\""
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-simao-rodrigues-de-azevedo.md"
+ },
+ "deh-domingos-pereira": {
+  "pid": "deh-domingos-pereira",
+  "name": "Domingos Pereira",
+  "sex": "m",
+  "source": "dehergne-p",
+  "inside": "dehergne-notices-p",
+  "line": 604,
+  "groupname": "n",
+  "current_jesuita_entrada": [],
+  "dehergne_no": "616",
+  "dehergne_text": "Pereira, Domingos (port.) fr. coadj. 616 M. en Chine, « in flumine Coam » [Yang-tseu-kiang?], 3 déc. 1667 (HS 48, 33v). Nous connaissons deux fr. coadj. de ce nom, nés tous deux à Alveito, dioc. d'Evora, l'un en 1587, l'autre en 1612., E., le plus âgé en 1603 (Lus. 44 I, 200, emb. 20 mars 1611 [W 585]), l'autre en 1631 (Lus. 44 II, 501) [sans parler d'un autre frère, aussi portugais, embarqué « pour les Indes » sur le S. Bartolomeu le 4 avril 1593 (W 340)].",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Frade Coadjutor",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "morte@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q148",
+    "d": "16671203",
+    "obs": ""
+   },
+   {
+    "t": "morte",
+    "v": "China (rio Coam [Yang-tseu-kiang?])",
+    "d": "16671203",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "616",
+    "d": "0",
+    "obs": "Pereira, Domingos (port.) fr. coadj. 616 M. en Chine, « in flumine Coam » [Yang-tseu-kiang?], 3 déc. 1667 (HS 48, 33v). Nous connaissons deux fr. coadj. de ce nom, nés tous deux à Alveito, dioc. d'Evora, l'un en 1587, l'autre en 1612., E., le plus âgé en 1603 (Lus. 44 I, 200, emb. 20 mars 1611 [W 585]), l'autre en 1631 (Lus. 44 II, 501) [sans parler d'un autre frère, aussi portugais, embarqué « pour les Indes » sur le S. Bartolomeu le 4 avril 1593 (W 340)]."
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-domingos-pereira.md"
+ },
+ "deh-diego-goncales": {
+  "pid": "deh-diego-goncales",
+  "name": "Diego Gonçales",
+  "sex": "m",
+  "source": "dehergne-g",
+  "inside": "dehergne-notices-g",
+  "line": 1032,
+  "groupname": "n",
+  "current_jesuita_entrada": [
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "1590",
+    "obs": ""
+   }
+  ],
+  "dehergne_no": "378",
+  "dehergne_text": "Gonçales (Gonçalves), Diego (port.) P. 378 N. Tavila, d. d'Algarve, 1568 -E. 1590 (Lus. 44 I, 234). M. en 1611, dans la rivière de « Tchin tcheou », Fukien, en route vers le Japon (Pf. 125). Schutte, 343 l'appelle Dom[ingos]. Gon- ÇALVEZ. Il y a un Diogo Gonçalves (port.) emb., non prêtre, le 4 avril 1591 (W 316).",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Padre",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nome",
+    "v": "Diego Gonçalves",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q372840",
+    "d": "15680000",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Tavira",
+    "d": "1568",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "1590",
+    "obs": ""
+   },
+   {
+    "t": "morte@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q1031649",
+    "d": "16110000",
+    "obs": ""
+   },
+   {
+    "t": "morte",
+    "v": "Fukien (Rio de «Tchin-tcheou»)",
+    "d": "1611",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "378",
+    "d": "0",
+    "obs": "Gonçales (Gonçalves), Diego (port.) P. 378 N. Tavila, d. d'Algarve, 1568 -E. 1590 (Lus. 44 I, 234). M. en 1611, dans la rivière de « Tchin tcheou », Fukien, en route vers le Japon (Pf. 125). Schutte, 343 l'appelle Dom[ingos]. Gon- ÇALVEZ. Il y a un Diogo Gonçalves (port.) emb., non prêtre, le 4 avril 1591 (W 316)."
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-diego-goncales.md"
+ },
+ "deh-antonio-de-torres": {
+  "pid": "deh-antonio-de-torres",
+  "name": "António de Torres",
+  "sex": "m",
+  "source": "dehergne-t",
+  "inside": "dehergne-notices-t",
+  "line": 894,
+  "groupname": "n",
+  "current_jesuita_entrada": [
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "16200000",
+    "obs": ""
+   }
+  ],
+  "dehergne_no": "846",
+  "dehergne_text": "Torres, Antonio de (port.) fr. coadj. 846 N. « Turres Veteres », Torres Vedras, 1592 -E, 1620. Le catal. de 1654 dit qu'il fut deux ans au Tchampa et qu'il est maintenant procureur de la vice-province de Chine (JS. 25, 162)., en 1660 et 1666, socius du procureur de la vice-province à Macao (JS 134, 344., JS 25, 168v)., en 1669, au Siam (JS 26, 36), qu'il quitte avec Tissanier, 17 juin 1675. V. « Amacao », 5 févr. 1639, c. temp. (Lus. 28, 40). M. 12 déc. 1680 (AHU ms 1659, f> 109., JS 48, 122: à Macao). ZUBILLAGA I, 628.",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Frade Coadjutor",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q917319",
+    "d": "15920000",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Torres Vedras",
+    "d": "15920000",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "16200000",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q216786",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Tchampa",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-cargo",
+    "v": "Procurador da Vice-província da China",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-cargo",
+    "v": "Socius do procurador da vice-província",
+    "d": "16600000",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-cargo",
+    "v": "Socius do procurador da vice-província",
+    "d": "16660000",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q14773",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Macau",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q869",
+    "d": "16690000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Sião",
+    "d": "16690000",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q869",
+    "d": "16750617",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Sião",
+    "d": "16750617",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos",
+    "v": "Coadjutor Temporal",
+    "d": "16390205",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos-local@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q14773",
+    "d": "16390205",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos-local",
+    "v": "Macau",
+    "d": "16390205",
+    "obs": ""
+   },
+   {
+    "t": "morte@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q14773",
+    "d": "16801212",
+    "obs": ""
+   },
+   {
+    "t": "morte",
+    "v": "Macau",
+    "d": "16801212",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "846",
+    "d": "0",
+    "obs": "Torres, Antonio de (port.) fr. coadj. 846 N. « Turres Veteres », Torres Vedras, 1592 -E, 1620. Le catal. de 1654 dit qu'il fut deux ans au Tchampa et qu'il est maintenant procureur de la vice-province de Chine (JS. 25, 162)., en 1660 et 1666, socius du procureur de la vice-province à Macao (JS 134, 344., JS 25, 168v)., en 1669, au Siam (JS 26, 36), qu'il quitte avec Tissanier, 17 juin 1675. V. « Amacao », 5 févr. 1639, c. temp. (Lus. 28, 40). M. 12 déc. 1680 (AHU ms 1659, f> 109., JS 48, 122: à Macao). ZUBILLAGA I, 628."
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-antonio-de-torres.md"
+ },
+ "deh-antonio-lopes-senior": {
+  "pid": "deh-antonio-lopes-senior",
+  "name": "António Lopes, sénior",
+  "sex": "m",
+  "source": "dehergne-l",
+  "inside": "dehergne-notices-l",
+  "line": 1425,
+  "groupname": "n",
+  "current_jesuita_entrada": [
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "1631",
+    "obs": ""
+   }
+  ],
+  "dehergne_no": "484",
+  "dehergne_text": "\"\"\"\n            Lopes (Lopez), Antonio, senior (port.) (I) P.\n            N. Taveiro, d. de Coïmbre, 1618.,\n            E. 1631 (JS 25, 161).\n            Arr. ? ., 1660-1662,\n            missionnaire au Hainan.,\n            1665, collège de Macao.,\n            naufrage en 1667 (JS 48, 103).,\n            1669, Macao (JS 25, 36)., 1673,\n            Hainan.\n            V. «Amacai», Macao, 5 févr. 1657,\n            c. spir. (Lus. 23, 14): Lopes.\n            M. 7 juin 1677, Macao (AHU ms 1659, f° 109).\n            Lus. 44 II, 648, catal. de 1645, l'a oublié.\n               Il ne connaît que le P. de ce nom\n               N. 1609, Cartaxo, d. de Lisbonne et\n               E. 1625, que Lus. 45, 22v dit N. 1605.\"\"\"",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Padre",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nome",
+    "v": "António Lopez",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q979492",
+    "d": "16180000",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Taveiro, diocese de Coimbra",
+    "d": "1618",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "1631",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q42200",
+    "d": "16600000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Hainan",
+    "d": "1660",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q42200",
+    "d": "16620000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Hainan",
+    "d": "1662",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q14773",
+    "d": "16650000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Macau (colégio)",
+    "d": "1665",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "[Naufrágio]",
+    "d": "1667",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q14773",
+    "d": "16690000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Macau",
+    "d": "1669",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q42200",
+    "d": "16730000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Hainan",
+    "d": "1673",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos",
+    "v": "coadjutor espiritual",
+    "d": "16570205",
+    "obs": "mas a entrada diz que é Padre"
+   },
+   {
+    "t": "jesuita-votos-local@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q14773",
+    "d": "16570205",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos-local",
+    "v": "Macau",
+    "d": "16570205",
+    "obs": ""
+   },
+   {
+    "t": "morte@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q14773",
+    "d": "16770607",
+    "obs": ""
+   },
+   {
+    "t": "morte",
+    "v": "Macau",
+    "d": "16770607",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "484",
+    "d": "0",
+    "obs": "\"\"\"\n            Lopes (Lopez), Antonio, senior (port.) (I) P.\n            N. Taveiro, d. de Coïmbre, 1618.,\n            E. 1631 (JS 25, 161).\n            Arr. ? ., 1660-1662,\n            missionnaire au Hainan.,\n            1665, collège de Macao.,\n            naufrage en 1667 (JS 48, 103).,\n            1669, Macao (JS 25, 36)., 1673,\n            Hainan.\n            V. «Amacai», Macao, 5 févr. 1657,\n            c. spir. (Lus. 23, 14): Lopes.\n            M. 7 juin 1677, Macao (AHU ms 1659, f° 109).\n            Lus. 44 II, 648, catal. de 1645, l'a oublié.\n               Il ne connaît que le P. de ce nom\n               N. 1609, Cartaxo, d. de Lisbonne et\n               E. 1625, que Lus. 45, 22v dit N. 1605.\"\"\""
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-antonio-lopes-senior.md"
+ },
+ "deh-francisco-roiz": {
+  "pid": "deh-francisco-roiz",
+  "name": "Francisco Roiz",
+  "sex": "m",
+  "source": "dehergne-r",
+  "inside": "dehergne-notices-r",
+  "line": 1126,
+  "groupname": "n",
+  "current_jesuita_entrada": [
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "1594",
+    "obs": ""
+   }
+  ],
+  "dehergne_no": "702",
+  "dehergne_text": "(Citons aussi, parce qu'en tant que procureur du Japon, il eut à traiter des finances de la mission de Chine, un P. Francisco Roiz, N. à Fan, d. de Braga, 1578., E. 1594 (Lus. 44, 141v)., lui — ou un homonyme — fut pr. des 4 V. en 1603 (JS 25, 64v) et procureur du Japon en 1606 (DI. XII, 987)., il n'est plus au catal. du Japon de 1614 (JS 25, 99c), sans doute M. sept. 1706, avant de débrquer à Lisbonne.",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Padre",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q1022585",
+    "d": "15780000",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Fão, diocese de Braga",
+    "d": "1578",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "1594",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-tarefa",
+    "v": "Trata das finanças da missão da China",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos",
+    "v": "4V",
+    "d": "1603",
+    "obs": "ele ou um homónimo"
+   },
+   {
+    "t": "jesuita-cargo",
+    "v": "Procurador do Japão",
+    "d": "1606",
+    "obs": ""
+   },
+   {
+    "t": "morte",
+    "v": "[No mar]",
+    "d": "17060900",
+    "obs": "sic, deve ser um erro por 1606?"
+   },
+   {
+    "t": "dehergne",
+    "v": "702",
+    "d": "0",
+    "obs": "(Citons aussi, parce qu'en tant que procureur du Japon, il eut à traiter des finances de la mission de Chine, un P. Francisco Roiz, N. à Fan, d. de Braga, 1578., E. 1594 (Lus. 44, 141v)., lui — ou un homonyme — fut pr. des 4 V. en 1603 (JS 25, 64v) et procureur du Japon en 1606 (DI. XII, 987)., il n'est plus au catal. du Japon de 1614 (JS 25, 99c), sans doute M. sept. 1706, avant de débrquer à Lisbonne."
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-francisco-roiz.md"
+ },
+ "deh-jose-simoes": {
+  "pid": "deh-jose-simoes",
+  "name": "José Simões",
+  "sex": "m",
+  "source": "dehergne-s",
+  "inside": "dehergne-notices-s",
+  "line": 1596,
+  "groupname": "n",
+  "current_jesuita_entrada": [
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "16940828",
+    "obs": ""
+   }
+  ],
+  "dehergne_no": "787",
+  "dehergne_text": "\"\"\"\n                     Simões (Simõens), José (port.) P. 787\n                     Mou Jo-chô Tai-Lai (Rosso, p. 287).,\n                     Pf.: Mou Jo-ché.,\n                     M 443, 676 l'appelle Stephanus Simonens, Mo.\n                     N. Lamego, 12 avril 1676 (JS 134, 435), ou Coïmbre (JS 134, 438).,\n                     N. « Lusitanus e monte Stellarum » (JS 134, 413v) = Serra da Estrela.\n                     E. 28 août 1694 (JS 134, 435).\n                     Arr. 12 oct. 1705.,\n                     Lintsing, juin 1707 (SF VII, 1233).,\n                     23 juin 1707, Pékin.,\n                     1713, Nanchang (Nan-tch'ang fou, Kiang-si) (JS 175, 79).,\n                     1721, procureur de la vice-province (JS 25, 277v).,\n                     vice-provincial du Japon quand le provincial Pirès part en Cochinchine, 1724-1725 (SF VI 629).,\n                     en 1737, après 14 ans de mission en Chine «ab anno 1704 ad annum 1715» était au Séminaire de Macao (JS 134, 434),\n                     vers 1751, Pékin (Krahl p. 67).,\n                     en 1751, élu procureur du Japon et de Chine au Portugal (JS 134, 438).\n                     P. 1699, aux Indes (Goa 25, 373).\n                     V. on trouve les formules de Jos. Simoes,\n                     Can cheu (Kanchow), 31 mars 1709, pr. (Lus. 13, 130),\n                     et de Jos. Simoens, Macao, 8 mars 1716, pr. (Lus. 13, 425)\n                     (le 2 févr. 1716 dit JS 134, 435 suivi par Pf., à tort).\n                     Fils de Sebastiao Simôes de Carvalho et de Esperança Rebela.\n                     Pf. 611.\"\"\"",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Padre",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nome-chines",
+    "v": "Mou Jo-chö Tai-Lai",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nome-chines",
+    "v": "Simoens, Mo",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q117591",
+    "d": "16760412",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Lamego",
+    "d": "16760412",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "16940828",
+    "obs": ""
+   },
+   {
+    "t": "chegada",
+    "v": "?",
+    "d": "17051012",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q1207099",
+    "d": "17070600",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Lintsing",
+    "d": "17070600",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q956",
+    "d": "17070623",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Pequim",
+    "d": "17070623",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q171943",
+    "d": "17130000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Nanchang",
+    "d": "1713",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-cargo",
+    "v": "Procurador da Vice-província da China",
+    "d": "1721",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-cargo",
+    "v": "Vice-provincial do Japão",
+    "d": "1724",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-cargo",
+    "v": "Vice-provincial do Japão",
+    "d": "1725",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q14773",
+    "d": "17370000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Macau (seminário)",
+    "d": "1737",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q956",
+    "d": "17510000",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Pequim",
+    "d": "1751",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-cargo",
+    "v": "Procurador do Japão e da China em Portugal",
+    "d": "1751",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-ordenacao-padre@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q668",
+    "d": "16990000",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-ordenacao-padre",
+    "v": "Índia",
+    "d": "1699",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos",
+    "v": "4V",
+    "d": "17090331",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos-local@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q363166",
+    "d": "17090331",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-votos-local",
+    "v": "Can cheu (Kanchow)",
+    "d": "17090331",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "787",
+    "d": "0",
+    "obs": "\"\"\"\n                     Simões (Simõens), José (port.) P. 787\n                     Mou Jo-chô Tai-Lai (Rosso, p. 287).,\n                     Pf.: Mou Jo-ché.,\n                     M 443, 676 l'appelle Stephanus Simonens, Mo.\n                     N. Lamego, 12 avril 1676 (JS 134, 435), ou Coïmbre (JS 134, 438).,\n                     N. « Lusitanus e monte Stellarum » (JS 134, 413v) = Serra da Estrela.\n                     E. 28 août 1694 (JS 134, 435).\n                     Arr. 12 oct. 1705.,\n                     Lintsing, juin 1707 (SF VII, 1233).,\n                     23 juin 1707, Pékin.,\n                     1713, Nanchang (Nan-tch'ang fou, Kiang-si) (JS 175, 79).,\n                     1721, procureur de la vice-province (JS 25, 277v).,\n                     vice-provincial du Japon quand le provincial Pirès part en Cochinchine, 1724-1725 (SF VI 629).,\n                     en 1737, après 14 ans de mission en Chine «ab anno 1704 ad annum 1715» était au Séminaire de Macao (JS 134, 434),\n                     vers 1751, Pékin (Krahl p. 67).,\n                     en 1751, élu procureur du Japon et de Chine au Portugal (JS 134, 438).\n                     P. 1699, aux Indes (Goa 25, 373).\n                     V. on trouve les formules de Jos. Simoes,\n                     Can cheu (Kanchow), 31 mars 1709, pr. (Lus. 13, 130),\n                     et de Jos. Simoens, Macao, 8 mars 1716, pr. (Lus. 13, 425)\n                     (le 2 févr. 1716 dit JS 134, 435 suivi par Pf., à tort).\n                     Fils de Sebastiao Simôes de Carvalho et de Esperança Rebela.\n                     Pf. 611.\"\"\""
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-jose-simoes.md"
+ },
+ "deh-luis-pinheiro": {
+  "pid": "deh-luis-pinheiro",
+  "name": "Luís Pinheiro",
+  "sex": "m",
+  "source": "dehergne-p",
+  "inside": "dehergne-notices-p",
+  "line": 1332,
+  "groupname": "n",
+  "current_jesuita_entrada": [
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "16370000",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "16450000",
+    "obs": ""
+   }
+  ],
+  "dehergne_no": "639",
+  "dehergne_text": "Pinheiro (Pinheyro), Lus (port.) P. 639 N. Esgueira, d. de Coïmbre, 1623 -E. 1637 (Lus. 44 II, 612v)., sorti et E. de nouveau, 1645 (JS 25, 161): Aloysius Pinerius. Ait. au Tonkin en 1640 (Schutte, 406). M. (il n'est plus au catal. de 1659, JS 25, 169, donc M. avant). Il signe à Macao, 2 déc. 1654, l'annuelle de la vice-province de Chine de 1654 (Arch. d. Jap. les. lég. 22bis, f° 431-478, Madrid) et c'est à ce titre que nous le citons.",
+  "timeline": [
+   {
+    "t": "nacionalidade",
+    "v": "Portugal",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-estatuto",
+    "v": "Padre",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nome",
+    "v": "Luís Pinheyro",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "nascimento@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q2258588",
+    "d": "16230000",
+    "obs": ""
+   },
+   {
+    "t": "nascimento",
+    "v": "Esgueira, diocese de Coimbra",
+    "d": "16230000",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "16370000",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-tarefa",
+    "v": "Sai da Companhia",
+    "d": "0",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-entrada",
+    "v": "?",
+    "d": "16450000",
+    "obs": ""
+   },
+   {
+    "t": "chegada@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q622778",
+    "d": "16400000",
+    "obs": ""
+   },
+   {
+    "t": "chegada",
+    "v": "Tonquim",
+    "d": "16400000",
+    "obs": ""
+   },
+   {
+    "t": "estadia@wikidata",
+    "v": "https://www.wikidata.org/wiki/Q14773",
+    "d": "16541202",
+    "obs": ""
+   },
+   {
+    "t": "estadia",
+    "v": "Macau",
+    "d": "16541202",
+    "obs": ""
+   },
+   {
+    "t": "jesuita-tarefa",
+    "v": "Assina a carta anual da vice-província da China de 1654",
+    "d": "16541201",
+    "obs": ""
+   },
+   {
+    "t": "morte",
+    "v": "?",
+    "d": "16590000",
+    "obs": ""
+   },
+   {
+    "t": "dehergne",
+    "v": "639",
+    "d": "0",
+    "obs": "Pinheiro (Pinheyro), Lus (port.) P. 639 N. Esgueira, d. de Coïmbre, 1623 -E. 1637 (Lus. 44 II, 612v)., sorti et E. de nouveau, 1645 (JS 25, 161): Aloysius Pinerius. Ait. au Tonkin en 1640 (Schutte, 406). M. (il n'est plus au catal. de 1659, JS 25, 169, donc M. avant). Il signe à Macao, 2 déc. 1654, l'annuelle de la vice-province de Chine de 1654 (Arch. d. Jap. les. lég. 22bis, f° 431-478, Madrid) et c'est à ce titre que nous le citons."
+   }
+  ],
+  "obsidian_rows": [
+   {
+    "suggestion": "",
+    "embarque": "—",
+    "je_table": "",
+    "je_date": "",
+    "nasc": "",
+    "nasc_date": ""
+   }
+  ],
+  "vault_note": "/Users/jrc/jrc-notes/04 Biographies/dehergne/deh-luis-pinheiro.md"
  }
 }

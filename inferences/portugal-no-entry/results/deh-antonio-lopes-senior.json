@@ -1,0 +1,36 @@
+{
+ "id": "deh-antonio-lopes-senior",
+ "name": "António Lopes, sénior",
+ "lugar": "não determinado",
+ "data": "1631",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Dehergne dá «E. 1631 (JS 25, 161)» — cota do catálogo do Japão/China, não de um catálogo da província de Portugal. O «Primeiro Catalogo» da província feito na Congregação de 1633 (ARSI Lus. 44 II, ff. 481-511) foi lido integralmente, incluindo as três listas de «Irmãos Noviços» (S. Roque, Coimbra, Évora) e as listas de irmãos estudantes de Coimbra e Évora: não há nenhum António Lopes de Taveiro, nem natural de Taveiro. Se tivesse entrado num noviciado português em 1631, deveria figurar. A ausência sugere entrada no Oriente (Goa/Macau) — hipótese não provada.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "A única fonte de Dehergne para a entrada é o catálogo do Japão (JS 25, 161), o que é invulgar. O catálogo da província de 1633 não o inclui em nenhuma das três casas de noviciado nem entre os irmãos estudantes de Coimbra/Évora. Se entrou em 1631 com 13 anos num noviciado português, seria noviço ou escolar em 1633 — e não está. Hipótese: entrada no Oriente (Goa/Macau), como tantos outros missionários da China; falta a fonte directa."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Ausente do «Primeiro Catalogo» de 1633 da província de Portugal (Lus. 44 II, ff. 481-511; leitura das três listas de noviços e das listas de estudantes de Coimbra e Évora; nenhum natural de Taveiro). Dehergne cita para a entrada apenas JS 25, 161 (catálogo do Japão), não um catálogo português. Hipótese: entrada no Oriente; fontes a procurar: catálogos de Goa/Macau (não digitalizados no SSD).",
+ "evidencias": [
+  {
+   "citacao": "ARSI Lus. 44 II, «Primeiro Catalogo da Provincia de Portugal feito em Mayo de 1633», ff. 481-511 — ausência de António Lopes de Taveiro; listas de «Irmãos Noviços» de S. Roque (120-156), Coimbra (323-341) e Évora (460-477) sem qualquer Lopes/Lopez; estudantes de Coimbra/Évora sem natural de Taveiro",
+   "comando": "open \"/Volumes/ARSI/ARSI Lusitania/v2-2025-01-19/LUS. 44 II_continuação pedida no ARSI_Gato de Pinho, Inês/0495v-0496.jpg\"",
+   "o_que_prova": "não entrou num noviciado da província de Portugal entre 1631 e 1633 (evidência negativa)",
+   "forca": "contrária"
+  },
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia (António Lopes, sénior) — «E. 1631 (JS 25, 161)»",
+   "comando": "python3 tools/packet.py deh-antonio-lopes-senior",
+   "o_que_prova": "data de entrada segundo Dehergne, sem cota de catálogo português",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

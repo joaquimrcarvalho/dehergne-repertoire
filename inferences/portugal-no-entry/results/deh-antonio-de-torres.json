@@ -1,0 +1,36 @@
+{
+ "id": "deh-antonio-de-torres",
+ "name": "António de Torres",
+ "lugar": "não determinado",
+ "data": "1620",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Dehergne dá «E. 1620» sem cota de catálogo português e sem lugar. O Catalogus Primus da província de Portugal de 1622 (ARSI Lus. 44 II, ff. 383-404) foi lido integralmente, incluindo o índice coevo (f. 404v): **não há nenhum António de Torres**, nem nenhum natural de Torres Vedras, e a única casa de noviciado do catálogo («Noviços», n.os 110-186) não o tem. Se tivesse entrado num noviciado português em 1620, deveria figurar aí. A ausência — com a presença documentada em Macau em 1639 (votos) e os dois anos no Tchampa — sugere antes uma entrada no Oriente (Goa/Macau), que não está provada.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "O catálogo da província de Portugal de 1622 não o inclui (leitura integral + índice coevo). Dehergne não cita cota LUS para a entrada, ao contrário do que faz para outros; o que se sabe é que professou como coadjutor temporal em Macau a 5-II-1639 e que estivera dois anos no Tchampa. A hipótese mais plausível é a entrada no Oriente (Goa ou Macau), mas falta a fonte directa."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Não está no T1 de 1622 da província de Portugal (Lus. 44 II, ff. 383-404; verificação página a página e índice coevo f. 404v). Dehergne não dá cota de catálogo português para a entrada de 1620. Hipótese: entrada no Oriente (Goa/Macau); fontes a procurar: catálogos de Goa e Macau (não digitalizados no SSD) e o processo de votos de 1639.",
+ "evidencias": [
+  {
+   "citacao": "ARSI Lus. 44 II, «Catalogo da Provincia de Portugal da anno de 622», ff. 383-404 — ausência de António de Torres / de qualquer natural de Torres Vedras; a única secção de noviciado é «Noviços» (n.os 110-186, ff. 388-390v); índice coevo no f. 404v sem «Torres»",
+   "comando": "open \"/Volumes/ARSI/ARSI Lusitania/v2-2025-01-19/LUS. 44 II/388.jpg\"",
+   "o_que_prova": "não entrou num noviciado da província de Portugal entre 1620 e 1622 (evidência negativa)",
+   "forca": "contrária"
+  },
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 846 — «N. « Turres Veteres », Torres Vedras, 1592 -E. 1620»; «V. « Amacao », 5 févr. 1639, c. temp. (Lus. 28, 40)»",
+   "comando": "python3 tools/packet.py deh-antonio-de-torres",
+   "o_que_prova": "data de entrada sem lugar; presença em Macau em 1639",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

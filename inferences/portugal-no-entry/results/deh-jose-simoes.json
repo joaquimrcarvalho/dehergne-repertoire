@@ -1,0 +1,36 @@
+{
+ "id": "deh-jose-simoes",
+ "name": "José Simões",
+ "lugar": "não determinado",
+ "data": "1694-08-28",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Dehergne dá «E. 28 août 1694 (JS 134, 435)» — catálogo da China, não de um noviciado português. O Catalogus Primus de 1696 (ARSI Lus. 46, ff. 319-349) foi percorrido integralmente: não há nenhum «Josephus Simões/Simoens» legível; as listas de noviços de 2.º ano de 1694 estão completas em Coimbra (n.os 177-181: entradas de 23-VI, 20-X, 23-X, 22-XII, 12-XII de 1694 — não há assento de Agosto) e nos «Fratres Novitii» (n.os 329-344). O único bloco de noviços de 2.º ano que não se lê é o n.º 550-553 (f. 342), riscado por mão posterior — aí poderia estar.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "O catálogo de 1696 não o mostra em nenhuma das listas de noviços legíveis; o bloco n.º 550-553 (f. 342) está riscado e ilegível. A cota de Dehergne é JS 134, 435 (catálogo da vice-província da China), não um catálogo português; a cota Lus. 13 do registo do volume também não está digitalizada. Sem a lista de noviços de 1694/95, o lugar fica indeterminado."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Não está no T1 de 1696 (Lus. 46, ff. 319-349): Coimbra, noviços de 2.º ano de 1694 (n.os 177-181) e «Fratres Novitii» (n.os 329-344) sem Simões; o bloco n.º 550-553 (f. 342, imagem 337.jpg) está riscado/ilegível e é o único lugar possível. Dehergne cita JS 134, 435 (China) para a entrada; Lus. 13 (outra cota) não está no SSD. Acção: pedir scan de melhor resolução do f. 342 ou consultar o original.",
+ "evidencias": [
+  {
+   "citacao": "ARSI Lus. 46, Catalogus Primus de 1696, ff. 319-349 — sem «Josephus Simões/Simoens» legível; noviços de 2.º ano de 1694 em Coimbra (f. 326, n.os 177-181) e «Fratres Novitii» (f. 332-333, n.os 329-344) completos; bloco n.º 550-553 (f. 342) riscado/ilegível",
+   "comando": "open \"/Volumes/ARSI/ARSI Lusitania/v2-2025-01-19/LUS. 46/337.jpg\"",
+   "o_que_prova": "não há prova legível de noviciado em 1694; único bloco possível ilegível",
+   "forca": "contrária"
+  },
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 787 — «E. 28 août 1694 (JS 134, 435)»",
+   "comando": "python3 tools/packet.py deh-jose-simoes",
+   "o_que_prova": "data de entrada segundo Dehergne, sem lugar",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}
