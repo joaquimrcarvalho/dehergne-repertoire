@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=216
+kleio$gacto2.str/translations=217
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-123
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-f/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs="""
@@ -118,7 +118,7 @@ kleio$gacto2.str/translations=216
          n$António Saverio Falcão/id=deh-antonio-saverio-falcao
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
-            ls$nascimento/Diocese da Guarda%Manteigas, d. de Guarda# @wikidata:Q869310/17260906
+            ls$nascimento/Manteigas, Diocese da Guarda%Hantcigas[sic], d. de Guarda# @wikidata:Q986093/17260906
             ls$jesuita-entrada/?/17430710
             ls$embarque/[Para a China]/1752
             ls$wicky/2022/1752
@@ -132,7 +132,7 @@ kleio$gacto2.str/translations=216
             ls$morte/?/1766#depois de, certamente depois de 1767 se foi libertado por essa altura, mas era esta a data de Dehergne
             ls$dehergne/281/obs="""
             Falcão, Antônio Saverio (port.) P. 281
-            N. 6 sept. 1726 « Hantcigas, d. de Guarda » {Lus. 49, 58),
+            N. 6 sept. 1726 « Hantcigas[sic], d. de Guarda » {Lus. 49, 58),
             « Aegitanensis, Agiptanens. » (JS 134, 446v et 440).
             E. 10 juill. 1743. Emb. 1752 pour la Chine (W 2022.,
             Lus. 49, 206)., A. vers 1754., 1761, Macao (JS 98, 74) où arrêté
