@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=205
+kleio$gacto2.str/translations=206
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin2-123
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    link$archive/"https://archive.org/details/bhsi37/page/$1/mode/1up"/obs="""
@@ -1252,17 +1252,25 @@ kleio$gacto2.str/translations=205
             ls$nome-chines/Tchang Fang-tsi K'ai-Cheng
             ls$nascimento/Lamego# @wikidata:Q117591/1665
             ls$jesuita-entrada/?/1681#se for mesmo ele
-            ls$estadia/Nanquim# @wikidata:Q16666/1692/obs=Dehergne pergunta e é confusão com Francisco Simões
-            ls$estadia/Soochow# @wikidata:Q42622/1692/obs=Dehergne pergunta e é confusão com Francisco Simões
-            ls$estadia/Shanghai# @wikidata:Q8686/1692/obs=Dehergne pergunta e é confusão com Francisco Simões
-            ls$estadia/Sungkiang#@wikidata:Q11104671/1692/obs=Dehergne pergunta e é confusão com Francisco Simões
             ls$estadia/Goa# @wikidata:Q1171/1700#escolástico
             ls$estadia/Goa# @wikidata:Q1171/1701#escolástico
             ls$estadia/Macau# @wikidata:Q14773/1702
+            ls$estadia/Kiang-nan#@wikidata:Q11133842/1724
             rel$sociabilidade/Companheiro/Antonio Posateri/deh-francisco-da-silva-i-ref1/data=1702
-            ls$dehergne/773/obs=Silva, Francisco da (port.) (I) P. 773 Tchang Fang-tsi K'al-Cheng (Pf.). N. 1665, Lamego -E. 1681 (Lus. 46, 126v), si c'est bien lui. En 1692, Nankin, Soochow, Shanghai, Sungkiang (confusion avec le P. Francisco Simôes?)., en 1702, il accompagne le P. Posateri qui va être sacré à Macao., 1724, Kiang-nan, exilé à la persécution (Pf.). P. (en 1700 et 1701, il était encore scolastique à Goa, JS 25, 246v). Pf. 465, citant LEP III, 365., la note de Pf. 466 laisse entendre, avec Colombel, mais à tort, qu'il pourrait bien s'agir de Mgr Ant. da Sylva. Il reste étonnant qu'on ne trouve pas ce P. Francisco aux catal. de Chine de 1691, 1692, 1702, 1706 (JS 26, 55., 134), ni à ceux du Japon de 1685, 1691.
+            ls$dehergne/773/obs="""
+               Silva, Francisco da (port.) (I) P. 773 Tchang Fang-tsi K'al-Cheng (Pf.).
+               N. 1665, Lamego -E. 1681 (Lus. 46, 126v), si c'est bien lui.
+               En 1692, Nankin, Soochow, Shanghai, Sungkiang (confusion avec le P. Francisco Simôes?).,
+                 [JRC: decided not to record see Francisco Simões deh-francisco-simoes]
+               en 1702, il accompagne le P. Posateri qui va être sacré à Macao.,
+               1724, Kiang-nan, exilé à la persécution (Pf.).
+               P. (en 1700 et 1701, il était encore scolastique à Goa, JS 25, 246v).
+               Pf. 465, citant LEP III, 365., la note de Pf. 466 laisse entendre, avec Colombel, mais à tort,
+               qu'il pourrait bien s'agir de Mgr Ant. da Sylva.
+               Il reste étonnant qu'on ne trouve pas ce P. Francisco aux catal. de Chine de 1691, 1692, 1702,
+               1706 (JS 26, 55., 134), ni à ceux du Japon de 1685, 1691."""
 
-            referido$Antonio Posateri/id=deh-francisco-da-silva-i-ref1/obs=Dehergne 659
+            referido$Antonio Posateri/id=deh-francisco-da-silva-i-ref1/obs=Dehergne 659/xmesmo_que=deh-antonio-posateri
                ls$jesuita-estatuto/Padre
                ls$estadia/Macau# @wikidata:Q14773/1702#para a sua sagração
 
@@ -1565,7 +1573,18 @@ kleio$gacto2.str/translations=205
             ls$jesuita-votos/4V/16850202#ou 16810815, segundo Pf.
             ls$jesuita-votos-local/Goa (casa professa)# @wikidata:Q1171/16850202#ou 16810815, segundo Pf.
             ls$morte/Pequim# @wikidata:Q956/16940505#ou junho
-            ls$dehergne/785/obs=Simões (Simõis), Francisco (port.) P. 785 Kouo T'ien-Tsio, Leang-Kouei (Pf.). N. 8 sept. 1650 -E. 28 oct. 1666. Emb., novice, 22 avril 1668 (W 1107)., Indes., arr. 1690, Macao (SF V, 221)., Nankin et Shanghai, Kiang-nan, 1691 (JS 134, 375)., Shantung, 1692., Chengting (Tcheng-ting fou, Hopei) en 1693 (JA 49-V-22 f 145, 150)., 1694, au Kiang-nan (Goa 27, 107)., malade, envoyé à Pékin. P. avant 1681. M. « nonas maji 1694 », Pékin (JS 116a, 287v), le 5 mai 1694 (SF V, 248., VI, 131., Planchet, p. 168). HS 49, 85v et 50, 48 disent juin 1694, P. Franc. « Simoeri apud Sinas »! Pf. 461. V. 15 août 1681 dit Pf.., mais nous trouvons à Lus. 10, 254 les formules d'un P. Franc. Simois V. 2 févr. 1685, Goa, maison professe, pr.
+            ls$dehergne/785/obs="""
+               Simões (Simõis), Francisco (port.) P. 785 Kouo T'ien-Tsio, Leang-Kouei (Pf.).
+               N. 8 sept. 1650 -E. 28 oct. 1666.
+               Emb., novice, 22 avril 1668 (W 1107)., Indes., arr. 1690, Macao (SF V, 221).,
+               Nankin et Shanghai, Kiang-nan, 1691 (JS 134, 375)., Shantung, 1692.,
+               Chengting (Tcheng-ting fou, Hopei) en 1693 (JA 49-V-22 f 145, 150).,
+               1694, au Kiang-nan (Goa 27, 107)., malade, envoyé à Pékin.
+               P. avant 1681.
+               M. « nonas maji 1694 », Pékin (JS 116a, 287v), le 5 mai 1694 (SF V, 248., VI, 131., Planchet, p. 168).
+               HS 49, 85v et 50, 48 disent juin 1694, P. Franc. « Simoeri apud Sinas »! Pf. 461.
+               V. 15 août 1681 dit Pf.., mais nous trouvons à Lus. 10, 254 les formules d'un P. Franc. Simois
+               V. 2 févr. 1685, Goa, maison professe, pr."""
 
          n$João Simões/id=deh-joao-simoes
             ls$nacionalidade/Portugal
