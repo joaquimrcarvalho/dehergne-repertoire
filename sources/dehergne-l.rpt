@@ -1,5 +1,5 @@
 KleioTranslator - server version 12.9 - build 592 2026-03-19 23:14:02
-2026-10-30 05:04:37
+2026-11-11 11:58:59
 
 
 Processing data file dehergne-l.cli
@@ -14,15 +14,15 @@ Declared structure: gacto2.str
 Used structure: /usr/local/timelink/clio/src/stru/gacto2.str
 Prefix: 
 Autorel: 
-Translation count: 202
+Translation count: 203
 Obs: 
 ** Processing source fonte$dehergne-l
-15: lista$dehergne-notices-l
+16: lista$dehergne-notices-l
 *** End of File
 
-Line 402 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-gabriel-leonard-de-brossard) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
-Line 1122 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-pierre-martial-cibot) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
-Line 1668 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-manuel-mendes) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
+Line 403 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-gabriel-leonard-de-brossard) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
+Line 1123 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-pierre-martial-cibot) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
+Line 1669 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-manuel-mendes) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
 
 Structure file: /usr/local/timelink/clio/src/stru/gacto2.str
 Structure processing report: /usr/local/timelink/clio/src/stru/gacto2.srpt

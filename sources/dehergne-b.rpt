@@ -1,5 +1,5 @@
 KleioTranslator - server version 12.9 - build 592 2026-03-19 23:14:02
-2026-10-30 04:16:34
+2026-11-26 09:03:15
 
 
 Processing data file dehergne-b.cli
@@ -14,17 +14,16 @@ Declared structure: gacto2.str
 Used structure: /usr/local/timelink/clio/src/stru/gacto2.str
 Prefix: 
 Autorel: 
-Translation count: 241
+Translation count: 243
 Obs: 
 ** Processing source fonte$dehergne-b
-8: lista$dehergne-notices-b
+9: lista$dehergne-notices-b
 *** End of File
 
-Line 141 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-heinrich-van-vlierden) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
-Line 360 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-matteo-ricci) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
-Line 390 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-antonio-de-abreu) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
-Line 881 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-alessandro-cicero) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
-Line 1501 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-louis-porquet) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
+Line 365 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-matteo-ricci) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
+Line 395 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-antonio-de-abreu) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
+Line 886 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-alessandro-cicero) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
+Line 1506 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-louis-porquet) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
 
 Structure file: /usr/local/timelink/clio/src/stru/gacto2.str
 Structure processing report: /usr/local/timelink/clio/src/stru/gacto2.srpt
@@ -37,7 +36,7 @@ Local structure file: /kleio-home/sources/dehergne-b-auto-structure.yaml
 Temp file with ids: /kleio-home/sources/dehergne-b.ids
 ** - /kleio-home/sources/dehergne-b.cli-renamed to- /kleio-home/sources/dehergne-b.old
 
-Groups in this file: [attribute,historical-act,historical-source,kleio,link,person,relation,ls,pt-acto,fonte,female,male,rel,atr,lista,parentef,actorm,parentem,referido,kin-mother,n,irmao,kin-father,mae,pai,pmae]
+Groups in this file: [attribute,historical-act,historical-source,kleio,link,person,property,relation,ls,pt-acto,fonte,female,male,rel,atr,lista,parentef,actorm,parentem,referido,kin-mother,n,irmao,kin-father,mae,pai,pmae]
 Elements in this file: [ano,autorels,data,date,day,destination,destname,dia,id,iddest,kleiofile,loc,localizacao,mes,mesmo_que,month,name,nome,nomedest,obs,prefix,ref,replace,same_as,sex,sexo,shortname,structure,substitui,tipo,translations,translator,type,urlpattern,valor,value,xmesmo_que,xsame_as,year]
 
 Structure YAML file already exists, not generating new one.
