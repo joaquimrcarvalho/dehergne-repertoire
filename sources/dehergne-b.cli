@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=244
+kleio$gacto2.str/translations=246
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-182
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
 
@@ -17,23 +17,41 @@ kleio$gacto2.str/translations=244
             ls$nome-chines/Pou Kia
             ls$nome-chines/Po Kia-pi
             ls$nome-chines/Kao
-            ls$nascimento/Andancette, diocese de Vienne, Dauphiné# @wikidata:Q639112/16630904#ou 16630924 ou 16631004 ou 16651012
+            ls$nascimento/Andancette, diocese de Vienne, Dauphiné# @wikidata:Q639112/16630904#ou 16630624 ou 16630904 ou 16631004 ou 16651012
             ls$jesuita-entrada/?/16810405#ou 16800902
             ls$estadia/Brest# @wikidata:Q12193/16980100
-            ls$embarque/Zélande# @wikidata:Q705/16980100
+            ls$embarque/Zélande/16980100
             ls$estadia/Cantão# @wikidata:Q16572/16981104
             ls$estadia/Tingchow (T'ing-tcheou), Fukien# @wikidata:Q7808213/17010000
             ls$estadia/Shanghang (Chang-hang), Fukien# @wikidata:Q1338218/17010000
             ls$jesuita-tarefa/Solicita o «piao»/17080000/obs=Borg. cin. 516 cite un P. Ignace KAO Na-tsio qui sollicite le piao (la patente) en 1708. Nous ne voyons personne d'autre que le P. Baborier qui puisse avoir ce nom.
-            ls$estadia/Hanchung (Han-tchong) e Chengku (Tch'eng-kou), Shensi# @wikidata:Q515573/17040000
-            ls$estadia/Hanchung (Han-tchong) e Chengku (Tch'eng-kou), Shensi# @wikidata:Q515573/17240000
+            ls$estadia/Hanchung (Han-tchong), Shensi# @wikidata:Q11133083/1704:1724
+            ls$estadia/Chengku (Tch'eng-kou), Shensi# @wikidata:Q1069968/1704:1724
             ls$estadia/Cantão# @wikidata:Q16572/17240000#depois das perseguições, exilado
             ls$jesuita-ordenacao-padre/?/16960000#antes de
             ls$jesuita-votos/4V/16980815
             ls$jesuita-votos-local/[No mar a ocidente de Sumatra (navio Amphitrite)]/16980815
             ls$morte/Cantão# @wikidata:Q16572/17270614
-            ls$dehergne/63/obs=Baborier, Gabriel., puis Gabriel-Ignace (franç.) P. 63 Barborier., Babourier. Pou Na-tsio (Pf.)., Pou Kia (Rosso, p. 424). Po Kia-pi (Borg. Lat. 523 f° 60)., Kao(?). N. 4 sept. 1663, « Delphinas », dioc. de Vienne en Dauphiné: Andancette (Drôme) -E. 5 avril 1681, ou 2 sept. 1680 (Jolos. 13, 8v). Emb. sur le Zélande, à Brest, janv. 1698., arr. 4 nov. 1698, Canton (JS 134, 390)., 1701, Tingchow (T'ing-tcheou), et Shanghang (Changhang), Fukien., 1704-1724, au Shensi: Hanchung (Han-tchong) et Chengku (Tch'eng-kou) (JS 134, 390sq., M 413, 211., SF V, 475)., à la persécution de 1724, exil à Canton. P. avant 1696. V. 15 août 1698 « in regia navi l'Amphitrite, dicta », à l'occident de Sumatra, pr. (Gai. 14, 177), en route vers la Chine. M. 14 juin 1727, Canton (HS 50, 125v et 52, 93).
-            ls$dehergne/63/obs=Les catal. de Toulouse 1708 ex., 1714 ex., 1724 ex. l'appellent Jacques et omettent ensuite son nom. Jacques est le nom de son père, et il a pour frère le suivant, Jean Baborier (JS 177, 401). La date de naissance est marquée au petit bonheur: 24 juin 1663 (Franc. 19, 239)., 4 sept. (Pf.) ou 4 oct. 1663 (JS 134, 427)., 12 oct. 1665 (Franc. 18, 407 et 19, 82). Malgré nos recherches, nous n'avons pu découvrir l'acte de baptême. — Borg. cin. 516 cite un P. Ignace KAO Na-tsio qui sollicite le piao (la patente) en 1708. Nous ne voyons personne d'autre que le P. Baborier qui puisse avoir ce nom. Pf. 493., DHGE (E. Lamalle).
+            ls$dehergne/63/obs="""
+               Baborier, Gabriel., puis Gabriel-Ignace (franç.) P. 63 
+               Barborier., Babourier. Pou Na-tsio (Pf.)., Pou Kia (Rosso, p. 424). Po Kia-pi (Borg. Lat. 523 f° 60)., Kao(?).
+               N. 4 sept. 1663, « Delphinas », dioc. de Vienne en Dauphiné: Andancette (Drôme)
+               -E. 5 avril 1681, ou 2 sept. 1680 (Jolos. 13, 8v).
+               Emb. sur le Zélande, à Brest, janv. 1698.
+               arr. 4 nov. 1698, Canton (JS 134, 390).
+               1701, Tingchow (T'ing-tcheou), et Shanghang (Changhang), Fukien.
+               1704-1724, au Shensi: Hanchung (Han-tchong) et Chengku (Tch'eng-kou) (JS 134, 390sq., M 413, 211., SF V, 475).
+               à la persécution de 1724, exil à Canton.
+               P. avant 1696.
+               V. 15 août 1698 « in regia navi l'Amphitrite, dicta », à l'occident de Sumatra, pr. (Gai. 14, 177), en route vers la Chine.
+               M. 14 juin 1727, Canton (HS 50, 125v et 52, 93).
+               Les catal. de Toulouse 1708 ex., 1714 ex., 1724 ex. l'appellent Jacques et omettent ensuite son nom.
+               Jacques est le nom de son père, et il a pour frère le suivant, Jean Baborier (JS 177, 401).
+               La date de naissance est marquée au petit bonheur: 24 juin 1663 (Franc. 19, 239)., 4 sept. (Pf.) ou 4 oct. 1663 (JS 134, 427)., 12 oct. 1665 (Franc. 18, 407 et 19, 82).
+               Malgré nos recherches, nous n'avons pu découvrir l'acte de baptême.
+               — Borg. cin. 516 cite un P. Ignace KAO Na-tsio qui sollicite le piao (la patente) en 1708.
+               Nous ne voyons personne d'autre que le P. Baborier qui puisse avoir ce nom.
+               Pf. 493., DHGE (E. Lamalle)."""
 
             pai$Jacques Baborier/id=deh-gabriel-baborier-pai
 

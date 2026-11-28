@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=128
+kleio$gacto2.str/translations=130
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin2-62
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-t/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs="""
@@ -141,15 +141,46 @@ kleio$gacto2.str/translations=128
             ls$profissao/Cartógrafo
             rel$sociabilidade/Discute#cartografia?/K'ang Hi/deh-pierre-vincent-de-tartre-ref4
             ls$tarefa/Elabora mapas do Shansi-Shensi/17151200
-            ls$estadia/Kiangsi#@wikidata:Q57052
-            ls$estadia/Kwangtung#@wikidata:Q15175
-            ls$estadia/Kwangsi# @wikidata:Q15176
+            ls$estadia/Shansi# @wikidata:Q46913/17151200
+            ls$estadia/Shensi# @wikidata:Q47974/17151200
+            ls$estadia/Kiangsi#@wikidata:Q57052/>17151200
+            ls$estadia/Kwangtung#@wikidata:Q15175/>17151200
+            ls$estadia/Kwangsi# @wikidata:Q15176/>17151200
             ls$jesuita-ordenacao-padre/Trier%Trèves# @wikidata:Q3138/16990315
             ls$jesuita-votos/4V/17020220
             ls$jesuita-votos-local/Nanchang fou%Nantchanfou#@wikidata:Q171943/17020220
             ls$morte/Pequim# @wikidata:Q956/17240225
-            ls$dehergne/824/obs=de Tartre, Pierre Vincent (Du Tartre) (franç.) P. 824 T'ang Chang-Hien Pin-Tchai (Pf.., JS 174, 162: Tam Xam Hien). N. « Lotharingus », Pont-à-Mousson, Lorraine, 22 janv. 1669 (JS 134, 418 -E. 14 oct. 1685, Nancy (Camp. 13, lOv., 19, 293). Ait. 7 août 1701, Sancian, aumônier du vaisseau l'Amphitrite avec le P. Contancin (LE IX 318)., 12 nov. 1701 arr. avec le P. de Fontaney., 25 nov. 1701, Canton., Kiangsi., 1704, Taiyuan, Shansi., 1707, le légat de Tournon lui accorde les pouvoirs pour le Shansi, 1707- 1715 (Margiotti, 81)., Pékin., 1710, Leao-tong., 1711, provicaire de Mgr Posateri au Shansi., 1716, Pékin (JS 177, 58), où le 18 févr. 1718, supérieur de la résidence française., cartographe, discussion avec K'ang-hi., cartes du Shansi-Shensi, déc. 1715., Kiangsi., Kwangtung et Kwangsi, Du Halde I, p. xxxiv., BN: ms fr. 17242, f° 1-49., historien, BVE. FG. 1254, n° 4, 5, 47. P. 15 mars 1699 à Trêves (Camp. 13, 200v).
-            ls$dehergne/824/obs= V. 20 févr. 1702, pr., « Nantchanfou » (Lus. 12, 195) et non le 2 févr. (Camp. 13, 266) il signe Petrus Vincentius De Tartre. M. 25 févr. 1724, Pékin (HS 50, 118., JS 179, 352., Planchet p. 171). « Profectus in litteris sinicis non vulgaris » (JS 134, 392v). «Profectus in litteris sinicis non vulgaris» (JS 134, 392v). Pf. etc le nomment Du Tartre., mais il signe habituellement Petr. Vinc. Db Tartre (JS 177, 58., 182, 152, 364 etc) et les catal. l'appellent de Tartre. L'acte de baptême n'a pu être trouvé dans les registres paroissiaux de St-Martin, de St-Jean, de Ste-Croix en Récept et de St-Laurent de Pont-à-Mousson., mais le début du registre de St-Martin fait défaut, nous dit le directeur des Archives municipales. Pf. 590., DBF (Dehergne)., Margiotti, 179-182.
+            ls$dehergne/824/obs="""de Tartre, Pierre Vincent (Du Tartre) (franç.) P. 824 
+            T'ang Chang-Hien Pin-Tchai (Pf.., JS 174, 162: Tam Xam Hien). 
+            N. « Lotharingus », Pont-à-Mousson, Lorraine, 22 janv. 1669 (JS 134, 418 
+            -E. 14 oct. 1685, Nancy (Camp. 13, lOv., 19, 293).
+            Ait. 7 août 1701, Sancian, aumônier du vaisseau l'Amphitrite avec le P. Contancin (LE IX 318).,
+            12 nov. 1701 arr. avec le P. de Fontaney.,
+            25 nov. 1701, Canton.,
+            Kiangsi.,
+            1704, Taiyuan, Shansi.,
+            1707, le légat de Tournon lui accorde les pouvoirs pour le Shansi, 1707- 1715 (Margiotti, 81).,
+            Pékin.,
+            1710, Leao-tong.,
+            1711, provicaire de Mgr Posateri au Shansi.,
+            1716, Pékin (JS 177, 58), où le 18 févr. 1718, supérieur de la résidence française.,
+            cartographe, discussion avec K'ang-hi.,
+            cartes du Shansi-Shensi, déc. 1715.,
+            Kiangsi.,
+            Kwangtung et Kwangsi, Du Halde I, p. xxxiv.,
+            BN: ms fr. 17242, f° 1-49.,
+            historien, BVE. FG. 1254, n° 4, 5, 47. 
+            P. 15 mars 1699 à Trêves (Camp. 13, 200v).
+            V. 20 févr. 1702, pr., « Nantchanfou » (Lus. 12, 195) et non le 2 févr. (Camp. 13, 266) 
+            il signe Petrus Vincentius De Tartre.
+            M. 25 févr. 1724, Pékin (HS 50, 118., JS 179, 352., Planchet p. 171).
+            « Profectus in litteris sinicis non vulgaris » (JS 134, 392v).
+            «Profectus in litteris sinicis non vulgaris» (JS 134, 392v).
+            Pf. etc le nomment Du Tartre., mais il signe habituellement Petr. Vinc. Db Tartre (JS 177, 58., 182, 152, 364 etc) et les catal. l'appellent de Tartre.
+            L'acte de baptême n'a pu être trouvé dans les registres paroissiaux de St-Martin, de St-Jean, de Ste-Croix en Récept et de St-Laurent de Pont-à-Mousson., mais le début du registre de St-Martin fait défaut, nous dit le directeur des Archives municipales.
+            Pf. 590.,
+            DBF (Dehergne).,
+            Margiotti, 179-182."""
 
             referido$Cyr Contancin/id=deh-pierre-vincent-de-tartre-ref1/obs=Dehergne 192
                ls$jesuita-estatuto/Padre
@@ -996,24 +1027,46 @@ kleio$gacto2.str/translations=128
             ls$nome-chines/Touan-Piao
             ls$nascimento/Douai# @wikidata:Q193826/16020000
             ls$idade/33/16360000
-            ls$jesuita-entrada/Portugal# @wikidata:Q45/16180109
+            ls$jesuita-entrada/Coimbra%Portugal# @wikidata:Q45412/16180109/obs="""
+            Coimbra (Noviciado de Coimbra), 9-I-1618; confiança alta. No catálogo de 1619
+            (ARSI Lus. 44 II, f. 363), na lista «Irmãos Nouiços» do Colégio de Coimbra
+            (secção iniciada a f. 357v), n.º 168: «I. Miquel Trigaucio, de Flandes,
+            d'idade de 17 annos, entrou a 9 de Janr.º de 1618»."""
             ls$embarque/Sacramento/16290403
             ls$wicky/755/16290403
             ls$wicky-viagem/67/16290403
             ls$chegada/?/16300000
             ls$partida/Si-ngan fou, Chen-si# @wikidata:Q5826/16301003
+            ls$estadia/Si-ngan fou, Chen-si# @wikidata:Q5826/>16301003:<1648
             ls$partida/Kiangchow, Chan-si# @wikidata:Q1197219/16480000#sem socius
             ls$estadia/Kiangchow# @wikidata:Q1197219/16600000
-            ls$estadia/T'ai-yuan fou# @wikidata:Q72778
-            ls$estadia/Kiangchow#preso @wikidata:Q1197219
+            ls$estadia/T'ai-yuan fou# @wikidata:Q72778/>1660
+            ls$estadia/Kiangchow#preso @wikidata:Q1197219/>1660
             rel$sociabilidade/Companheiro/Christian Wolfgang Henriques Herdtrich/deh-michel-trigault-ref1
             ls$estadia/Pequim# @wikidata:Q956/16650307#exilado
             ls$estadia/Cantão# @wikidata:Q16572/16671001
-            ls$jesuita-ordenacao-padre/?/16270000#antes de
+            ls$jesuita-ordenacao-padre/?/16270000#antes de, LUS 44 II 438 "Rol dos Missionarios q este anno de 1627 vão Pª India oriental e Angola" P. Miguel Trigaucio. 2º de leitura de Humanidade
             ls$jesuita-votos/4V/16401009
             ls$jesuita-votos-local/Kiangchow# @wikidata:Q1197219/16401009
             ls$morte/Cantão# @wikidata:Q16572/16670930
-            ls$dehergne/849/obs=Trigault, Michel (flamand) P. 849 Trlgao (JS 134, 312)., Trigaucio., Trigautlus., Trigauclus. Kln Mi-ko, Touan-Plao (Pf.). N. « Belga, patria Duaco », Douai, 1602 (33 ans en 1636, JS 134, 312). E. au Portugal (Lus. 44 II, 363, le 9 janv. 1618). Emb. 3 avril 1629 sur le Sacramento (W 755)., arr. 1630., le 3 oct. 1630, part pour Sian (Si-ngan fou, Chen-si# @wikidata:Q47974), puis, « sine socio » Kiangchow, Chan-si, 1648 (JS 134, 336v)., 1660, Kiangchow, JA 49-V-14 P 686v., T'ai-yuan fou., arrêté à Kiangchow avec Herdricht., conduit à Pékin, et exilé, 7 mars 1665., 1er oct. 1667 Canton. P. avant 1627 (Lus. 44 II, 438). V. 9 oct. 1640, pr. « Kiâm Cheû » Kiangchow (Lus. 6, 6). M. 30 sept. 1667, Canton (le 1er oct. dit JS 134, 352, 360v., HS 48, 104v etc). Pf. 211., BNB, XXV2 (1932), 639-641 (Edm. Lamalle)., Brunner, 107. Neveu du P. Nicolas Trigault.
+            ls$dehergne/849/obs="""
+               Trigault, Michel (flamand) P. 849 Trlgao (JS 134, 312)., Trigaucio., Trigautlus., Trigauclus. Kln
+               Mi-ko, Touan-Plao (Pf.).
+               N. « Belga, patria Duaco », Douai, 1602 (33 ans en 1636, JS 134, 312).
+               E. au Portugal (Lus. 44 II, 363, le 9 janv. 1618).
+               Emb. 3 avril 1629 sur le Sacramento (W 755)., 
+               arr. 1630., 
+               le 3 oct. 1630, part pour Sian (Si-ngan fou, Chen-si), 
+               puis, « sine socio » Kiangchow, Chan-si, 1648 (JS 134, 336v).,
+               1660, Kiangchow, JA 49-V-14 P 686v., 
+               T'ai-yuan fou., 
+               arrêté à Kiangchow avec Herdricht., 
+               conduit à Pékin, et exilé, 7 mars 1665., 
+               1er oct. 1667 Canton. P. avant 1627 (Lus. 44 II, 438).
+               V. 9 oct. 1640, pr. « Kiâm Cheû » Kiangchow (Lus. 6, 6).
+               M. 30 sept. 1667, Canton (le 1er oct. dit JS 134, 352, 360v., HS 48, 104v etc).
+               Pf. 211., BNB, XXV2 (1932), 639-641 (Edm. Lamalle)., Brunner, 107. 
+               Neveu du P. Nicolas Trigault."""
 
             referido$Christian Wolfgang Henriques Herdtrich/id=deh-michel-trigault-ref1/obs=Dehergne 404
                ls$estadia/Kiangchow#preso @wikidata:Q1197219

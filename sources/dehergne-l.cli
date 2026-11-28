@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=204
+kleio$gacto2.str/translations=206
 
    property$multiple-entry-flag/124
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-130
@@ -1825,7 +1825,8 @@ kleio$gacto2.str/translations=204
             ls$jesuita-cargo/Provincial do Japão/1680
             ls$jesuita-cargo/Visitador do Japão e da China/16800809#data in Dehergne p. 622
             ls$jesuita-cargo/Visitador do Japão e da China/16840725#data in Dehergne p. 622
-            ls$estadia/Shansi-Shensi# @wikidata:Q46913/>1666:<1685
+            ls$estadia/Shansi# @wikidata:Q46913/>1666:<1685
+            ls$estadia/Shensi# @wikidata:Q47974/>1666:<1685
             ls$estadia/Hukwang#@wikidata:Q2235155/>1666:<1685
             ls$jesuita-ordenacao-padre/?/1639#cerca de
             ls$jesuita-votos/4V/16490815
