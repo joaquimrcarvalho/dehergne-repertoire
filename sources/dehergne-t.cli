@@ -535,7 +535,13 @@ kleio$gacto2.str/translations=128
             ls$nome/Manuel Telles
             ls$nome-chines/Tö K'i-Chan, Ma-no
             ls$nascimento/Arraiolos, diocese de Évora# @wikidata:Q699141/16760526
-            ls$jesuita-entrada/?/16930824#aparece inscrito, mas depois o seu nome é repetio em Évora, 16970925, terá saído no entretanto?
+            ls$jesuita-entrada/Lisboa%?# @wikidata:Q597/16930824/obs="""
+            Lisboa (Casa de Provação de Lisboa), 24‑VIII‑1693; confiança alta. O catálogo
+            de 1696 (ARSI Lus. 46, f. 341v), na secção «Frates Separationis qui Rhetoricam
+            student» da Casa de Provação de Lisboa, regista a entrada «24 de Agosto de
+            693». Dehergne (n.º 838) cita «Lus. 46, 341v» e nota que o catálogo JS 25, 252
+            dá 4‑VIII‑1693 e uma segunda entrada em Évora a 25‑IX‑1697 — esta é uma
+            reentrada, não a primeira."""
             ls$embarque/?/16990000#não padre
             ls$wicky/1399/16990000
             ls$wicky-viagem/122/16990000
@@ -894,7 +900,7 @@ kleio$gacto2.str/translations=128
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Frade Coadjutor
             ls$nascimento/Torres Vedras# @wikidata:Q917319/15920000
-            ls$jesuita-entrada/?/16200000
+            ls$jesuita-entrada/?#não determinado 2026-11-26/16200000
             ls$estadia/Tchampa#dois anos segundo o catal. de 1654 @wikidata:Q216786
             ls$jesuita-cargo/Procurador da Vice-província da China
             ls$jesuita-cargo/Socius do procurador da vice-província/16600000

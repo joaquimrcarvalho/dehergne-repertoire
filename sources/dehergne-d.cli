@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=141
+kleio$gacto2.str/translations=142
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-89
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-d/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs=Dehergne, Joseph, Répertoire des Jésuites de Chine, de 1542 à 1800, 1973. Letra D
@@ -889,7 +889,7 @@ kleio$gacto2.str/translations=141
             ls$jesuita-estatuto/Frade coadjutor
             ls$nome/Manuel dos Reys
             ls$nascimento/Lisboa# @wikidata:Q597/16340000
-            ls$jesuita-entrada/?/16550000
+            ls$jesuita-entrada/?#não determinado 2026-11-26/16550000
             ls$estadia/Macau (colégio)# @wikidata:Q14773/16650000
             ls$jesuita-cargo/Procurador da província do Japão/16660000
             ls$jesuita-cargo/Procurador da Vice-província da China/16710000#cerca de, depois de 5 anos
@@ -956,7 +956,7 @@ kleio$gacto2.str/translations=141
             ls$jesuita-estatuto/Padre
             ls$nome/Luís Eduardus
             ls$nascimento/Rio de Vide, diocese de Coimbra#freguesia de Miranda do Corvo @wikidata:Q1024471/17290126
-            ls$jesuita-entrada/?/17460519
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17460519
             ls$embarque/[Para o Japão]/17530000#não padre
             ls$wicky/2044/17530000
             ls$wicky-viagem/172/17530000

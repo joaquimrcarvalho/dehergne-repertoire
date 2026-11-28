@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=194
+kleio$gacto2.str/translations=195
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-115
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-g/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs="""
@@ -144,7 +144,7 @@ kleio$gacto2.str/translations=194
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/?/17270406#segundo Pf.
-            ls$jesuita-entrada/?/17431016#segundo Pf.
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17431016#segundo Pf.
             ls$embarque/?/1749
             ls$wicky/1975/1749
             ls$wicky-viagem/168/1749
@@ -630,9 +630,23 @@ kleio$gacto2.str/translations=194
             ls$nascimento/Vila Franca do Campo, ilha de S. Miguel, Açores# @wikidata:Q565290/1563
             ls$estadia/Índia# @wikidata:Q668/<1584
             ls$profissao/Soldado/<1584
-            ls$jesuita-entrada/?#suponho que na Índia/1584#entra como frade coadjutor
+            ls$jesuita-entrada/Goa%?# @wikidata:Q1171/15840200/obs="""
+            Resolvido com os catálogos da Índia publicados na Documenta Indica. 1)
+            Catálogo de Dezembro de 1584 (DI, Doc. 35 — Catalogus sociorum Provinciae
+            Indiae Orientalis; impressas pp. 620-623), na secção «III. Domus Probationis
+            Goana», n.º 116: «Benedictus de Gois — oppido Villa Franca, angrensis
+            diaecesis in Lusitania — 23 annos natus — robustus — ingressus est anno 1584
+            mense Februario — officia domestica»; «Mediocre iudicium et prudentiam
+            coadiutoris habet, hilaris, ad omnia officia talentum ostendit». 2) Catálogo
+            de 31-XII-1588 (DI, Doc. 27 — Goa; impressa p. 185), n.º 146: «Ir. Benito de
+            Goez, portugués, de la isla de Sant Miguel, de la Villa Franca, obispado de
+            Angra, de 26 años, robusto, de nueve meses de la Compañía» — a reentrada de
+            Março de 1588 (Dehergne: «sorti pour devenir prêtre, il entre de nouveau en
+            1588»). Conclusão: entrou como irmão coadjutor no noviciado de Goa, em
+            Fevereiro de 1584; saiu e reentrou em Março de 1588, outra vez no noviciado de
+            Goa."""
             ls$jesuita-tarefa/Sai da Companhia#para se tornar padre/>1584
-            ls$jesuita-entrada/?#suponho que na Índia/1588
+            ls$jesuita-entrada/Goa%?# @wikidata:Q1171/15880300#segunda entrada, também no noviciado de Goa
             ls$jesuita-tarefa/Pede para ir para as missões do Grão Mogol/1588
             ls$chegada/Lahora (corte do Grão Mogol)# @wikidata:Q11739 (hoje no Paquistão)/1598
             ls$cargo/Embaixador do Grão Mogol/16010500
@@ -841,7 +855,7 @@ kleio$gacto2.str/translations=194
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Frade Coadjutor
             ls$nascimento/Melgaço, diocese de Braga# @wikidata:Q491888/17140713
-            ls$jesuita-entrada/?/17340213
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17340213
             ls$estadia/Lisboa# @wikidata:Q597/1749
             ls$jesuita-cargo/Socius do Procurador da Vice-província da China/1749
             ls$embarque/[Para a China]/1755
@@ -1033,7 +1047,13 @@ kleio$gacto2.str/translations=194
             ls$jesuita-estatuto/Padre
             ls$nome/Diego Gonçalves
             ls$nascimento/Tavira%Tavila, d. d'Algarve# @wikidata:Q372840/1568
-            ls$jesuita-entrada/?/1590
+            ls$jesuita-entrada/Évora%?# @wikidata:Q179948/15900422/obs="""
+            Entrou na Companhia a 22 de Abril de 1590 e foi noviço estudante em Évora: no
+            «Supplemento del primer Catalogo…» de Janeiro de 1591 (ARSI Lus. 44 I, f. 34)
+            aparece como n.º 1 da secção «Collegio de Euora — Nouiços estudantis»: «Diego
+            gz de la ciudad de Tauira [Tavira], bispado del Algarue, de 19 años… Entró de
+            la Compª a 22 de Abril de 90». Dehergne dava «E. 1590 (Lus. 44 I, 234)» sem
+            lugar."""
             ls$morte/Fukien (Rio de «Tchin-tcheou»)#A caminho do Japão @wikidata:Q1031649/1611
             ls$dehergne/378/obs=Gonçales (Gonçalves), Diego (port.) P. 378 N. Tavila, d. d'Algarve, 1568 -E. 1590 (Lus. 44 I, 234). M. en 1611, dans la rivière de « Tchin tcheou », Fukien, en route vers le Japon (Pf. 125). Schutte, 343 l'appelle Dom[ingos]. Gon- ÇALVEZ. Il y a un Diogo Gonçalves (port.) emb., non prêtre, le 4 avril 1591 (W 316).
 
@@ -1070,7 +1090,7 @@ kleio$gacto2.str/translations=194
             ls$jesuita-estatuto/Frade Coadjutor
             ls$nome/Manuel Gonzales
             ls$nascimento/?/1709
-            ls$jesuita-entrada/?/17390810
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17390810
             ls$estadia/Goa# @wikidata:Q1171/1753
             ls$jesuita-votos/Coadjutor Temporal/17500815
             ls$estadia/Macau# @wikidata:Q14773/17620705#data de prisão

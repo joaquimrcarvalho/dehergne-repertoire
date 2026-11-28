@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=253
+kleio$gacto2.str/translations=254
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-161
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-m/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs= """Dehergne, Joseph, Répertoire des Jésuites de Chine, de 1542 à 1800, 1973. Letra M
@@ -535,7 +535,7 @@ kleio$gacto2.str/translations=253
             ls$jesuita-estatuto/Padre
             ls$nome-chines/T'ang Ma-no
             ls$nascimento/Diocese de Évora#ILOC/16740100
-            ls$jesuita-entrada/?/16931125
+            ls$jesuita-entrada/?#não determinado 2026-11-26/16931125
             ls$embarque/?/16960000#não padre
             ls$wicky/1364/16960000
             ls$wicky-viagem/119/16960000
@@ -794,7 +794,23 @@ kleio$gacto2.str/translations=253
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/Évora# @wikidata:Q179948/15450000#ou 1543
-            ls$jesuita-entrada/?/15660000#ou 1567
+            ls$jesuita-entrada/Goa%?# @wikidata:Q1171/15660000/obs="""
+            Resolvido: entrou no noviciado de Goa em 1566. Prova directa no Catalogus
+            informationum sociorum Indiae de Outubro de 1575 (Documenta Indica, Doc. 3;
+            impressa p. 115, n.º 111, «Collegium Cochinense»): «Ferdinandus Martins, 32
+            annorum — ad noviciatum anno 66, ad vota simplicia 68 Goae — … sacerdos anno
+            74 Goae — ministri, confessoris et procuratoris». Corrobora-o o catálogo de
+            Goa de 13-XII-1567 (impressa p. 493): «A Ferdinando Martins incipiunt nomina
+            novitiorum primi anni» — noviço em Goa; e o catálogo de Goa de Dez. 1574
+            (impressa p. 545), onde já figura como «P. Fernão Martinz». A isto acresce o
+            testemunho de Pedro Gómez na sua carta de Macau, 25-X-1581 — Schütte, MHJ,
+            Doc. 19 A, p. 117 (Schütte, MHJ, p. 147): «El P.º Fernán Martínez es
+            Portugués, puesto que se crió desde niño en la Yndia, es de 38 años y a 15 que
+            está en la Compañía…» (⇒ entrada c. 1566, nasc. c. 1543), texto reproduzido
+            por Elia, Fonti Ricciane I, 287-288 n. 2; o próprio Dehergne cita D'Elia para
+            a variante «N. 1543, -E. 1567» e para os votos de Junho de 1590 (FR I, 288). A
+            idade do catálogo (32 anos em Out. 1575) aponta para nascimento em 1543 (e não
+            1545), como D'Elia."""
             ls$estadia/Macau# @wikidata:Q14773/15840000
             ls$estadia/Macau# @wikidata:Q14773/15930115
             ls$jesuita-ordenacao-padre/Goa# @wikidata:Q1171/15740000
@@ -845,7 +861,7 @@ kleio$gacto2.str/translations=253
             ls$nome/Gondiçalos Martins
             ls$nome/Gonzalve
             ls$nascimento/Poiares (Santiago)%S. Diego de Poiares#em Ponte de Lima há uma freguesia de Santiago de Poiares @wikidata:Q1022611/15990000
-            ls$jesuita-entrada/?/16200000
+            ls$jesuita-entrada/?#não determinado 2026-11-26/16200000
             ls$jesuita-cargo/Procurador da missão da China/16620000
             ls$estadia/Goa# @wikidata:Q1171/16620000
             ls$jesuita-cargo/Procurador da missão da China/16640000
@@ -1106,7 +1122,7 @@ kleio$gacto2.str/translations=253
             ls$nome/Bento de Mattos
             ls$nome-chines/Lin Pen-tou Ts'ouen-Yuan
             ls$nascimento/Vidigueira, diocese de Évora# @wikidata:Q551672/16000000
-            ls$jesuita-entrada/?/16150000
+            ls$jesuita-entrada/?#não determinado 2026-11-26/16150000
             ls$estadia/Cochinchina# @wikidata:Q505503/16270000
             ls$estadia/China# @wikidata:Q148/16301000
             ls$estadia/Foochow#@wikidata:Q68481/16300000
@@ -1213,6 +1229,7 @@ kleio$gacto2.str/translations=253
          n$Pedro de Matos/id=deh-pedro-de-matos
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$nome/Pedro de Mattos
             ls$embarque/[Para a China]/16950000
             ls$wicky/1348/16950000
@@ -1815,6 +1832,7 @@ kleio$gacto2.str/translations=253
          n$José Montanha/id=deh-jose-montanha-i
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$jesuita-tarefa/Assina a carta anual do Fukien e do Kiangsi/16600000
             ls$dehergne/558/obs=Montanha, José (port.) (I) P. 558 Il signe l'annuelle du Fou-kien et du Kiang-si en 1660 (JA 49-V-14 f 738-744), fait peu connu des bibliographes. Nous ne l'avons pas trouvé aux catal. du Japon, 1659., de Chine, 1660., de Goa, 1659., des Philippines, 1659., de Portugal, 1658. Ce serait le suivant?
 
@@ -2349,7 +2367,10 @@ kleio$gacto2.str/translations=253
             ls$nome/Emmanuel da Motta
             ls$nascimento/Braga# @wikidata:Q83247/17200720
             ls$grau-academico/Mestre em Artes
-            ls$jesuita-entrada/?/17360519
+            ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412/17360519/obs="""
+            Entrou no Noviciado de Coimbra a 19 de Maio de 1736, como estudante; o registo
+            dos entrantes da província (BNP, Pombalina 231, f. 136r) regista-o com o alias
+            «Manoel de Sylva Motta», natural de Braga, baptizado a 25 de Julho de 1720."""
             ls$embarque/[Para a China]/17480000#não padre
             ls$wicky/1941/17480000
             ls$wicky-viagem/167/17480000

@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=262
+kleio$gacto2.str/translations=263
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-175
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-a/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs="""
@@ -84,7 +84,16 @@ kleio$gacto2.str/translations=262
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/Elvas%elvensis# @wikidata:Q243849/16350000
-            ls$jesuita-entrada/?/16480000
+            ls$jesuita-entrada/Évora%?# @wikidata:Q179948/16480000/obs="""
+            Évora, 1648/49; confiança alta. O catálogo de 1651 (ARSI Lus. 45, f. 61v, n.º
+            99) diz: «Fr. Ioannes d'Abreu Elvensis, annorum 17, vires mediocres, habet
+            societatis annos duos cum dimidio, Rhetoricus»; este catálogo não está
+            dividido por casas ou colégios. O catálogo III de 1651 (Lus. 45, f. 70) mostra
+            que, na parte trans‑tagana, só Évora tinha curso de retórica: 170 pessoas, das
+            quais 148 em Évora, com 20 lentes (gramática, humanidades, retórica,
+            filosofia, teologia) e 18 noviços; as casas menores tinham apenas
+            latim/gramática e moral. Um «Rhetoricus» de 2,5 anos de Companhia só podia
+            estar em Évora."""
             ls$embarque/Bom Jesus do Carmo/16560330
             ls$wicky/1014/16560330
             ls$wicky-viagem/88/16560330
@@ -287,6 +296,7 @@ kleio$gacto2.str/translations=262
          n$João Alberto/id=deh-joao-alberto
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$embarque/Nossa Senhora da Paz/16020325#não padre
             ls$wicky/441/16020325
             ls$wicky-viagem/44/16020325
@@ -589,6 +599,7 @@ kleio$gacto2.str/translations=262
          n$José de Almeida/id=deh-jose-de-almeida-i
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$nome/José de Almeyda
             ls$chegada/?/16400000
             ls$estadia/Pequim# @wikidata:Q956/16450000#cerca de
@@ -627,7 +638,7 @@ kleio$gacto2.str/translations=262
             ls$jesuita-estatuto/Padre
             ls$nome/José de Almeyda
             ls$nascimento/Arcos, diocese de Coimbra# @wikidata:Q1910956/17281229
-            ls$jesuita-entrada/?/1750#cerca de
+            ls$jesuita-entrada/?#não determinado 2026-11-26/1750#cerca de
             ls$jesuita-votos/4V/17630202
             ls$jesuita-votos-local/Roma (in sacristia collegii Anglicani)# @wikidata:Q220/17630202
             ls$dehergne/22/obs=Almeida (Almeyda), José de (port.) (III) P. 22 N. 29 déc. 1728, Arcos, d. de Coïmbre (si c'est bien lui). E. vers 1750 pour la mission de Chine (Lus. 49, 87 et 103). W p. 427 cite un Joseph de Almeida, novice de seconde année destiné à la Chine en 1753. Nous ignorons s'il est arrivé en Chine et ce qu'il y a fait. V. d'un P. J. de Almeida
@@ -737,7 +748,7 @@ kleio$gacto2.str/translations=262
             ls$jesuita-estatuto/Frade Coadjutor
             ls$nome/Simão de Almeyda
             ls$nascimento/Viseu# @wikidata:Q117676/17181225
-            ls$jesuita-entrada/?/17460318
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17460318
             ls$jesuita-tarefa/Destinado à China/17470000
             ls$cargo/Vice-ministro%sous-ministre/17510000
             ls$estadia/Macau (Colégio de S. José)# @wikidata:Q14773/17510000
@@ -790,6 +801,7 @@ kleio$gacto2.str/translations=262
          n$Francisco Álvares/id=deh-francisco-alvares
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$embarque/?/17150401
             ls$wicky/1593/17150401
             ls$wicky-viagem/138/17150401
@@ -838,6 +850,7 @@ kleio$gacto2.str/translations=262
          n$José Álvares/id=deh-jose-alvares
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre#?
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$embarque/?/17510000#não padre
             ls$wicky/1998/17510000
             ls$wicky-viagem/170/17510000
@@ -1257,6 +1270,13 @@ kleio$gacto2.str/translations=262
          n$Simão Antunes/id=deh-simao-antunes
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/Coimbra# @wikidata:Q45412/16010000/obs="""
+            Coimbra (Casa de Provação de Coimbra), 1601‑1602; confiança alta. O catálogo
+            trienal de 1602 (ARSI Lus. 39, ff. 41‑46) tem a secção «Casa de Probacion de
+            Coimbra» — «P. Diego Montez, mestre dos noviços» — e, entre os «Novicios
+            Estudiantes», «H. Simon Antunez»; o catálogo de Novembro de 1601 (ARSI Lus.
+            39) lista «Sr. Simão Antunez» na «Casa da Proucam». (O «Évora: humanista» de
+            Wicki refere‑se ao códice de Évora — a lista de embarque —, não à casa.)"""
             ls$embarque/Nossa Senhora da Bigonha/16020325#noviço
             ls$wicky/477/16020325
             ls$wicky-viagem/44/16020325
@@ -1276,6 +1296,13 @@ kleio$gacto2.str/translations=262
          n$Tomé Aranha/id=deh-tome-aranha
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/Évora# @wikidata:Q179948/17070120/obs="""
+            Évora (Colégio de Évora — noviciado), 20‑I‑1707; confiança média — provável. O
+            catálogo de 1711 (ARSI Lus. 47, f. 133) diz: «Fr. Thomas Aranha, … natus 6
+            Jan. 1689, ingressus Societ. 20 Jan. 1707, … studet Philosophiae 1.º anni»; a
+            página f. 133 é da secção de Évora. O noviciado (1707‑09) terá sido feito na
+            mesma casa (não há catálogo de 1707‑08 para o confirmar); a alternativa Santo
+            Antão (Lisboa) não tem qualquer indício de mudança."""
             ls$embarque/Sta. Ana/17160314
             ls$wicky/1605/17160314
             ls$wicky-viagem/139/17160314
@@ -1289,7 +1316,7 @@ kleio$gacto2.str/translations=262
             ls$nome-chines/Lang Jo-chö
             ls$nome-chines/Tchang Jo-sé
             ls$nascimento/Braga# @wikidata:Q83247/17210510
-            ls$jesuita-entrada/?/17410327
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17410327
             ls$embarque/?/17490000#não padre
             ls$wicky/1974/17490000
             ls$wicky-viagem/168/17490000
@@ -1500,7 +1527,7 @@ kleio$gacto2.str/translations=262
             ls$jesuita-estatuto/Padre
             ls$nome-chines/Ting
             ls$nascimento/Lisboa# @wikidata:Q597/17250808
-            ls$jesuita-entrada/?/17451207
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17451207
             ls$estadia/Goa# @wikidata:Q1171/17520000
             ls$tarefa/Estuda Teologia - 2º ano/17520000
             ls$estadia/China# @wikidata:Q148/17520000
@@ -1595,6 +1622,7 @@ kleio$gacto2.str/translations=262
          n$João António de Azevedo/id=deh-joao-antonio-de-azevedo
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$embarque/S. Pedro de Alcântara/16650420#não para a China
             ls$wicky/1067/16650420
             ls$wicky-viagem/93/16650420
@@ -1609,7 +1637,7 @@ kleio$gacto2.str/translations=262
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Frade#?
             ls$nascimento/Coimbra# @wikidata:Q45412/17300922
-            ls$jesuita-entrada/?/17460615
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17460615
             ls$jesuita-tarefa/Destinado à China/17470000
             ls$dehergne/59/obs="""
             Azevedo, Joaquim de (port.) fr.? 59

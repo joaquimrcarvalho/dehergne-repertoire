@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=122
+kleio$gacto2.str/translations=123
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin2-61
    link$archive/"https://archive.org/details/bhsi37/page/$1/mode/1up"/obs="""
 
@@ -588,6 +588,7 @@ kleio$gacto2.str/translations=122
          n$Manuel Varela/id=deh-manuel-varela
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$nome/Manuel Varella
             ls$embarque/Sta. Ana/17160314
             ls$wicky/1604/17160314
@@ -1474,6 +1475,14 @@ kleio$gacto2.str/translations=122
          n$Manuel de Vilasboas/id=deh-manuel-de-vilasboas
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/Évora# @wikidata:Q179948/16880000/obs="""
+            Évora (Colégio de Évora — noviciado), c. 1688; confiança média — provável. Em
+            1690 estava no 1.º ano de juvénat — tempo depois do noviciado e antes dos
+            primeiros votos — na secção «Fratres Separationis» do Colégio de Évora (ARSI
+            Lus. 46, f. 204v‑205, n.º 326: «Fr. Emmanuel de Vilasboas, ex Ulissipone…
+            studet Rhet. an. 1.º»); Dehergne (n.º 889) confirma o juvénat em 1690. Como o
+            juvénat se fazia na mesma casa do noviciado, a entrada é provavelmente em
+            Évora, c. 1688; não há catálogos entre 1686 e 1690 para confirmar."""
             ls$nome/Manuel de Villasboas
             ls$nascimento/Lisboa# @wikidata:Q597 em 1690 estava no primeiro ando do «juvénat»
             ls$embarque/S. Francisco Borja#para a China/1693#não padre, foi um dos que escapou do naufrágio de 13 jesuítas, mas morreu depois

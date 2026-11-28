@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=83
+kleio$gacto2.str/translations=84
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-54
    fonte$dehergne-n/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs="""
          Dehergne, Joseph, Répertoire des Jésuites de Chine, de 1542 à 1800, 1973. Letra N
@@ -357,6 +357,7 @@ kleio$gacto2.str/translations=83
          n$Valentim Nogueira/id=deh-valentim-nogueira
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$embarque/[Para Hainan]/16460222#ou 23
             ls$morte/[No mar, a caminho de Hainan]#num naufrágio/16460226
             ls$dehergne/587/obs=Nogueira, Valentim (port.) P. 587 Emb. 22 ou 23 févr. 1646 pour l'île de Hainan, et M. le 26 févr. 1646 dans un naufrage (JS 80, 25v., SchOtte, 406). M. 26 avril 1646 « in mari Tunkinensi » dit HS 47, 75v., JS 47, 75v). Pf. 329. Nous ne trouvons pas ce nom aux catal. de Portugal de 1642 à 1645., à ceux de Macao 1635., de Chine, 1645., de Goa, 1641.
@@ -464,7 +465,7 @@ kleio$gacto2.str/translations=83
             ls$jesuita-estatuto/Padre
             ls$nome/João Nunez
             ls$nascimento/Montemor#poderá ser o Velho ou o Novo @wikidata:Q45815 ou wikidata:Q538407/16130000
-            ls$jesuita-entrada/?/16320000
+            ls$jesuita-entrada/?#não determinado 2026-11-26/16320000
             ls$embarque/Nossa Senhora da Atalaia/16400326#não padre
             ls$wicky/895/16400326
             ls$wicky-viagem/75/16400326

@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=217
+kleio$gacto2.str/translations=218
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-123
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-f/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs="""
@@ -311,6 +311,7 @@ kleio$gacto2.str/translations=217
          n$André Fernandes/id=deh-andre-fernandes-ii
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$morte/China#Macau? @wikidata:Q148/1661
             ls$dehergne/289/obs="""
             Fernandes, André (port.) (II) P. 289
@@ -422,7 +423,7 @@ kleio$gacto2.str/translations=217
             ls$nome/João Fernandes Fou Junior
             ls$nome-chines/Fou
             ls$nascimento/Ilha da Madeira# @wikidata:Q30188/1640
-            ls$jesuita-entrada/?/1663
+            ls$jesuita-entrada/?#não determinado 2026-11-26/1663
             ls$embarque/?/16730315
             ls$wicky/1153/16730315
             ls$wicky-viagem/99/16730315
@@ -958,6 +959,7 @@ kleio$gacto2.str/translations=217
          n$Manuel Ferreira/id=deh-manuel-ferreira
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Frade Coadjutor
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$nascimento/Nagasaki# @wikidata:Q38234/1635
             ls$jesuita-votos/Coadjutor Temporal/16760815
             ls$jesuita-votos-local/Macau# @wikidata:Q14773/16760815
@@ -1853,7 +1855,7 @@ kleio$gacto2.str/translations=217
             ls$nome-chines/Ki-Sien
             ls$nome-chines/Chang Chi-Hsien
             ls$nascimento/Conraria, diocese de Coimbra#ILOC/17250814#data na lápide, ou 17250821
-            ls$jesuita-entrada/?/17240824
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17240824
             ls$embarque/[Para a China]/1752
             ls$wicky/2021/1752
             ls$wicky-viagem/171/1752

@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=79
+kleio$gacto2.str/translations=80
 
    property$multiple-entry-flag/124
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-49
@@ -191,7 +191,7 @@ kleio$gacto2.str/translations=79
             ls$nome/Manuel Jozé
             ls$nome/Emmanuel Joseph
             ls$nascimento/Guemara, diocese de Braga#?? ILOC/17120826#ou 17290802
-            ls$jesuita-entrada/?/17290820#ou 17290802
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17290820#ou 17290802
             ls$embarque/[Para a China]#segundo Wicky/17350413#não padre
             ls$wicky/1825/17350413
             ls$wicky-viagem/154/17350413

@@ -2,6 +2,7 @@ timelink
 openpyxl
 jinja2
 matplotlib
+seaborn
 # for network analysis and visualization
 pygraphviz
 networkx
@@ -9,6 +10,8 @@ bokeh
 scipy
 pyuca
 nbformat
+# markdown tables (DataFrame.to_markdown)
+tabulate
 # strips notebook cell outputs on git commit (see .gitattributes)
 nbstripout
 # to fetch coordinate data

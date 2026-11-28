@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=218
+kleio$gacto2.str/translations=219
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-121
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    link$bdcconline/"https://bdcconline.net/en/stories/$1"/obs=Biographical Dictionary of Chinese Christianity
@@ -63,6 +63,7 @@ kleio$gacto2.str/translations=218
          n$Francisco Rebelo/id=deh-francisco-rebelo
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Frade Coadjutor
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$nome/Francisco Rebello
             ls$embarque/[Para a China]/17300404
             ls$wicky/1754/17300404
@@ -365,6 +366,7 @@ kleio$gacto2.str/translations=218
          n$Domingos Ribeiro/id=deh-domingos-ribeiro
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$embarque/Sto. António/16800404
             ls$wicky/1195/16800404
             ls$wicky-viagem/103/16800404
@@ -459,7 +461,7 @@ kleio$gacto2.str/translations=218
             ls$jesuita-estatuto/Padre
             ls$nome-chines/Lo
             ls$nascimento/?/16800228
-            ls$jesuita-entrada/?/17000301
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17000301
             ls$embarque/[Para a China]/1701#noviço
             ls$wicky/1447/1701
             ls$wicky-viagem/124/1701
@@ -1085,6 +1087,7 @@ kleio$gacto2.str/translations=218
          n$Francisco Rodrigues/id=deh-francisco-rodrigues
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$embarque/?/1694
             ls$wicky/1339/1694
             ls$wicky-viagem/117/1694
@@ -1126,7 +1129,14 @@ kleio$gacto2.str/translations=218
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/Fão, diocese de Braga%Fan, diocese de Braga# @wikidata:Q1022585/1578
-            ls$jesuita-entrada/?/1594
+            ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412/15940000/obs="""
+            Entrou em 1594; em 1597 estava no Colégio de Coimbra, na lista «Hermanos
+            Estudiantes», com 3 anos de Companhia e a cursar o 2.º curso de Artes (ARSI
+            Lus. 44 I, f. ~142, n.º 366): «H. Frco Roiz de Fan, Arcebapado de Braga, de 19
+            anos, mediocres forças, da Compª 3, oye el 2º curso de Artes». O noviciado
+            foi, com alta probabilidade, o de Coimbra (mesma casa onde prossegue os
+            estudos), mas a prova directa do noviciado (lista de noviços de 1594/95) não
+            está neste volume."""
             ls$jesuita-tarefa/Trata das finanças da missão da China
             ls$jesuita-votos/4V/1603/obs=ele ou um homónimo
             ls$jesuita-cargo/Procurador do Japão/1606
@@ -1474,6 +1484,7 @@ kleio$gacto2.str/translations=218
          n$Manuel Rodrigues/id=deh-manuel-rodrigues-iv
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Frade Coadjutor
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$embarque/[Para o Malabar]/1738
             ls$wicky/1874/1738
             ls$wicky-viagem/157/1738
@@ -1571,6 +1582,12 @@ kleio$gacto2.str/translations=218
          n$Simão Rodrigues de Azevedo/id=deh-simao-rodrigues-de-azevedo
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/Paris# @wikidata:Q90/15340815/obs="""
+            Paris, 15‑VIII‑1534; confiança alta. Co‑fundador da Companhia: entrou em
+            Paris, a 15 de Agosto de 1534, com Santo Inácio e os primeiros companheiros —
+            não num noviciado português (o noviciado só existe depois da aprovação da
+            Companhia, em 1540). Dehergne (n.º 718): «E. 15 août 1534, Paris et 27 sept.
+            1540, Rome»."""
             ls$nascimento/Vouzela, diocese de Viseu# @wikidata:Q1012714/1510
             ls$estadia/Paris# @wikidata:Q90/1527
             rel$sociabilidade/Companheiro/Inácio de Loyola/deh-simao-rodrigues-de-azevedo-ref1/data=1532
@@ -1682,7 +1699,11 @@ kleio$gacto2.str/translations=218
             ls$jesuita-estatuto/Padre
             ls$nome/José Rozado
             ls$nascimento/Vimieiro, diocese de Évora# @wikidata:Q2259460/17140326
-            ls$jesuita-entrada/?/17291026
+            ls$jesuita-entrada/Évora%?# @wikidata:Q179948/17291026/obs="""
+            Entrou no Noviciado de Évora a 26 de Outubro de 1729; o registo dos entrantes
+            da província (BNP, Pombalina 231; edição impressa de 1911, n.º 693) dá
+            expressamente o noviciado de Évora, a data e a naturalidade de Vimieiro
+            (Évora)."""
             rel$institucional/Socius/Leytao Marcel/deh-jose-rosado-ref1/data=1750#cerca de
             ls$embarque/[Para a China]/>1755:<1758#entre 1755 e 1758
             ls$wicky/2118#?/>1755:<1758#entre 1755 e 1758

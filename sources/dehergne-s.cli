@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=206
+kleio$gacto2.str/translations=207
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin2-123
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    link$archive/"https://archive.org/details/bhsi37/page/$1/mode/1up"/obs="""
@@ -685,7 +685,7 @@ kleio$gacto2.str/translations=206
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre#?
             ls$nascimento/Miranda do Corvo, diocese de Coimbra# @wikidata:Q370187/1723
-            ls$jesuita-entrada/?/1740
+            ls$jesuita-entrada/?#não determinado 2026-11-26/1740
             ls$jesuita-tarefa/Pede para ir para a China/1743
             ls$embarque/[Para Goa]#depois para o Japão/1749#não padre
             ls$wicky/1943/1749
@@ -760,7 +760,7 @@ kleio$gacto2.str/translations=206
             ls$nome-chines/Lin Tö-Yao Kié-Sieou
             ls$nome-chines/Woou
             ls$nascimento/Lisboa# @wikidata:Q597/17100815
-            ls$jesuita-entrada/?/17271125#ou 1729
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17271125#ou 1729
             ls$embarque/?/1741
             ls$wicky/1889/1741
             ls$wicky-viagem/160/1741
@@ -983,6 +983,7 @@ kleio$gacto2.str/translations=206
          n$Mateus de Sequeira/id=deh-mateus-de-sequeira
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$nome/Mateus de Sequeyra
             ls$estadia/Pequim# @wikidata:Q956/17801209#assina com Almeida
             ls$estadia/Pequim# @wikidata:Q956/17810518#assina com Almeida
@@ -1084,7 +1085,7 @@ kleio$gacto2.str/translations=206
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/Braga# @wikidata:Q83247/1721
-            ls$jesuita-entrada/?/1740
+            ls$jesuita-entrada/?#não determinado 2026-11-26/1740
             ls$embarque/[Para a China]/1749#não padre
             ls$wicky/1972/1749
             ls$wicky-viagem/168/1749
@@ -1166,7 +1167,7 @@ kleio$gacto2.str/translations=206
             ls$jesuita-estatuto/Padre
             ls$nome-chines/Lin
             ls$nascimento/Braga# @wikidata:Q83247/17171013
-            ls$jesuita-entrada/?/17341031
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17341031
             ls$chegada/Hou-pei# @wikidata:Q46862/1743
             ls$estadia/Hou-nan# @wikidata:Q45761/1745
             ls$estadia/Goa# @wikidata:Q1171/1751#a recuperar a sua saúde
@@ -1209,7 +1210,7 @@ kleio$gacto2.str/translations=206
             ls$jesuita-estatuto/Frade coadjutor
             ls$nome/Manuel de Sylva
             ls$nascimento/Tomar# @wikidata:Q622817/17260506
-            ls$jesuita-entrada/?/17470406
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17470406
             ls$embarque/[Para o Japão]/1751
             ls$wicky/2005/1751
             ls$wicky-viagem/170/1751
@@ -1251,7 +1252,11 @@ kleio$gacto2.str/translations=206
             ls$jesuita-estatuto/Padre
             ls$nome-chines/Tchang Fang-tsi K'ai-Cheng
             ls$nascimento/Lamego# @wikidata:Q117591/1665
-            ls$jesuita-entrada/?/1681#se for mesmo ele
+            ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412/16810000/obs="""
+            Coimbra (Noviciado de Coimbra), 1681; confiança alta. O Catalogus Primus de
+            1681 (ARSI Lus. 46, f. 62) lista «Francisco da Silva, de Lamego e sua diocese,
+            17 anos, começa o 1.º ano de provação» entre os «Fratres Novitii Scholares» do
+            Colégio de Coimbra — coincide com Dehergne (n. 1665, Lamego; E. 1681)."""
             ls$estadia/Goa# @wikidata:Q1171/1700#escolástico
             ls$estadia/Goa# @wikidata:Q1171/1701#escolástico
             ls$estadia/Macau# @wikidata:Q14773/1702
@@ -1300,7 +1305,7 @@ kleio$gacto2.str/translations=206
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/Vinha da Rainha, diocese de Coimbra# @wikidata:Q1469348/17271115
-            ls$jesuita-entrada/?/17451103
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17451103
             ls$embarque/[Para a China]/1754
             ls$wicky/2070/1754
             ls$wicky-viagem/173/1754
@@ -1373,7 +1378,7 @@ kleio$gacto2.str/translations=206
             ls$nome-chines/Li
             ls$nome-chines/Lin Jo-chö
             ls$nascimento/Soure, diocese de Coimbra# @wikidata:Q543993/17250210
-            ls$jesuita-entrada/?/17400225/obs=MMHM:p.375
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17400225/obs=MMHM:p.375
             ls$embarque/[Para a China]/1749#não padre
             ls$wicky/1955/1749
             ls$wicky-viagem/168/1749
@@ -1416,7 +1421,7 @@ kleio$gacto2.str/translations=206
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/Sousa, diocese de Coimbra#ILOC/17300322
-            ls$jesuita-entrada/?/17460719#ou 1748
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17460719#ou 1748
             ls$embarque/[Para o Japão]/1753#não padre
             ls$wicky/2043/1753
             ls$wicky-viagem/172/1753
@@ -1497,7 +1502,13 @@ kleio$gacto2.str/translations=206
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/Rio de Galinhas, diocese de Coimbra# @wikidata:Q1024791/1661
-            ls$jesuita-entrada/?/1678
+            ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412/16780000/obs="""
+            Coimbra (Noviciado de Coimbra), 1678; confiança alta. O catálogo trienal de
+            1678 (ARSI Lus. 46, f. 8v, n.º 237) lista «Antonius Simões, ex oppido Rio de
+            Galinhas, Dioec. Conimbren., an. 17, Societ. 4 mens.», entre os «Fratres
+            Novitii» do Colégio de Coimbra (n.os 220‑240, imediatamente antes do Colégio
+            de Évora). Com 4 meses de Companhia em 1678, a entrada é de 1678 (Dehergne) e
+            o noviciado é o de Coimbra."""
             ls$embarque/Santiago/16820329#não padre
             ls$wicky/1221/16820329
             ls$wicky-viagem/105/16820329
@@ -1511,7 +1522,7 @@ kleio$gacto2.str/translations=206
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Escolástico
             ls$nascimento/Vouzela, diocese de Viseu# @wikidata:Q1012714/17280116
-            ls$jesuita-entrada/?/17460115
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17460115
             ls$dehergne/783/obs=Simôes, Antonio (port.) (II) scol. 783 N. Vouzela, d. « Visensis », de Viseu, 16 janv. 1728 -E. 15 janv. 1746 pour la Chine (Lus. 49, 58). Il n'est pas au catal. de Chine de 1751 (JS 134, 438), ni à celui du Portugal de 1754 (Lus. 49, 120). Et est distinct d'un homonyme N. à Godelim, 1712, E. 30 juill. 1730.
 
             referido$António Simões/id=deh-antonio-simoes-ii-ref1
@@ -1523,7 +1534,7 @@ kleio$gacto2.str/translations=206
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/Penela, diocese de Coimbra# @wikidata:Q576924/17290918
-            ls$jesuita-entrada/?/17460615
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17460615
             ls$embarque/[Para a China]#segundo Wicky/1755#entre 1755 e 1758, não padre
             ls$embarque/[Para a China]#segundo Wicky/1758#entre 1755 e 1758, não padre
             ls$wicky/2108/>1755:<1758#entre 1755 e 1758
@@ -1593,7 +1604,7 @@ kleio$gacto2.str/translations=206
             ls$nome-chines/Pam
             ls$nome-chines/Chen Jo-wang#talvez
             ls$nascimento/Penela, diocese de Coimbra# @wikidata:Q576924/17130908
-            ls$jesuita-entrada/?/17340517
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17340517
             ls$embarque/?/1741
             ls$wicky/1888/1741
             ls$wicky-viagem/160/1741
@@ -1617,7 +1628,11 @@ kleio$gacto2.str/translations=206
             ls$nome-chines/Mou Jo-chö Tai-Lai
             ls$nome-chines/Simoens, Mo
             ls$nascimento/Lamego#ou Coimbra ou Serra da Estrela @wikidata:Q117591/16760412
-            ls$jesuita-entrada/?/16940828
+            ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412/16940428/obs="""
+            Coimbra (Noviciado de Coimbra), 28-IV-1694; confiança baixa. Pfister (n.º 276)
+            diz que era de Coimbra e que entrou no noviciado dessa cidade, a 28 de Abril
+            de 1694 (e não em 28 de Agosto, como em Dehergne); não há confirmação nos
+            catálogos de noviços."""
             ls$chegada/?/17051012
             ls$estadia/Lintsing# @wikidata:Q1207099/17070600
             ls$estadia/Pequim# @wikidata:Q956/17070623
@@ -1895,7 +1910,15 @@ kleio$gacto2.str/translations=206
             ls$nome-chines/Sou Lin P'ei-Ts'ang
             ls$nome-chines/Sou Lin Oei-Tschang
             ls$nascimento/Santa Comba Dão, diocese de Coimbra# @wikidata:Q861208/16560215
-            ls$jesuita-entrada/?/16730300#a 15, 23 ou 25
+            ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412/16730300/obs="""
+            Coimbra (Colégio e Noviciado de Coimbra), c. 1673; confiança média — provável.
+            Dehergne (n.º 796) dá a entrada em Março de 1673, sem lugar. No catálogo de
+            1675 (ARSI Lus. 45, f. 451, n.º 213) há um noviço «Fr. Josephus Teyxeyra, ex
+            oppido S. Combadão, Dioec. Conimb., aetatis 18, Societ. 13 mens.»; no de 1678
+            (Lus. 46, f. 6v, n.º 164), «Fr. Josephus Suares, ex oppido S. Combadão, an.
+            20, Societ. 4, in 1.º an. Philosophiae», escolar do Colégio de Coimbra. A
+            coincidência de vila, diocese, idade e tempo de Companhia torna provável que
+            seja o mesmo homem (variante Teixeira/Suarez), noviço em Coimbra."""
             ls$embarque/Sto. António/16800404
             ls$wicky/1197/16800404
             ls$wicky-viagem/103/16800404
@@ -1943,7 +1966,7 @@ kleio$gacto2.str/translations=206
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/Santarém# @wikidata:Q273877/1552
-            ls$jesuita-entrada/?/1578
+            ls$jesuita-entrada/?#não determinado 2026-11-26/1578
             ls$estadia/Macau# @wikidata:Q14773/15971102
             ls$jesuita-cargo/Procurador das missões do Japão e da China/15971102
             ls$estadia/Macau# @wikidata:Q14773/15991026
@@ -2078,6 +2101,7 @@ kleio$gacto2.str/translations=206
          n$Inácio de Sousa/id=deh-inacio-de-sousa
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$nome/Inácio de Souza
             ls$embarque/[Para a China]/17340402
             ls$wicky/1809/17340402
@@ -2136,7 +2160,15 @@ kleio$gacto2.str/translations=206
             ls$jesuita-estatuto/Padre
             ls$nome-chines/Lin
             ls$nascimento/Múrcia, diocese de Braga#??? ILOC/1696
-            ls$jesuita-entrada/?/17120226
+            ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412/17120226/obs="""
+            José de Sousa entrou no Noviciado de Coimbra a 26 de Fevereiro de 1712 —
+            registo dos entrantes da província (BNP, Pombalina 231; edição impressa de
+            1911, Pombalina 231, p. 16, n.º 532): «José de Souza | Murça (Braga) | João
+            Baptista de Menezes ; D. J.ª de Moraes Pimentel | Coimbra | 26 fev. | Schol.»
+            (ano 1712). Confere com o Dehergne: «N. Murcia, d. de Braga 1696 — E. 26 févr.
+            1712 (Lus. 47, 192)». A leitura anterior de «12 fev.» era erro de OCR (o «1»
+            inicial é ruído da coluna); o catálogo de 1717 (Lus. 47, f. 192, n.º 167)
+            confirma a data. Lugar: Coimbra (Noviciado de Coimbra), confiança alta."""
             ls$estadia/China# @wikidata:Q148/1726
             ls$jesuita-votos/4V/17330118
             ls$jesuita-votos-local/Macau# @wikidata:Q14773/17330118

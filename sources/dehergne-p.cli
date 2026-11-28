@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=213
+kleio$gacto2.str/translations=214
 
    property$multiple-entry-flag/124
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-126
@@ -177,7 +177,15 @@ kleio$gacto2.str/translations=213
             ls$nome/António Paez
             ls$nascimento/Toreguia#?ILOC/15360000#?
             ls$estadia/Goa# @wikidata:Q1171/15650000
-            ls$jesuita-entrada/?#Goa?/15660000
+            ls$jesuita-entrada/Goa%?# @wikidata:Q1171/15650400/obs="""
+            Decisão: entrada em Goa (Índia), Abril de 1565; confiança alta. O catálogo de
+            Goa de Dez. 1565 (Documenta Indica VI:p.627) lista «Antonio Paez, enfermeiro,
+            de 18 annos» na secção «Que não tem votos» — em Goa, ainda sem votos, com 18
+            anos (nasc. c. 1547; o «1536» de Dehergne é leitura duvidosa), o que situa a
+            entrada em Goa em Abril de 1565 (Dehergne: «E. avril 1565», Goa 24, 72v).
+            Confirmação do percurso: irmão em Goa a 13‑XII‑1567 (DI VII:p.411); na missão
+            da China em Dez. 1574 (DI IX:p.479) e a 23‑I‑1576, secção «11. China» (DI
+            X:p.505)"""
             ls$estadia/Macau# @wikidata:Q14773/15760000
             ls$dehergne/604a/obs=Pais (Paez), António (port.) fr.coadj. 604a N. ? En 1565 était à Goa (DI.VI, 627) -E. 1566 (D: VI, 627., VII, 115). Est dit en Chine en 1576 = à Macao (DI. X, 505, 698). DI. VIII, 418., 593. -N. à Toreguia (?, peu lisible), 1536 -E. avril 1565 (Goa 24, 72v, 146).
 
@@ -522,7 +530,7 @@ kleio$gacto2.str/translations=213
             ls$nome/André Pereyra
             ls$nome-chines/Siu Meou-Tö Tchouo-Hien
             ls$nascimento/Porto# @wikidata:Q36433/16890204#ou 16900204
-            ls$jesuita-entrada/?/17070617#ou 17070718
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17070617#ou 17070718
             ls$grau-academico/Mestre em Artes#na universidade de Évora
             ls$estadia/Évora (Universidade)# @wikidata:Q179948/>1707:<17160314
             ls$embarque/Sta. Ana#segundo Wicky, directo para Macau/17160314
@@ -603,6 +611,13 @@ kleio$gacto2.str/translations=213
          n$Domingos Pereira/id=deh-domingos-pereira/obs=dois Coadjutores com este nome
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Frade Coadjutor
+            ls$jesuita-entrada/Évora# @wikidata:Q179948/16021112/obs="""
+            Évora (Noviciado de Évora), 12‑XI‑1602; confiança alta. O Catalogus Primus de
+            Abril de 1603 (ARSI Lus. 44 I, f. 190v, n.º 476) diz: «H. Domingos perera,
+            natural de Alvito, arcebispado de Évora, entrou em Évora por estudante a 12 de
+            Novembro de 1602, tendo 16 anos, 6 meses de Companhia» — o apelido lê‑se
+            «perera» (Pereira). A cota de Dehergne «Lus. 44 I, 200» (f. 200) é o catálogo
+            da Casa de S. Antão e não tem o nome."""
             ls$morte/China (rio Coam [Yang-tseu-kiang?])# @wikidata:Q148/16671203
             ls$dehergne/616/obs=Pereira, Domingos (port.) fr. coadj. 616 M. en Chine, « in flumine Coam » [Yang-tseu-kiang?], 3 déc. 1667 (HS 48, 33v). Nous connaissons deux fr. coadj. de ce nom, nés tous deux à Alveito, dioc. d'Evora, l'un en 1587, l'autre en 1612., E., le plus âgé en 1603 (Lus. 44 I, 200, emb. 20 mars 1611 [W 585]), l'autre en 1631 (Lus. 44 II, 501) [sans parler d'un autre frère, aussi portugais, embarqué « pour les Indes » sur le S. Bartolomeu le 4 avril 1593 (W 340)].
 
@@ -651,7 +666,10 @@ kleio$gacto2.str/translations=213
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/Rio Tinto, diocese do Porto# @wikidata:Q1020836/17040417
-            ls$jesuita-entrada/?/17210422
+            ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412/17210422/obs="""
+            Entrou no Noviciado de Coimbra a 22 de Abril de 1721, como escolar; o registo
+            dos entrantes da província (BNP, Pombalina 231; edição impressa de 1911, n.º
+            376) dá expressamente o noviciado de Coimbra e a data."""
             ls$embarque/[Para o Japão]/17490000
             ls$wicky/1970/17490000
             ls$wicky-viagem/168/17490000
@@ -792,7 +810,7 @@ kleio$gacto2.str/translations=213
             ls$nascimento/?/17060301
             ls$estadia/Macau# @wikidata:Q14773/17370000
             ls$estadia/província do Japão# @wikidata:Q17/17420000
-            ls$jesuita-entrada/?/17251125
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17251125
             ls$jesuita-votos/Coadjutor Temporal/17360202
             ls$dehergne/623/obs=Pereira, Luis (port.) fr. coadj. 623 N. 1 mars 1706 -E. 25 nov. 1725 (JS 25, 286). V. 2 févr. 1736 ? (le 6 est arraché), coadj. temp. Coadj. temporel en 1737 à Macao (JS 134, 434) il n'est plus marqué au catal. de la vice-province de Chine de 1741, car il l'est à celui de 1742 de la prov. du Japon (JS 25, 286). Il n'est plus au catal. suivant (1751) et serait M. avant cette date? Pf. l'ignore.
 
@@ -1246,7 +1264,7 @@ kleio$gacto2.str/translations=213
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/Évora# @wikidata:Q179948/17301218
-            ls$jesuita-entrada/?/17450930
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17450930
             ls$estadia/Évora# @wikidata:Q179948/17540000#no segundo ano de teologia
             ls$dehergne/637/obs=Pina, Francisco de (port.) 637 N. à Evora, 18 déc. 1730 -E. 30 sept. 1745 pour le Japon (Lus. 49, 59)., mais en 1754, quand il entre en seconde année de théologie à Evora, il est marqué « miss[ionnarius] Sinensis » (Lus. 49, 109). Distinct, par conséquent, des homonymes, partis aux Indes orientales, l'un d'Aviz (Portalegre) N. 1520 et M. en 1581 (Goa 47, 245) et l'autre M. en 1625, ce dernier ayant composé un écrit sur les termes chinois (Sommervogel, VI col. 762).
 
@@ -1333,9 +1351,34 @@ kleio$gacto2.str/translations=213
             ls$jesuita-estatuto/Padre
             ls$nome/Luís Pinheyro
             ls$nascimento/Esgueira, diocese de Coimbra# @wikidata:Q2258588/16230000
-            ls$jesuita-entrada/?/16370000
+            ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412/16370000/obs="""
+            Noviço em Coimbra: no «Catalogo 1 da Provincia de Portugal feito na
+            Congregação de 1639» (ARSI Lus. 44 II, f. 581, n.º 327) está na secção
+            «Noviços» que fecha a série do Colégio de Coimbra, imediatamente antes do
+            Colégio de Évora: «Fr. Luiz Pinheiro de Esqueira, Bispado de Coimbra, idade 15
+            annos, forças mediocres.» Dehergne dava «E. 1637 (Lus. 44 II, 612v)» sem
+            lugar. Segunda entrada (1645): Dehergne regista que «sorti et E. de nouveau,
+            1645 (JS 25, 161): Aloysius Pinerius». O MHJ confirma a re-entrada mas não dá
+            o lugar: no catálogo de 1650 (Schütte, MHJ, p. 1126) é «P. Aloysius Pignero…
+            Fuit in Societate annos 5 a 2.º ingressu» e no de 1654 (pp. 1108 e 1156) «P.
+            Aloysius Pinheiro… Iterum admissus» / «Fuit in Societate annos 9 a secundo
+            ingressu» — 1645. Em 1640 estava no Tonquim (Schütte, p. 406, citado por
+            Dehergne) e em 1654 assina a anual em Macau; a re-entrada foi provavelmente em
+            Macau, mas não há documento que o diga. A primeira entrada (1637), essa, é
+            Coimbra (Lus. 44 II, f. 581, n.º 327). Confirmação da data no catálogo de
+            1642: ARSI, Lus. 44 II, f. 612v (o fólio citado por Dehergne) regista
+            «societatis 5» — 5 anos de Companhia em 1642 → entrada em 1637, exactamente a
+            data que Dehergne dá e que a lista de noviços de 1639 confirma (f. 581, n.º
+            327: 15 anos de idade). O catálogo de 1642 não dá a casa; a casa (Coimbra) vem
+            da secção «Noviços» do catálogo de 1639. Sem registo de embarque no Wicki: a
+            Liste der Jesuiten- Indienfahrer 1541‑1758 regista outros Pinheiros — Lourenço
+            Pinheiro (24.º envio, 1577, n.º 187) e Manuel Pinheiro (34.º envio, 1591, n.º
+            314) — mas não Luís Pinheiro / Aloysius Pinerius; Dehergne também não lhe dá
+            número de Wicki. O único dado de viagem é a chegada ao Tonquim em 1640
+            (Schütte, p. 406, citado por Dehergne). Não há, portanto, notícia de embarque
+            no Wicki."""
             ls$jesuita-tarefa/Sai da Companhia
-            ls$jesuita-entrada/?/16450000
+            ls$jesuita-entrada/?/16450000#re-entrada; lugar não indicado
             ls$chegada/Tonquim#@wikidata:Q622778/16400000
             ls$estadia/Macau# @wikidata:Q14773/16541202#Il signe à Macao, 2 déc. 1654, l'annuelle de la vice-province de Chine de 1654
             ls$jesuita-tarefa/Assina a carta anual da vice-província da China de 1654/16541201
@@ -1469,7 +1512,7 @@ kleio$gacto2.str/translations=213
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/Galafura, diocese de Braga#antiga freguesia em Peso da Régua @wikidata:Q250615/17330915
-            ls$jesuita-entrada/?/17490131
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17490131
             ls$embarque/[Para a China]/>1755:<1758#entre 1755 e 17558
             ls$wicky/2106/>1755:<1758#entre 1755 e 1758
             ls$wicky-viagem/?/17561231#entre 1755 e 1758 (dia intermedio)
@@ -1489,6 +1532,7 @@ kleio$gacto2.str/translations=213
          n$Manuel Pinto/id=deh-manuel-pinto-i
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Frade Coadjutor
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$nascimento/?/15750000#cerca de, segundo Pf. 125
             ls$morte/Costa de Fukien#a caminho do Japão, massacrado @wikidata:Q41705/16110000/obs=vide António Abreu
             ls$dehergne/645/obs=Pinto, Manuel (port.) (I) fr. coadj. 645 M. 1611, côtes du Fou-kien, massacré, en route vers le Japon (v. d'ABREU, Antonio). Pf. 125. — N. v. 1575. M entre 1611 et 1619 (HS 43, 57v).
@@ -1497,7 +1541,7 @@ kleio$gacto2.str/translations=213
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Frade
             ls$nascimento/Porto# @wikidata:Q36433 Dehergne wrong, not Lus. 46, 322/163700000
-            ls$jesuita-entrada/?/16520314# Dehergne wrong, not Lus. 46, 322
+            ls$jesuita-entrada/?#não determinado 2026-11-26/16520314# Dehergne wrong, not Lus. 46, 322
             ls$embarque/[Para o Japão]/16910000
             ls$wicky/1307/16910000
             ls$wicky-viagem/114/16910000
@@ -1540,7 +1584,7 @@ kleio$gacto2.str/translations=213
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/São Pedro do Sul, diocese de Viseu# @wikidata:Q1484005/16540000
-            ls$jesuita-entrada/?/16750000
+            ls$jesuita-entrada/?#não determinado 2026-11-26/16750000
             ls$embarque/?/16940000
             ls$wicky/1327/16940000
             ls$wicky-viagem/117/16940000
@@ -1958,6 +2002,7 @@ kleio$gacto2.str/translations=213
          n$Luís de Proença/id=deh-luis-de-proenca
             ls$nacionalidade/Portugal#?
             ls$jesuita-estatuto/Frade Coadjutor
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$estadia/Lisboa# @wikidata:Q597/17460000
             ls$embarque/?/17460000#Wicky ignora-o, reportado como dimissus «renvoyé, en 1754, s'il n'est pas accepté par la province de Goa (JS 98, 33): nous ne le trouvons pas au catal. de Goa de 1756, ni à ceux de Chine (ou du Japon) auxquels il semble bien appartenir.»
             ls$dehergne/663/obs=Proença, Luis de (port. ?) fr. coadj. 663 Emb. à Lisbonne en 1746 (JA 49-V-29 f 258v., W l'ignore). Porté comme « dimissus », renvoyé, en 1754, s'il n'est pas accepté par la province de Goa (JS 98, 33): nous ne le trouvons pas au catal. de Goa de 1756, ni à ceux de Chine (ou du Japon) auxquels il semble bien appartenir.

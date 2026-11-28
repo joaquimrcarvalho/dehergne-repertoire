@@ -27,7 +27,22 @@ kleio$gacto2.str/translations=297
             ls$jesuita-estatuto/Padre
             ls$nome/Francisco Caprale
             ls$nascimento/Ilha de S. Miguel, Açores# @wikidata:Q209036/1528
-            ls$jesuita-entrada/?/15541200
+            ls$jesuita-entrada/Goa%?# @wikidata:Q1171/15541200/obs="""
+            Resolvido com a Documenta Indica: entrou como noviço em Goa, pouco depois de
+            15-XII-1554. 1) Carta do P. Baltasar Dias ao P. Jacóbo Mirón, Goa, 4-I-1555
+            (DI, Doc. 38; impressa p. 210): «Também depois que escrevi recebi um mancebo,
+            filho de Aires Pires Cabral, desembargador. Chama-se Francisco Cabral, muito
+            conhecido em Coimbra dos Padres e Irmãos… Está agora nos Exercícios». 2)
+            Catálogo de Goa, 21-31-XII-1555 (DI, Doc. 72; impressa p. 411): «Francisco
+            Cabral» entre os Novicios; nota do editor: «Ingressus erat Societatem paulo
+            post 15 Dec. 1554, ita ut modo primum annum novitiatus absolveret». 3) Carta
+            de Goa, 15-XII-1555 (DI, Doc. 67; ): «Francisco Cabral, estudante de Coimbra,
+            filho de Aires Pires Cabral, o qual cá recebeo o P. Baltasar Diaz». 4)
+            Catálogo da província da Índia, Dez. 1557 (DI, Doc. 118; impressa p. 786):
+            «Francisquo Cabral» já entre os irmãos que «tem feitos os votos e acabado o
+            tempo da noviciaria». Dehergne (Dehergne, p. 78) dá «E. déc. 1554» sem lugar e
+            «A. Goa, 1558 (Goa 24, 3)» — mas os documentos acima mostram-no em Goa já em
+            Dez. 1554/1555, pelo que a data de 1558 não pode ser a primeira chegada."""
             ls$chegada/Goa# @wikidata:Q1171/1558
             ls$chegada/Macau# @wikidata:Q14773/15680800
             ls$partida/Japão# @wikidata:Q17/15700618
@@ -163,7 +178,12 @@ kleio$gacto2.str/translations=297
             ls$nascimento/Hamburgo# @wikidata:Q1055/1652
             ls$profissao/Mercador#protestante convertido em Lisboa
             ls$estadia/Lisboa# @wikidata:Q597
-            ls$jesuita-entrada/Portugal# @wikidata:Q45/1678
+            ls$jesuita-entrada/Coimbra%Portugal# @wikidata:Q45412/1678/obs="""
+            Coimbra (Noviciado de Coimbra), 1678; confiança alta. Pfister (n.º 158,
+            citando Franco, Synopsis, p. 372) dá o noviciado de Coimbra em 1678; o
+            catálogo de 1681 (ARSI Lus. 46, f. 60, n.º 178) e a carta de Coimbra de
+            6‑I‑1681 (ARSI FG 757, n.º 22, citada por Brockey 2008, p. 470 n. 53)
+            confirmam a casa."""
             ls$estadia-x/Coimbra#@wikidata:Q45412/16810106# Done escreve a Giovani Paulo Oliva, segundo Brockey, cit. ARSI, FG, 757, n.222
             ls$embarque/Santiago#segundo Wicky/16820329
             ls$wicky/1214/16820329
@@ -662,7 +682,12 @@ kleio$gacto2.str/translations=297
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Noviço
             ls$nascimento/Guimarães# @wikidata:Q170903/17300720
-            ls$jesuita-entrada/?/17440827/obs=marcado destinado à China em 1749
+            ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412/17440827/obs="""
+            Entrou no Noviciado de Coimbra a 27 de Agosto de 1744, como estudante (BNP,
+            Pombalina 231, f. 120v ): «Luís de Carvalho, filho de Ant.º de S.ª…, natural
+            de Guimarães, Arceb.º de Braga, … entrou no nosso Noviciado de Coimbra p.ª
+            estudante desta Prov.ª aos 27 de Ag.º de 1744; foi baptizado aos 29 de Julho
+            de 1730»."""
             ls$dehergne/146/obs=Carvalho, Luis de (port.) 146-147 Nous connaissons deux novices de ce nom, tous deux entrés pour la Chine., 'un N. 20 juill. 1730 à Guimaraes et E. 27 août 1744., marqué destiné à la Chine en 1749 (W p. 426)., l'autre, N. 11 août 1733 à Miranda de Corvo, d. de Coïmbre, E. 27 mars 1749, novice entré pour la Chine (Lus. 49, 55v). L'un des deux serait don Luigi de Carvaglio qui, en 1775, se trouvait relégué avec les ex-jésuites à Urbania en Italie, là il meurt le 10 janv. 1804 (Lus. 40, 83). L'un d'eux fait ses V. au collège de Fabriani, Italie, 15 août 1763 (Lus. 17a, 104), pr.
 
             referido$Luigi de Carvaglio/id=deh-luis-de-carvalho-i-ref1/obs=será o 146 ou 147
@@ -682,7 +707,7 @@ kleio$gacto2.str/translations=297
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Noviço
             ls$nascimento/Miranda do Corvo, diocese de Coimbra# @wikidata:Q370187/17330811
-            ls$jesuita-entrada/?/17490327
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17490327
             ls$dehergne/147/obs=Carvalho, Luis de (port.) 146-147 Nous connaissons deux novices de ce nom, tous deux entrés pour la Chine., 'un N. 20 juill. 1730 à Guimaraes et E. 27 août 1744., marqué destiné à la Chine en 1749 (W p. 426)., l'autre, N. 11 août 1733 à Miranda de Corvo, d. de Coïmbre, E. 27 mars 1749, novice entré pour la Chine (Lus. 49, 55v). L'un des deux serait don Luigi de Carvaglio qui, en 1775, se trouvait relégué avec les ex-jésuites à Urbania en Italie, là il meurt le 10 janv. 1804 (Lus. 40, 83). L'un d'eux fait ses V. au collège de Fabriani, Italie, 15 août 1763 (Lus. 17a, 104), pr.
 
             referido$Luigi de Carvaglio/id=deh-luis-de-carvalho-ii-ref1/obs=será o 146 ou 147
@@ -1829,6 +1854,7 @@ kleio$gacto2.str/translations=297
          n$José Coelho/id=deh-jose-coelho
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Frade Coadjutor
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$estadia/China#? @wikidata:Q148
             ls$estadia/Goa# @wikidata:Q1171/1731
             ls$residencia/Goa (casa professa)# @wikidata:Q1171/1731
@@ -2172,6 +2198,7 @@ kleio$gacto2.str/translations=297
          n$João Cortes/id=deh-joao-cortes
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Escolástico
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$estadia/Macau# @wikidata:Q14773
             ls$estadia/Hangchow, Chekiang# @wikidata:Q4970/1648#cerca de
             ls$dehergne/201/obs=Cortes João (port.) scolastique. 201 JS 122, 312 parle de cet « estudante venido de Macau a Hamcheu » Hangchow, Chekiang. Lettre annuelle de 1648. C'est tout ce que nous en savons.
@@ -2180,7 +2207,15 @@ kleio$gacto2.str/translations=297
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/Macau# @wikidata:Q14773/00#filho de portugueses
-            ls$jesuita-entrada/?/1641
+            ls$jesuita-entrada/Macau%?# @wikidata:Q14773/16410000/obs="""
+            Macau (Colégio de Macau), 1641; confiança alta. Dehergne (n.º 202) diz «N. de
+            portugais à Macao — E. 1641», sem lugar. O catálogo do Japão de 1650 (Schütte,
+            MHJ, p. 1126) dá «P. Emmanuel Cortese, Lusitanus, natus Amacai … Fuit in
+            Societate annos 9» — entrada em 1641; o de 1654 (p. 1158) confirma (13 anos).
+            A província do Japão não tinha noviciado (perdera as casas em 1614) e a
+            formação fazia-se no Colégio de Macau, «cabeça e seminário» da província.
+            Nascido em Macau e macaísta, a entrada em Macau é a conclusão estrutural; Goa
+            (onde está em 1653) exigiria uma transferência sem indício."""
             ls$estadia/Goa# @wikidata:Q1171/1653
             ls$dehergne/202/obs=Cortese, Manuel (macaïste) P. 202 N. de portugais à Macao -E. 1641. Etait dans la mission de Goa en 1653 pour peu de temps (Goa 27, 63).
 
@@ -2241,6 +2276,7 @@ kleio$gacto2.str/translations=297
          n$António da Costa/id=deh-antonio-da-costa-i
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Frade Coadjutor
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$morte/Fukien (rio «Tchintcheou»)#a caminho do Japão @wikidata:Q1031649/1611#cf. António d'Abreu
             ls$dehergne/205/obs="""
                Costa, Antonio da (port.) (I) fr. coadj. 205
@@ -2504,7 +2540,7 @@ kleio$gacto2.str/translations=297
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre#?
             ls$nascimento/Figueiró, diocese de Coimbra# @wikidata:Q1342537/17331116
-            ls$jesuita-entrada/?/17481209#estava já no noviciado
+            ls$jesuita-entrada/?#não determinado 2026-11-26/17481209#estava já no noviciado, provavlemente em Arroios, mas não tivémos prova documental.
             ls$estadia/China# @wikidata:Q148/1749#?«miss sinensis» em 1749
             ls$dehergne/215/obs="""
             Costa, Manuel da (port.) (II) P.? 215
@@ -2536,6 +2572,7 @@ kleio$gacto2.str/translations=297
          n$Pedro da Costa/id=deh-pedro-da-costa-ii
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
+            ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$chegada/?/1694
             ls$estadia/Chekiang (Tchö-kiang)# @wikidata:Q16967/1723#cerca de
             ls$estadia/Kiang-nan#@wikidata:Q11133842/1723#cerca de
