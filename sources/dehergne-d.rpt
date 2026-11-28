@@ -1,5 +1,5 @@
 KleioTranslator - server version 12.9 - build 592 2026-03-19 23:14:02
-2026-11-11 11:58:54
+2026-11-27 08:25:30
 
 
 Processing data file dehergne-d.cli
@@ -14,7 +14,7 @@ Declared structure: gacto2.str
 Used structure: /usr/local/timelink/clio/src/stru/gacto2.str
 Prefix: 
 Autorel: 
-Translation count: 140
+Translation count: 141
 Obs: 
 ** Processing source fonte$dehergne-d
 8: lista$dehergne-notices-d
