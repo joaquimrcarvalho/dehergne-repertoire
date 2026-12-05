@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=214
+kleio$gacto2.str/translations=219
 
    property$multiple-entry-flag/124
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-126
@@ -175,7 +175,7 @@ kleio$gacto2.str/translations=214
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Frade Coadjutor
             ls$nome/António Paez
-            ls$nascimento/Toreguia#?ILOC/15360000#?
+            ls$nascimento/Toreguia#?ILOC Atouguia? check: Goa 24, 72v, 146; (DI VIII, 418, 593: irmão na China em 1571-1572)/15360000#?
             ls$estadia/Goa# @wikidata:Q1171/15650000
             ls$jesuita-entrada/Goa%?# @wikidata:Q1171/15650400/obs="""
             Decisão: entrada em Goa (Índia), Abril de 1565; confiança alta. O catálogo de
@@ -187,7 +187,15 @@ kleio$gacto2.str/translations=214
             da China em Dez. 1574 (DI IX:p.479) e a 23‑I‑1576, secção «11. China» (DI
             X:p.505)"""
             ls$estadia/Macau# @wikidata:Q14773/15760000
-            ls$dehergne/604a/obs=Pais (Paez), António (port.) fr.coadj. 604a N. ? En 1565 était à Goa (DI.VI, 627) -E. 1566 (D: VI, 627., VII, 115). Est dit en Chine en 1576 = à Macao (DI. X, 505, 698). DI. VIII, 418., 593. -N. à Toreguia (?, peu lisible), 1536 -E. avril 1565 (Goa 24, 72v, 146).
+            ls$dehergne/604a/obs="""
+               Pais (Paez), António (port.) fr.coadj. 604a
+               N. ? En 1565 était à Goa (DI.VI, 627)
+               -E. 1566 (D: VI, 627., VII, 115).
+               Est dit en Chine en 1576 = à Macao (DI. X, 505, 698).
+               DI. VIII, 418., 593.
+               -N. à Toreguia (?, peu lisible), 1536
+               -E. avril 1565 (Goa 24, 72v, 146).
+            """
 
          n$Wenzel Paleczeck/id=deh-wenzel-paleczeck
             ls$nacionalidade/Boémia
@@ -725,7 +733,7 @@ kleio$gacto2.str/translations=214
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nome-chines/Li Jo-wang
-            ls$nascimento/Redondo, diocese de Évora/16630524
+            ls$nascimento/Redondo%«Redondo, diocese de Évora»# @wikidata:Q997608/16630524
             ls$jesuita-entrada/Évora# @wikidata:Q179948/16800324
             ls$embarque/[Para a China]/16950000
             ls$wicky/1343/16950000
@@ -845,7 +853,7 @@ kleio$gacto2.str/translations=214
             ls$nome/Emmanuel Pererius
             ls$nome-chines/Kin Pei-Lien Yu-Tch'ouan
             ls$nome-chines/Kin Ma-no
-            ls$nascimento/Lugar da Cruz#ILOC/16370000
+            ls$nascimento/Viseu%Lugar da Cruz# @wikidata:Q117676 Lus. 45 79v n.176 (1654) "Vizeu"/16370000
             ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412 Lus. 45 f. 181 n.º 177/1655
             ls$embarque/?/16580419
             ls$wicky/1049/16580419
@@ -1914,7 +1922,7 @@ kleio$gacto2.str/translations=214
                M. 18 janv. 1705, T'ai-yuan fou, Chan-si (non encore sacré).
                   (HS 50, 70v et HS 51, 10 écrivent: Possateri mort le 13 janv.).
                Pf. 387. Margioctt, 792."""
-            atr$note/jrc/2026-03-25/obs="""
+            atr$nota/jrc/2026-03-25/obs="""
             Pfister, p. 388: 
             Dès son arrivée,  les Supérieurs l'envoyèrent au Koang-tong,
              puis au Kiang-nan, où il  resta jusqu'en 1691 à Chang-hai 上海
@@ -2001,11 +2009,31 @@ kleio$gacto2.str/translations=214
 
          n$Luís de Proença/id=deh-luis-de-proenca
             ls$nacionalidade/Portugal#?
-            ls$jesuita-estatuto/Frade Coadjutor
+            ls$jesuita-estatuto/Frade Coadjutor#Boticário JA 49-V-29 f. 248
             ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$estadia/Lisboa# @wikidata:Q597/17460000
             ls$embarque/?/17460000#Wicky ignora-o, reportado como dimissus «renvoyé, en 1754, s'il n'est pas accepté par la province de Goa (JS 98, 33): nous ne le trouvons pas au catal. de Goa de 1756, ni à ceux de Chine (ou du Japon) auxquels il semble bien appartenir.»
-            ls$dehergne/663/obs=Proença, Luis de (port. ?) fr. coadj. 663 Emb. à Lisbonne en 1746 (JA 49-V-29 f 258v., W l'ignore). Porté comme « dimissus », renvoyé, en 1754, s'il n'est pas accepté par la province de Goa (JS 98, 33): nous ne le trouvons pas au catal. de Goa de 1756, ni à ceux de Chine (ou du Japon) auxquels il semble bien appartenir.
+            ls$dehergne/663/obs="""
+               Proença, Luis de (port. ?) fr. coadj. 663
+               Emb. à Lisbonne en 1746 (JA 49-V-29 f 258v., W l'ignore).
+               Porté comme « dimissus », renvoyé, en 1754, s'il n'est pas accepté
+                  par la province de Goa (JS 98, 33): nous ne le trouvons pas au catal.
+                  de Goa de 1756, ni à ceux de Chine (ou du Japon) auxquels il semble
+                  bien appartenir.
+            """
+            atr$nota/jrc/2026-11-30/obs=""" JA 49‑V‑29, f 246 (pencil 227)
+               "aos 29 de Agosto de 1746 chegou a Nao S. Pº (São Pedro)e S. João à Ilha dos Ladroes 
+               e nella vierao cinco Religiosos para a Provª (Província) do Japão, 
+               o Pe Bento Ferreira, Sup.or (Superior) 
+               o Pe Agostº Carneiro (Agostinho Carneiro) 
+               o P José de Moura 
+               o P.e Paulo de Campos 
+               todos Portugueses 
+               falta lhes o ultimo exame , 
+               o irmão Luiz de Proença, 
+               primo do Senhor Bispo de Pekim, Boticário"
+               Note that JA 49‑V‑29, reports arrival in Macau.
+               """
 
          n$Prost/id=deh-prost
             ls$nacionalidade/França
