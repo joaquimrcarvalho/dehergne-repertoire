@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=254
+kleio$gacto2.str/translations=258
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-161
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-m/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs= """Dehergne, Joseph, Répertoire des Jésuites de Chine, de 1542 à 1800, 1973. Letra M
@@ -146,7 +146,7 @@ kleio$gacto2.str/translations=254
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nome-chines/Tchang Ngan-to King-Sieou
-            ls$nascimento/Cortiços, diocese de Viseu%«Cortisio»#ILOC/16770000
+            ls$nascimento/Cortiçô, diocese de Viseu%«Cortisio»# @wikidata:Q32684/16770000
             ls$jesuita-entrada/Coimbra# @wikidata:Q45412/16921019
             ls$embarque/?/16960000#não padre
             ls$wicky/1363/16960000
@@ -545,7 +545,20 @@ kleio$gacto2.str/translations=254
             ls$estadia/Pequim# @wikidata:Q956/17010000#destinado por ordem do rei de Portugal
             ls$jesuita-ordenacao-padre/?/16980000#cerca de, uma vez que em 1697 já tinha completado os 4 anos de Teologia
             ls$morte/?/17030000#cerca de, já não está no catálogo desse ano
-            ls$dehergne/516/obs=Marques, Manuel (port.) P. 516 T'ang Ma-no (Pf.., JS 187, 5: TAM., M 443, 675 écrit: Fang). N. diocèse d'Evora, janv. 1674 -E. 25 nov. 1693 (JS 134, 399v). Emb. non prêtre, 1696 (W 1364)., arr. mars 1699 (JS 134, 399v)., Wuchang (Wou-tch'ang fou), Hukwang (JS 134, 389)., destiné à Pékin, par ordre du roi de Portugal, 1701 (SF VI, 1110). P. vers 1698 puisqu'en 1697, à Macao, il avait fait 4 ans de théologie (JS 134, 384). M. (n'est plus au catal. de 1703). Pf. 537.
+            ls$dehergne/516/obs="""
+               Marques, Manuel (port.) P. 516 
+               T'ang Ma-no (Pf.., JS 187, 5: TAM., M 443, 675 écrit: Fang).
+
+               N. diocèse d'Evora, janv. 1674 
+               -E. 25 nov. 1693 (JS 134, 399v).
+               Emb. non prêtre, 1696 (W 1364)., 
+               arr. mars 1699 (JS 134, 399v)., Wuchang (Wou-tch'ang fou), Hukwang
+               (JS 134, 389)., 
+               destiné à Pékin, par ordre du roi de Portugal, 1701 (SF VI, 1110). 
+               P. vers 1698
+               puisqu'en 1697, à Macao, il avait fait 4 ans de théologie (JS 134, 384).
+               M. (n'est plus au catal. de 1703).
+               Pf. 537."""
 
          n$Pedro Marques, sénior/id=deh-pedro-marques-senior
             ls$nacionalidade/Portugal
@@ -998,7 +1011,7 @@ kleio$gacto2.str/translations=254
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nome/Simão Martines
-            ls$nascimento/Vila Pouca do Campo, diocese de Coimbra#ILOC/16190000
+            ls$nascimento/Vila Pouca do Campo%«Vila Pouca do Campo, diocese de Coimbra»# @wikidata:Q18469187 (aldeia da freguesia de Taveiro, Ameal e Arzila, Coimbra)/16190000
             ls$jesuita-entrada/Goa# @wikidata:Q1171/16410000
             ls$estadia/Mysure%Maïssour# @wikidata:Q10086/obs=missionário há mais de 15 anos em 1679
             ls$cargo/Capelão na frota do Golfo Pérsico/16530000%En 1653 «regiae ad Arabicum Sinum classis per annum capellanus datus », aumônier de la flotte du Golfe Persique (Goa 25, 123).
@@ -1565,7 +1578,7 @@ kleio$gacto2.str/translations=254
             ls$nome/Paulo de Misquitta
             ls$nome/Paulo de Mechita
             ls$nome-chines/Mei Yeou-ien Tsi-Tö
-            ls$nascimento/Basto, diocese de Braga#Celorico? Cabeceiras? @wikidata:Q810664/16920213
+            ls$nascimento/Basto#@wikidata:Q810664/16920213
             ls$jesuita-entrada/Lisboa# @wikidata:Q597/17090908
             ls$embarque/[Para a China]#segundo Wicky/17250000
             ls$wicky/1687/17250000
@@ -2434,10 +2447,17 @@ kleio$gacto2.str/translations=254
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nome/António de Murcea
-            ls$nascimento/Rasto, diocese de Braga#ILOC/16700000
+            ls$nascimento/Basto%Rasto, diocese de Braga#@wikidata:Q810664 Reread at Lus. 46, 207 "B" not "R"/16700000
             ls$jesuita-entrada/Lisboa%?# @wikidata:Q597 Franco, Imagem da virtude… Évora (noviciado único)/16880612
             ls$embarque/S. Francisco Borja/16930000%16920000#corrigido de acordo com Wicky
             ls$wicky/1323/16930000%16920000#corrigido de acordo com Wicky
             ls$wicky-viagem/116/16930000%16920000#corrigido de acordo com Wicky
-            ls$morte/[No mar, a caminho da China]/16920000#depois de, cerca de
-            ls$dehergne/578/obs=Mursia (Murcea), Antonio de (port.) P. 578 N. Rasto, d. de Braga, 1670 -E. 12 juin 1688 (Lus. 46, 207). Emb. sur le S. Francisco Borja, en 1692, destiné à la Chine (W 1323). Il était prêtre -M. en route (JS 134, 378v).
+            ls$morte/[No mar, a caminho da China]/>1693#depois de, cerca de
+            ls$dehergne/578/obs="""
+               Mursia (Murcea), Antonio de (port.) P. 578
+               N. Rasto, d. de Braga, 1670
+               -E. 12 juin 1688 (Lus. 46, 207).
+               Emb. sur le S. Francisco Borja, en 1692, destiné à la Chine (W 1323).
+               Il était prêtre
+               -M. en route (JS 134, 378v).
+            """
