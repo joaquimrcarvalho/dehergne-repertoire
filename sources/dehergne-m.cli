@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=259
+kleio$gacto2.str/translations=261
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-161
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-m/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs= """Dehergne, Joseph, Répertoire des Jésuites de Chine, de 1542 à 1800, 1973. Letra M
@@ -693,7 +693,7 @@ kleio$gacto2.str/translations=259
             ls$wicky-viagem/75/16400326
             ls$chegada/Hangchow# @wikidata:Q4970/16430000
             ls$estadia/Shanghai# @wikidata:Q8686
-            ls$estadia/Suian, Souei-ngan hien%« Venxui » (Suian, Souei-ngan hien)#ILOC @issue:73
+            ls$estadia/Suian, Souei-ngan hien%« Venxui » (Suian, Souei-ngan hien)#@wikidata:Q1337959 @issue:73
             ls$estadia/Ningpo# @wikidata:Q42780/16460000
             ls$estadia/Yen-ping# @wikidata:Q1337959
             ls$estadia/Yen-ping (corte de Long-wou)# @wikidata:Q1337959
