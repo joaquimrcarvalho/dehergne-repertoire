@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=123
+kleio$gacto2.str/translations=126
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin2-61
    link$archive/"https://archive.org/details/bhsi37/page/$1/mode/1up"/obs="""
 
@@ -780,7 +780,7 @@ kleio$gacto2.str/translations=123
             ls$nome/Francisco de Veyga
             ls$nome/Francisco da Virga
             ls$nome-chines/Fan Fang-tsi Eul-Ko
-            ls$nascimento/Ilhas#Açores ou Madeira?/1631
+            ls$nascimento/Avelãs%Azulan#@wikidata:Q2258947 (Avelãs de Caminho)'Patria Auelans, Diocesis Conimb' LUS 45 315v n. 177 could also be Avelãs de Cima nearby/1631
             ls$jesuita-entrada/Lisboa# @wikidata:Q597/16500226
             ls$estadia/Lisboa# @wikidata:Q597/16550416
             ls$embarque/[Para o Brasil]/16550416
@@ -798,18 +798,48 @@ kleio$gacto2.str/translations=123
             ls$jesuita-votos/4V/16750202
             ls$jesuita-votos-local/Kiungchow#@wikidata:Q1081204/16750202
             ls$morte/Macau# @wikidata:Q14773/17030201#ou 10
-            ls$dehergne/875/obs=Veiga (Veyga), Francisco da (port.) P. 875 Vega., de Veyga (M 443, 672)., da Virga (JS 26, 36). Fan Fang-tsi Eul-Ko (Pf.). N. « ex Azulan. » (ex Insulis, Açores ou Madère?) 1631 -E. Lisbonne, 26 févr. 1650 (Lus. 45, 315v). Missionnaire au Maranhâo, Brésil, pendant 7 ans (emb. Lisbonne, 16 avr. 1655, arr. Maranhâo, 16 mai, Leite Hist., IV, 337., VII, 280)., Lisbonne, emb. 15 avr. 1666 (W 1083)., Macao, 1669 (JS 26, 36., M 443, 672)., en Chine, 1671 (SF III, 411)., Hainan, 1673 (JS 25, 204)., le catal. Japon 1697 le met 24 ans missionnaire à « Aynan », Hainan, et actuellement provincial du Japon (JS 25, 232), il le fut, en effet, de 1696 à 1699. P. avant 1655 (Leite, Hist. IV, 337). V. « in urbe Kiun cheu metropoli insulae Hainân postridie Kal. februarii anni jubilei 1675, pr. », Kiungchow, 2 févr. 1675 (Lus. 9, 112): Franc, da Veiga. M. 1 févr. 1703, Macao (AHU ms 1659 f IlOv., JS 19, 186v)., HS 50, 64 dit: 10 févr. 1703, Macao. Il signe: Fran«>. da Veiga (JS 19, 107v). Pf. 380.
+            ls$dehergne/875/obs="""
+               Veiga (Veyga), Francisco da (port.) P. 875
+               Vega., de Veyga (M 443, 672)., da Virga (JS 26, 36). Fan Fang-tsi Eul-Ko (Pf.).
+               N. « ex Azulan. » (ex Insulis, Açores ou Madère?) 1631
+               -E. Lisbonne, 26 févr. 1650 (Lus. 45, 315v).
+               Missionnaire au Maranhâo, Brésil, pendant 7 ans
+                  (emb. Lisbonne, 16 avr. 1655, arr. Maranhâo, 16 mai,
+                  Leite Hist., IV, 337., VII, 280).,
+               Lisbonne, emb. 15 avr. 1666 (W 1083).,
+               Macao, 1669 (JS 26, 36., M 443, 672).,
+               en Chine, 1671 (SF III, 411).,
+               Hainan, 1673 (JS 25, 204).,
+               le catal. Japon 1697 le met 24 ans missionnaire à « Aynan », Hainan,
+                  et actuellement provincial du Japon (JS 25, 232),
+                  il le fut, en effet, de 1696 à 1699.
+               P. avant 1655 (Leite, Hist. IV, 337).
+               V. « in urbe Kiun cheu metropoli insulae Hainân
+                  postridie Kal. februarii anni jubilei 1675, pr. »,
+                  Kiungchow, 2 févr. 1675 (Lus. 9, 112): Franc, da Veiga.
+               M. 1 févr. 1703, Macao (AHU ms 1659 f IlOv., JS 19, 186v).,
+                  HS 50, 64 dit: 10 févr. 1703, Macao.
+               Il signe: Fran«>. da Veiga (JS 19, 107v).
+               Pf. 380.
+               """
 
          n$João da Veiga/id=deh-joao-da-veiga
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Escolástico
-            ls$nascimento/Verros#ILOC/1597
-            ls$jesuita-entrada/Évora%?# @wikidata:Q179948 Lus. 39/1614
+            ls$nascimento/Verros#ILOC Lus. no info only brevis in 1615 and 1617/1597
+            ls$jesuita-entrada/Évora%?# @wikidata:Q179948 Lus. 39/28-11-1614%1614#Lus. 39 98v
             ls$embarque/S. Carlos/16180400#meados do mês
             ls$wicky/664/16180400
             ls$wicky-viagem/57/16180400#meados do mês
             ls$estadia/Goa (colégio)# @wikidata:Q1171/1620
-            ls$dehergne/876/obs=Veiga, Joâo da (port.) scol. 876 N. 1597, Verros -E. 1614 (Goa 25, 24). Emb. mi-avril 1618 pour la Chine sur le S. Carlos (W 664). En 1620, au collège de Goa. N'est pas aux catal. de Chine 1621, 1626, ni de Goa, 1627.
+            ls$dehergne/876/obs="""
+               Veiga, Joâo da (port.) scol. 876
+               N. 1597, Verros
+               -E. 1614 (Goa 25, 24).
+               Emb. mi-avril 1618 pour la Chine sur le S. Carlos (W 664).
+               En 1620, au collège de Goa.
+               N'est pas aux catal. de Chine 1621, 1626, ni de Goa, 1627.
+            """
 
          n$Louis Velay/id=deh-louis-velay
             ls$nacionalidade/França
@@ -1200,7 +1230,7 @@ kleio$gacto2.str/translations=123
             ls$jesuita-estatuto/Padre
             ls$nome/Diogo Vitalis
             ls$nome-chines/Ngai Wei-Ta, Ya-ko
-            ls$nascimento/Cerradas, diocese de Lisboa#ILOC/16600423
+            ls$nascimento/Rio de Mouro%«Cerradas, diocese de Lisboa»# @wikidata:Q49363786 (Franco, Imagem da Virtude… Lisboa, 1717, p. 940)/16600423
             ls$jesuita-entrada/Lisboa# @wikidata:Q597/16780211#ou 12 Franco, A. (1717). p.916 "Depois estudou no Collegio de Coimbra"
             ls$embarque/?/1684
             ls$wicky/1235/1684
@@ -1223,8 +1253,24 @@ kleio$gacto2.str/translations=123
             ls$jesuita-votos/4V/16950224
             ls$jesuita-votos-local/Hien, Tonquim# @wikidata:Q36485 @issue:34/16950224
             ls$morte/Costa da Guiné# @wikidata:Q1006/17040523
-            ls$dehergne/884/obs=Vidal, Diogo (Jacques) (port.) P. 884 Vitalis Ngai Wei-Ta, Ya-ko (= Jacobus) (Pf.). N. Rio de Mouro?, Cerradas dioc. de Lisbonne, 23 avril 1660 (JS 134, 371). E. 11 ou 12 févr. 1678, Lisbonne (Lus. 46, 15). Emb. en 1684 (W 1235)., arr. Macao, 1688., Fou-kien., 1690, mission au Kouang-tong., 1692, nommé par l'év. de Macao vicaire de vara du Kwangtung et du Kwangsi (SF IV, 280)., 9 janv. 1693, Kweilin, Kouang-si (JA 49-V-22 f° 116)., 1694, Tonkin, où, en 1696, est emprisonné., exilé en 1701., envoyé à Rome comme procureur de Chine et Japon, 1702., emb. pour le Japon en 1704 (W 1475a). « Fuit in missione Fuxanensi [Fatshan] un an, Cantoniensi, 2 ans, Tunkinensi 4 ans, et nunc ibidem » (catal. Japon 1697, JS 25, 232v). V. 24 févr. 1695 pr. « in oppido Hien (sic) missionis Tunkinensis 6° Kal. Martii, Jacobus Vidal » pr. (Lus. 11, 326). M. en route, sur les côtes de Guinée, 23 mai 1704. Fils de Domingos dos Santos Vidal, et de Maria da Silveira.
-            ls$dehergne/884/obs=Pf. 458., Franco, Imagem da virtude de Lisboa, Coimbra 1717, 916-939., BN: ms fr. 25057, 731-732., AnG 741.
+            ls$dehergne/884/obs="""
+               Vidal, Diogo (Jacques) (port.) P. 884 Vitalis Ngai Wei-Ta, Ya-ko (= Jacobus) (Pf.).
+               N. Rio de Mouro?, Cerradas dioc. de Lisbonne, 23 avril 1660 (JS 134, 371).
+               E. 11 ou 12 févr. 1678, Lisbonne (Lus. 46, 15). Emb. en 1684 (W 1235).,
+               arr. Macao, 1688., Fou-kien., 1690, mission au Kouang-tong.,
+               1692, nommé par l'év. de Macao vicaire de vara du Kwangtung et du Kwangsi (SF IV, 280).,
+               9 janv. 1693, Kweilin, Kouang-si (JA 49-V-22 f° 116).,
+               1694, Tonkin, où, en 1696, est emprisonné., exilé en 1701.,
+               envoyé à Rome comme procureur de Chine et Japon, 1702., emb. pour le Japon en 1704 (W 1475a).
+               « Fuit in missione Fuxanensi [Fatshan] un an, Cantoniensi, 2 ans, Tunkinensi 4 ans,
+               et nunc ibidem » (catal. Japon 1697, JS 25, 232v).
+               V. 24 févr. 1695 pr. « in oppido Hien (sic) missionis Tunkinensis 6° Kal. Martii,
+               Jacobus Vidal » pr. (Lus. 11, 326).
+               M. en route, sur les côtes de Guinée, 23 mai 1704.
+               Fils de Domingos dos Santos Vidal, et de Maria da Silveira.
+
+               Pf. 458., Franco, Imagem da virtude de Lisboa, Coimbra 1717, 916-939.,
+               BN: ms fr. 25057, 731-732., AnG 741."""
 
             pai$Domingos dos Santos Vidal/id=deh-diogo-vidal-pai
 
