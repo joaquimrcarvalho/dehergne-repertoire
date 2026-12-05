@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=207
+kleio$gacto2.str/translations=213
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin2-123
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    link$archive/"https://archive.org/details/bhsi37/page/$1/mode/1up"/obs="""
@@ -427,7 +427,7 @@ kleio$gacto2.str/translations=207
             ls$jesuita-estatuto/Padre
             ls$nome/Joseph Sarayva Chen
             ls$nome-chines/Chen Tong-Hing Jo-chö
-            ls$nascimento/Sou-kiang fou, Kiangnan/17091031#ou 17091205 ou 17091208
+            ls$nascimento/Sou-kiang fou, Kiangnan# @wikidata:Q11104671/17091031#ou 17091205 ou 17091208
             ls$jesuita-entrada/Pequim# @wikidata:Q956/17331031
             ls$chegada/Pequim# @wikidata:Q956/17390301
             ls$estadia/Soochow# @wikidata:Q42622/1746
@@ -1016,7 +1016,7 @@ kleio$gacto2.str/translations=207
             ls$jesuita-estatuto/Padre
             ls$nome/Philipp Sibim
             ls$nome-chines/Si P'ing#?
-            ls$nascimento/Nehaus, Westphalia#ILOC/16791211
+            ls$nascimento/Neuhaus%«Neuhaus, Westphalie»# @wikidata:Q1339298/16791211
             ls$jesuita-entrada/?/16970510
             ls$grau-academico/Mestre em Artes
             ls$embarque/?/17140412
@@ -1253,7 +1253,7 @@ kleio$gacto2.str/translations=207
             ls$nome-chines/Tchang Fang-tsi K'ai-Cheng
             ls$nascimento/Lamego# @wikidata:Q117591/1665
             ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412/16810000/obs="""
-            Coimbra (Noviciado de Coimbra), 1681; confiança alta. O Catalogus Primus de
+            JRC: Coimbra (Noviciado de Coimbra), 1681; confiança alta. O Catalogus Primus de
             1681 (ARSI Lus. 46, f. 62) lista «Francisco da Silva, de Lamego e sua diocese,
             17 anos, começa o 1.º ano de provação» entre os «Fratres Novitii Scholares» do
             Colégio de Coimbra — coincide com Dehergne (n. 1665, Lamego; E. 1681)."""
@@ -1266,14 +1266,13 @@ kleio$gacto2.str/translations=207
                Silva, Francisco da (port.) (I) P. 773 Tchang Fang-tsi K'al-Cheng (Pf.).
                N. 1665, Lamego -E. 1681 (Lus. 46, 126v), si c'est bien lui.
                En 1692, Nankin, Soochow, Shanghai, Sungkiang (confusion avec le P. Francisco Simôes?).,
-                 [JRC: decided not to record see Francisco Simões deh-francisco-simoes]
                en 1702, il accompagne le P. Posateri qui va être sacré à Macao.,
                1724, Kiang-nan, exilé à la persécution (Pf.).
                P. (en 1700 et 1701, il était encore scolastique à Goa, JS 25, 246v).
                Pf. 465, citant LEP III, 365., la note de Pf. 466 laisse entendre, avec Colombel, mais à tort,
                qu'il pourrait bien s'agir de Mgr Ant. da Sylva.
                Il reste étonnant qu'on ne trouve pas ce P. Francisco aux catal. de Chine de 1691, 1692, 1702,
-               1706 (JS 26, 55., 134), ni à ceux du Japon de 1685, 1691."""
+               1706 (JS 26, 55., 134), ni à ceux du Japon de 1685, 1691."""#JRC: decided not to record 1692 J 49-V-22 f.145 e 150 clearly name Francisco Simoes. See Francisco Simões deh-francisco-simoes
 
             referido$Antonio Posateri/id=deh-francisco-da-silva-i-ref1/obs=Dehergne 659/xmesmo_que=deh-antonio-posateri
                ls$jesuita-estatuto/Padre
@@ -1420,7 +1419,7 @@ kleio$gacto2.str/translations=207
          n$Tomé da Silva/id=deh-tome-da-silva
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
-            ls$nascimento/Sousa, diocese de Coimbra#ILOC/17300322
+            ls$nascimento/Sosa (Vagos)%«Sousa, diocese de Coimbra»# @wikidata:Q2258397/17300322
             ls$jesuita-entrada/?#não determinado 2026-11-26/17460719#ou 1748
             ls$embarque/[Para o Japão]/1753#não padre
             ls$wicky/2043/1753
@@ -1949,7 +1948,7 @@ kleio$gacto2.str/translations=207
          n$Manoel Soares/id=deh-manoel-soares
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
-            ls$nascimento/Pouva, diocese de Portalegre#será Póvoa e Meadas? ILOC/1614
+            ls$nascimento/Povoa, diocese de Portalegre%Pouva, d. de Portalègre#@wikidata:Q137762441 Póvoa e Meadas/1614
             ls$jesuita-entrada/Évora%?# @wikidata:Q179948 Lus. 44 f. 500 n.º 426/1630
             ls$embarque/Capitaina/16550323
             ls$wicky/983/16550323
@@ -1960,7 +1959,20 @@ kleio$gacto2.str/translations=207
             ls$estadia/Sião# @wikidata:Q869/1685
             ls$jesuita-cargo/Superior do Sião#durante 5 anos
             ls$morte/Sião# @wikidata:Q869/16920700#estava cego
-            ls$dehergne/797/obs=Soares, Manoel (port.) P. 797 N. 1614, « Pavoensis », Pouva, d. de Portalègre -E. 1630 (Lus. 44 II, 500). Emb. sur le Capitaina, 23 mars 1655 (W 983)., de la province du Japon., maître des novices à Macao, 3 ans (JS 25, 173)., arr. au Siam avant 1665 (en 1685, il était depuis 19 ans au Siam « in missione Siamea », dont il fut 5 ans supérieur, JS 26, 39). V. 8 sept. 1652, pr. (JS 25, 222). M. au Siam après juill. 1692 (AHSI 22 [1953] 194 et 202), aveugle. Nicéron cite ce jésuite « de Chine » en 1688 (BN : ms. fr. 25057, p. 638), à tort : il n'est pas au catal. de Chine de 1688 (JS 134, 370).
+            ls$dehergne/797/obs="""
+            Soares, Manoel (port.) P. 797
+            N. 1614, « Pavoensis », Pouva, d. de Portalègre
+            -E. 1630 (Lus. 44 II, 500).
+            Emb. sur le Capitaina, 23 mars 1655 (W 983).,
+               de la province du Japon., maître des novices à Macao, 3 ans (JS 25, 173).,
+               arr. au Siam avant 1665
+               (en 1685, il était depuis 19 ans au Siam « in missione Siamea »,
+               dont il fut 5 ans supérieur, JS 26, 39).
+            V. 8 sept. 1652, pr. (JS 25, 222).
+            M. au Siam après juill. 1692 (AHSI 22 [1953] 194 et 202), aveugle.
+            Nicéron cite ce jésuite « de Chine » en 1688
+               (BN : ms. fr. 25057, p. 638), à tort :
+               il n'est pas au catal. de Chine de 1688 (JS 134, 370)."""
 
          n$Miguel Soares/id=deh-miguel-soares
             ls$nacionalidade/Portugal
@@ -2159,7 +2171,7 @@ kleio$gacto2.str/translations=207
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nome-chines/Lin
-            ls$nascimento/Múrcia, diocese de Braga#??? ILOC/1696
+            ls$nascimento/Murça%«Múrcia, diocese de Braga»# @wikidata:Q513049/1696
             ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412/17120226/obs="""
             José de Sousa entrou no Noviciado de Coimbra a 26 de Fevereiro de 1712 —
             registo dos entrantes da província (BNP, Pombalina 231; edição impressa de
