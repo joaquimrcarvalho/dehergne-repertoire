@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=302
+kleio$gacto2.str/translations=303
 
    property$multiple-entry-flag/124
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-194
@@ -154,7 +154,7 @@ kleio$gacto2.str/translations=302
             referido$Aloysius Gonzaga Caldas/id=deh-luis-de-caldas-ref1
                ls$nascimento/Lisboa# @wikidata:Q597/17360121
                ls$jesuita-entrada/?/17501031#sai em 17661112
-               ls$estadia/Itália/>17501031:<17661112#exilado @wikidata:Q38
+               ls$estadia/Itália# @wikidata:Q38/>17501031:<17661112#exilado
                ls$jesuita-tarefa/Sai da Companhia/17661112
 
          n$Baltasar Caldeira/id=deh-baltasar-caldeira
@@ -189,7 +189,7 @@ kleio$gacto2.str/translations=302
             ls$wicky/1214/16820329
             ls$wicky-viagem/105/16820329
             ls$chegada/Macau# @wikidata:Q14773/16840800
-            ls$estadia/Kwangtung/>16840800:<1685#@wikidata:Q15175
+            ls$estadia/Kwangtung# @wikidata:Q15175/>16840800:<1685
             ls$estadia/Hainan# @wikidata:Q42200/1685
             ls$morte/Hainan# @wikidata:Q42200/16861009
             ls$dehergne/130/obs=Calmes, Joachim (allem.) P. 130 Kin Jo-ya Yu-Klng (Pf.) (Jo-ya = Jo-ya-kin, Joachim)., (SF VI, 33: Chin Yu-Ching Yo-ya). N. 1652, « Amburgensis », Hambourg., marchand protestant venu à Lisbonne., converti et E. 1678 (Portugal) (Lus. 46, 60., Kalmes). Emb. 29 mars 1682 (W 1214)., A. Macao, août 1684 (SF VI, 900)., mission du Kwangtung., 1685, Hainan (JS 26, 40v). M. 9 oct. 1686, île de Hainan (pas dans HS). Sa tombe, v. Tassiyang kuo, Lisbonne, t. 2 (1901) p. 736. Pf. 397.
@@ -253,7 +253,7 @@ kleio$gacto2.str/translations=302
             ls$estadia/Cambodja#três anos @wikidata:Q424
             ls$estadia/Cochinchina#11 anos @wikidata:Q505503[centrada na atual Da Nang wikidata:Q25282]
             ls$estadia/Faifo#hoje Hội An @wikidata:Q36160/1678
-            ls$partida/Macau/>1678:<16851000#SOCP, 1678 f° 66., SOCP 1685 f° 185, 200., SOCP, 1688 f° 265., Bref d'iNNOCENT XI, 10 oct. 1678 @wikidata:Q14773
+            ls$partida/Macau# @wikidata:Q14773/>1678:<16851000#SOCP, 1678 f° 66., SOCP 1685 f° 185, 200., SOCP, 1688 f° 265., Bref d'iNNOCENT XI, 10 oct. 1678
             ls$estadia/Lisboa# @wikidata:Q597/16851000#o rei de Portugal retém-no
             ls$estadia/Cambodja# @wikidata:Q424
             ls$embarque/?#para o Cambodja?/1694
@@ -381,7 +381,7 @@ kleio$gacto2.str/translations=302
             ls$embarque/Sto. Amaro#segundo Wicky/16180400#meados do mês, não padre
             ls$wicky/640/16180400
             ls$wicky-viagem/57/16180400#meados do mês
-            ls$estadia/Goa/>16180400:<16230529# @wikidata:Q1171
+            ls$estadia/Goa# @wikidata:Q1171/>16180400:<16230529
             ls$estadia/Macau# @wikidata:Q14773/16230529#a caminho do Japão, mas vai para o Kwangtung
             ls$estadia/Kwangtung#@wikidata:Q15175/1623
             ls$estadia/Kwangtung#@wikidata:Q15175/1625
@@ -402,7 +402,7 @@ kleio$gacto2.str/translations=302
             ls$embarque/?/16490415/obs=vide entrada de João Cardoso
             ls$wicky/955a/16490415
             ls$wicky-viagem/82/16490415
-            ls$estadia/Moçambique/>16490415:<16500500#naufrágio @wikidata:Q1029
+            ls$estadia/Moçambique# @wikidata:Q1029/>16490415:<16500500#naufrágio
             ls$chegada/Goa# @wikidata:Q1171/16500500
             ls$estadia/[Perto de Malaca]# @wikidata:Q61089/16520615#preso pelos holandeses
             ls$estadia/Macau# @wikidata:Q14773/16540206
@@ -440,7 +440,7 @@ kleio$gacto2.str/translations=302
             ls$wicky/957/16490415
             ls$wicky-viagem/82/16490415
             rel$sociabilidade/Companheiro/António Francisco Cardim/deh-joao-cardoso-ref1/data=16490415
-            ls$estadia/Macau/>16490415:<1659# @wikidata:Q14773
+            ls$estadia/Macau# @wikidata:Q14773/>16490415:<1659
             ls$estadia/Sião# @wikidata:Q869/1659
             ls$estadia/Tanintharyi%Tenasserim# @wikidata:Q4921805/1662
             ls$estadia/Tanintharyi%Tenasserim# @wikidata:Q4921805/1663
@@ -741,7 +741,7 @@ kleio$gacto2.str/translations=302
             ls$embarque/?/16500420
             ls$wicky/963/16500420
             ls$wicky-viagem/83/16500420
-            ls$estadia/China/>16500420:<1665# @wikidata:Q148/obs=dois anos na missão segundo o catálogo de 1659
+            ls$estadia/China# @wikidata:Q148/>16500420:<1665/obs=dois anos na missão segundo o catálogo de 1659
             ls$jesuita-tarefa/Sai da Companhia/1665#antes de
             ls$dehergne/148/obs=Carvalho Manuel (port.) (I) fr. coadj. 148 Tchao Tchong Leang-Fou (Pf.). N. 1629, Lisbonne -E. 1647 (JS 25, 172). Emb. 20 avril 1650 (W 963)., a été 2 ans dans -la mission de Chine, dit le catal. du Japon 1659 (JS 25, 172)., sort de la Compagnie avant 1665 (JS 25, 179v). Pf. 989.
 
@@ -784,7 +784,7 @@ kleio$gacto2.str/translations=302
             ls$wicky-viagem/152/17320425#data completada segundo Wicky
             ls$estadia/Tonquim#@wikidata:Q622778/1736
             ls$estadia/Tonquim#@wikidata:Q622778/1750
-            ls$estadia/China/>1750:<17620705# @wikidata:Q148
+            ls$estadia/China# @wikidata:Q148/>1750:<17620705
             ls$estadia/Macau# @wikidata:Q14773/17620705#capturado
             ls$estadia/Lisboa (Forte de S. Julião)# @wikidata:Q597/17641019
             ls$estadia/Itália# @wikidata:Q38/17670709#deportado
@@ -884,10 +884,10 @@ kleio$gacto2.str/translations=302
             ls$jesuita-estatuto/Padre
             ls$nascimento/Lisboa# @wikidata:Q597/1559
             ls$jesuita-entrada/Évora%?#"""@wikidata:Q179948 1577-01-1 Évora, amid "novicios" Lus. 4II-b: 514v; 1579 Évora student of "1º curso de Filosofia"  Lus. 39 2v; 1586-01-01, Coimbra, professor of "Humanidades" "3ª classe" Lus. 39 fol. 7; 1587-04-01 student at Coimbra 28 years old, "de buenas fuerças, 10 años de la Compª oyo el curso de artes: ha 5 años q lee humanidad" Lus. 44-I:10v n.49; MMHM:p.38, 17"""/1576-12-04#Dehergne
-            ls$estadia/Coimbra/1587-04-01/obs=Lus. 44 I 29, not in Dehergne
-            ls$estadia/Coimbra/1586-01-01/obs=Not in Dehergne, Lus. 39 fol. 7
+            ls$estadia/Coimbra# @wikidata:Q45412/1587-04-01/obs=Lus. 44 I 29, not in Dehergne
+            ls$estadia/Coimbra# @wikidata:Q45412/1586-01-01/obs=Not in Dehergne, Lus. 39 fol. 7
             ls$cargo/professor de Humanidades, 3ª classe/obs=Not in Dehergne, Lus. 39 fol. 7
-            ls$estadia/Coimbra/1587-04-01
+            ls$estadia/Coimbra# @wikidata:Q45412/1587-04-01
             ls$grau-academico/Mestre em Artes/>1587-04-01:<1594-03-30/obs=Inferred date
             ls$embarque/?/1594-03-30
             ls$wicky/343/15940330
@@ -923,7 +923,7 @@ kleio$gacto2.str/translations=302
             ls$estadia/China# @wikidata:Q148/1725#com a embaixada de Alexandre de Metelo, o seu nome não vem mencionado em Wicky, mas existem dois números listados sem nome W 1692 e 1693, seria Veríssimo um deles?
             rel$sociabilidade/Companheiro/Alexandre Metelo de Sousa e Meneses/deh-verissimo-de-carvalho-ref1/data=1725
             ls$jesuita-entrada/Macau# @wikidata:Q14773/1727
-            ls$estadia/Portugal/>1727:<17360425# @wikidata:Q45
+            ls$estadia/Portugal# @wikidata:Q45/>1727:<17360425
             ls$embarque/[Para a China]#segundo Dehergne/17360425
             ls$wicky/1839/17360425
             ls$wicky-viagem/155/17360425
@@ -1093,7 +1093,7 @@ kleio$gacto2.str/translations=302
             ls$wicky/302/15880401
             ls$wicky-viagem/32/15880401
             ls$chegada/Goa# @wikidata:Q1171/1589
-            ls$estadia/Costa da Pescaria/>1589:<1593# costa este do Sul da Índia, a norte do Cabo Comorimo @wikidata:Q41562 [Thoothukudi ]
+            ls$estadia/Costa da Pescaria# @wikidata:Q41562/>1589:<1593#costa este do Sul da Índia, a norte do Cabo Comorimo [Thoothukudi ]
             ls$estadia/Macau# @wikidata:Q14773/1593
             ls$estadia/Shiuchow (Chao-tcheou)# @wikidata:Q1346617/1594
             rel$sociabilidade/Companheiro/Matteo Ricci/deh-lazzaro-cattaneo-ref1/data=1594
@@ -1140,7 +1140,7 @@ kleio$gacto2.str/translations=302
             ls$jesuita-entrada/Japão# @wikidata:Q17/16260600#mesmo antes do seu martírio
             ls$chegada/China# @wikidata:Q148/1612#passa sete anos na China, 4 em Pequim
             ls$estadia/Pequim# @wikidata:Q956/1612#depois de, passou 4 anos
-            ls$estadia/Japão/>1612:<16260620#depois de tentar regressar à Coreia, não conseguindo volta ao Japão @wikidata:Q17
+            ls$estadia/Japão# @wikidata:Q17/>1612:<16260620#depois de tentar regressar à Coreia, não conseguindo volta ao Japão
             ls$morte/Nagasaki#@wikidata:Q38234/16260620/obs=queimado vivo, beatificado em 18640707
             ls$dehergne/159/obs=Caun, Vincent (coréen) Bx. 159 Kaun., Cafioye., Kahioe. N. en Corée, 1578 (japonais, dit JS 134, 453v) -E. au Japon juste avant son martyre (JS 37, 237v). A. 1612, passe 7 ans en Chine, dont 4 à Pékin., tente de retourner en Corée, et ne le pouvant, pas, regagne le Japon. M. brûlé vif à Nagazaki 20 juin 1626., béatifié 7 juill. 1864. Pf. 125., L. Pages, Hist. de la religion chrétienne au Japon, t. I, 612, 626., Bibliotheca Sanctorum, Rome, 1970, III, 1054.
 
@@ -1517,7 +1517,7 @@ kleio$gacto2.str/translations=302
             ls$jesuita-entrada/Bordeaux# @wikidata:Q1479/17431107
             ls$estadia/Lorient# @wikidata:Q71724/17580307
             ls$embarque/D'Argenson/17580307
-            ls$estadia/Rio de Janeiro/>17580307:<17590725#a caminho da China @wikidata:Q8678
+            ls$estadia/Rio de Janeiro# @wikidata:Q8678/>17580307:<17590725#a caminho da China
             ls$chegada/Macau# @wikidata:Q14773/17590725
             ls$estadia/Pequim# @wikidata:Q956/17600606
             ls$profissao/Mecânico
@@ -1952,7 +1952,7 @@ kleio$gacto2.str/translations=302
             rel$sociabilidade/Companheiro/Claude de Bèze/deh-patrice-comilh-ref1/data=1686
             rel$sociabilidade/Companheiro/Marcel Leblanc/deh-patrice-comilh-ref2/data=1686
             rel$sociabilidade/Companheiro/Guy Tachard/deh-patrice-comilh-ref3/data=1686
-            ls$estadia/Sião/>1686:<1689# @wikidata:Q869
+            ls$estadia/Sião# @wikidata:Q869/>1686:<1689
             ls$partida/China# @wikidata:Q148/1689
             ls$estadia/Malaca#interceptado pelos holandeses a caminho da China @wikidata:Q185221
             ls$estadia/França# @wikidata:Q142
@@ -2125,7 +2125,7 @@ kleio$gacto2.str/translations=302
             ls$nascimento/Lisboa# @wikidata:Q597/1612
             ls$jesuita-entrada/Lisboa%?# @wikidata:Q597 Lus. 44 f. 494r n.º 258/1628/obs=Dehergne omits place of entry; entre 1619 e 1630 o único noviciado da província era a Casa de Provação do Monte Olivete, em Lisboa (Franco, Imagem da virtude… Coimbra I, p. 25).
             ls$estadia/Coimbra# @wikidata:Q45412/1633/obs=catálogo de Maio de 1633 (T1), « Colégio de Coimbra », n.º 258: « Ir. Lucas Correa de Lx.ª… idade 21 annos: da Companhia 5: estuda artes » (Lus. 44 II, f. 494).
-            ls$estadia/Braga, Colégio/1636/obs=Not in Dehergne, but in Lus. 44 II, 548.
+            ls$estadia/Braga, Colégio# @wikidata:Q83247/1636/obs=Not in Dehergne, but in Lus. 44 II, 548.
             ls$embarque/?/16410330
             ls$wicky/898/16410330
             ls$wicky-viagem/76/16410330
@@ -2360,7 +2360,7 @@ kleio$gacto2.str/translations=302
             ls$estadia/Macau# @wikidata:Q14773/16641111
             ls$jesuita-tarefa/escreve a carta anual de Macau/16641111
             ls$estadia/Sião# @wikidata:Q869/1666
-            ls$estadia/Cochinchina/>1666:<1669# @wikidata:Q505503
+            ls$estadia/Cochinchina# @wikidata:Q505503/>1666:<1669
             ls$estadia/Macau (colégio)# @wikidata:Q14773/1669
             ls$estadia/Macau# @wikidata:Q14773/1684#impedido de regressar à Europa
             ls$estadia/Macau# @wikidata:Q14773/1687#impedido de regressar à Europa, impedido pelo rei da Cochinchina
@@ -2585,7 +2585,7 @@ kleio$gacto2.str/translations=302
             ls$chegada/?/1694
             ls$estadia/Chekiang (Tchö-kiang)# @wikidata:Q16967/1723#cerca de
             ls$estadia/Kiang-nan#@wikidata:Q11133842/1723#cerca de
-            ls$estadia/Cantão/>1723:<1724#exilado @wikidata:Q16572
+            ls$estadia/Cantão# @wikidata:Q16572/>1723:<1724#exilado
             ls$estadia/Kan-tcheou, Kiangsi# @wikidata:Q363166/1724
             ls$dehergne/217/obs=Costa, Pedro da (port.) (II) P. 217 Arr. 1694., v. 1723 au Chekiang (Tcho-kiang) et au Kiang-nan, d'où sera exilé à Canton (LE, éd. de 1819, X 535)., en 1724, prête serment à « Kamcheu » (Kan-tcheou) du Kiang-si (AN: K 1375 n° 77). Pf. 467: d'AcoSTA.
 
