@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=40
+kleio$gacto2.str/translations=41
 
    property$multiple-entry-flag/124
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin2-18
@@ -85,7 +85,7 @@ kleio$gacto2.str/translations=40
             ls$jesuita-estatuto/Padre
             ls$nome/Jean-Baptiste Yao
             ls$nome-chines/Yao Jo-han
-            ls$nascimento/Hweichow (Houei-tcheou fou) (bairro de Ché-hien), Anhwei (Ngan-houei)/17220000#?
+            ls$nascimento/Hweichow (Houei-tcheou fou) (bairro de Ché-hien), Anhwei (Ngan-houei)# @wikidata:Q4358404/17220000#?
             ls$estadia/Kiangsi#dizem que nasceu lá e que passa lá a infância @wikidata:Q57052
             ls$profissao/Mercador
             ls$jesuita-entrada/Pequim# @wikidata:Q956/17630000
