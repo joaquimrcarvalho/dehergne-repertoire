@@ -1,4 +1,6 @@
-kleio$gacto2.str/translations=195
+kleio$gacto2.str/translations=197
+
+   property$multiple-entry-flag/124#ascii for pipe char
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-115
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-g/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs="""
@@ -1267,7 +1269,7 @@ kleio$gacto2.str/translations=195
          n$Jakob Graff/id=deh-jakob-graff
             ls$nacionalidade/Alemanha
             ls$jesuita-estatuto/Padre
-            ls$nascimento/Niederberg#Niederburg ou Niedernberg?/17090813
+            ls$nascimento/Niederberg# @wikidata:Q1777952 " dioc. Trier(geb. Niederberg, Diöz. Trier)" Josef Wicki, Liste der Jesuiten-Indienfahrer..., p.410/17090813
             ls$jesuita-entrada/Trier%Trèves# @wikidata:Q3138/17271019
             ls$embarque/?/1739
             ls$wicky/1882/1739
