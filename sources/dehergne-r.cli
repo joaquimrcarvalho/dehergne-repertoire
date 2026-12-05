@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=219
+kleio$gacto2.str/translations=221
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-121
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    link$bdcconline/"https://bdcconline.net/en/stories/$1"/obs=Biographical Dictionary of Chinese Christianity
@@ -394,7 +394,7 @@ kleio$gacto2.str/translations=219
             ls$jesuita-estatuto/Frade Coadjutor
             ls$nome/João Melchior Ribeiro
             ls$nome-chines/Li Pei-tou#Pk
-            ls$nascimento/S. Pedro de Tarrados, diocese de Braga#?/1589
+            ls$nascimento/Torrados%«S. Pedro de Tarrados, diocese de Braga»# @wikidata:Q2220344/1589
             ls$jesuita-entrada/Macau# @wikidata:Q14773 Schütte, MHJ Index personarum: «an. 1610 in Soc. ingr. (prob. Macai)»/1610
             ls$chegada/?/1622
             ls$estadia/Cochinchina# @wikidata:Q505503[centrada na atual Da Nang wikidata:Q25282]/1624
@@ -1561,7 +1561,7 @@ kleio$gacto2.str/translations=219
          n$Pero Rodrigues/id=deh-pero-rodrigues
             ls$nacionalidade/China
             ls$jesuita-estatuto/Padre
-            ls$nascimento/China%«Lusitanus in China natus» (Macao?) @wikidata:Q148/1568
+            ls$nascimento/Macau %«Lusitanus in China natus» (Macao?)# @wikidata:Q14773/1568
             ls$estadia/Arima (seminário), Japão# @wikidata:Q4790673/1583
             ls$jesuita-entrada/?/15951004
             ls$estadia/Japão%Travaille au Japon# @wikidata:Q17
