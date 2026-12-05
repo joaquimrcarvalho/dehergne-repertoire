@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=299
+kleio$gacto2.str/translations=302
 
    property$multiple-entry-flag/124
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-194
@@ -141,7 +141,7 @@ kleio$gacto2.str/translations=299
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nome-chines/Kia
-            ls$nascimento/Valadares, diocese de Braga#ILOC/16891120
+            ls$nascimento/Valadares%«Valadares, diocese de Braga»# @wikidata:Q1023424/16891120
             ls$jesuita-entrada/Coimbra# @wikidata:Q45412/17041224#ou 17051224
             ls$embarque/?/17140412
             ls$wicky/1581/17140412
@@ -422,7 +422,7 @@ kleio$gacto2.str/translations=299
             ls$nacionalidade/China
             ls$jesuita-estatuto/Padre
             ls$nome/Jacques Cardozo
-            ls$nascimento/Hweichow, Houei-tcheou fou, Anhwei, Kiang-nan/17110312
+            ls$nascimento/Hweichow, Houei-tcheou fou, Anhwei, Kiang-nan# @wikidata:Q4358404/17110312
             ls$jesuita-entrada/Pequim# @wikidata:Q956/17350213
             ls$jesuita-ordenacao-padre/?/1741
             ls$morte/?/1751#antes de
@@ -883,7 +883,7 @@ kleio$gacto2.str/translations=299
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nascimento/Lisboa# @wikidata:Q597/1559
-            ls$jesuita-entrada/Évora%?#"""@wikidata:Q179948 1577-01-1 Évora, amid "novicios" Lus. 4II-b: 514v; 1579 Évora student of "1º curso de Filosofia"  Lus. 39 2v; 1586-01-01, Coimbra, professor of "Humanidades" "3ª classe" Lus. 39 fol. 7; 1587-04-01 student at Coimbra 28 years old, "de buenas fuerças, 10 años de la Compª oyo el curso de artes: ha 5 años q lee humanidad" Lus. 44-I:10v n.49; MMHM:p.38, 17"""/1576-12-4#Dehergne
+            ls$jesuita-entrada/Évora%?#"""@wikidata:Q179948 1577-01-1 Évora, amid "novicios" Lus. 4II-b: 514v; 1579 Évora student of "1º curso de Filosofia"  Lus. 39 2v; 1586-01-01, Coimbra, professor of "Humanidades" "3ª classe" Lus. 39 fol. 7; 1587-04-01 student at Coimbra 28 years old, "de buenas fuerças, 10 años de la Compª oyo el curso de artes: ha 5 años q lee humanidad" Lus. 44-I:10v n.49; MMHM:p.38, 17"""/1576-12-04#Dehergne
             ls$estadia/Coimbra/1587-04-01/obs=Lus. 44 I 29, not in Dehergne
             ls$estadia/Coimbra/1586-01-01/obs=Not in Dehergne, Lus. 39 fol. 7
             ls$cargo/professor de Humanidades, 3ª classe/obs=Not in Dehergne, Lus. 39 fol. 7
@@ -2994,7 +2994,7 @@ kleio$gacto2.str/translations=299
             ls$nome-chines/Wu Yü-shan
             ls$nome-chines/Mak Ching-Tou#Ermita do Poço Escuro
             ls$nome-chines/Mei Tsing Tao-Jen
-            ls$nascimento/Changshu, Tch'ang-chou, Kiangnan/16320801
+            ls$nascimento/Changshu, Tch'ang-chou, Kiangnan# @wikidata:Q1015805/16320801
             ls$baptizado/?/1681
             ls$profissao/Pintor
             ls$profissao/Letrado
