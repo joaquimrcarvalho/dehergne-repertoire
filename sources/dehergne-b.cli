@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=246
+kleio$gacto2.str/translations=247
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-182
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
 
@@ -204,7 +204,7 @@ kleio$gacto2.str/translations=246
             ls$nome/Paul Ybanez Van#segundo ms. fr 25057 f° 800 sq
             ls$nome/Paul Vanes Vang#Al 443, 661 le nomme Paul Vanes Vang et le fait arr. en mission en 1685
             ls$nome-chines/Wan K'i-Yuan San-Ts'iuan
-            ls$nascimento/Kienchang, Kien-tch'ang fou, Kiangsi/16310000#ou 1627 (il a 65 ans en 1692, JS 134, 376v), ou 1634, ou 1639/obs=REVER
+            ls$nascimento/Kienchang, Kien-tch'ang fou, Kiangsi# @wikidata:Q11065388/16310000#ou 1627 (il a 65 ans en 1692, JS 134, 376v), ou 1634, ou 1639/obs=REVER
             ls$jesuita-entrada/Hangchow# @wikidata:Q4970/16780000
             ls$estadia/Shanghai# @wikidata:Q8686/16800000
             ls$estadia/Tchö-kiang#@wikidata:Q16967/16880000
@@ -257,7 +257,7 @@ kleio$gacto2.str/translations=246
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nome-chines/Kouo Jo-Wanf#Pf.
-            ls$nascimento/Ansião, diocese de Coimbra#Pfister: «originaire du diocèse de Coïmbre»; no cat. 1690 (Lus. 46 f. 216 n.º 607): «ex oppido Anciam, Dioec. Conimb.»; Dehergne (JS 134, 399) dava 23-VI-1658 (Pfister: 23-VII-1658); Bombarral; 1654 pertence ao homónimo do Bombarral/16580723
+            ls$nascimento/Ansião, diocese de Coimbra# @wikidata:Q569929 Pfister: «originaire du diocèse de Coïmbre»; no cat. 1690 (Lus. 46 f. 216 n.º 607): «ex oppido Anciam, Dioec. Conimb.»; Dehergne (JS 134, 399) dava 23-VI-1658 (Pfister: 23-VII-1658); Bombarral; 1654 pertence ao homónimo do Bombarral/16580723
             ls$jesuita-entrada/Coimbra# @wikidata:Q45412 JRC: Pfister n.º 204: «entra au noviciat de cette ville»; o fólio Lus. 46 f. 347 (n.º 657) é o homónimo de Bombarral, na lista «Degentes extra Provinciam — Romae»; em 1685 o único João Baptista dos catálogos é esse homónimo (Lus. 46 f. 124v n.º 100: 31 anos, 14 de Companhia, Theologus 2. anni); em 1690 é «Fr. Joannes Baptista Junior», ex oppido Anciam, Dioec. Conimb., 32 anos, 8 de Companhia, docet prima Elementa, no Colégio de São Francisco Xavier (Lisboa) (Lus. 46 f. 216 n.º 607), assumimos que é este e tomamos o local de entrada de Pfister/16811112
             ls$embarque/?/16940000
             ls$wicky/1331/16940000
