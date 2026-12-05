@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=74
+kleio$gacto2.str/translations=76
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-46
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-h/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs=Dehergne, Joseph, Répertoire des Jésuites de Chine, de 1542 à 1800, 1973. Letra H
@@ -150,7 +150,7 @@ kleio$gacto2.str/translations=74
          n$Manuel Henriques/id=deh-manuel-henriques
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
-            ls$nascimento/Montemor%Montemayor#não diz se o novo se o velho/16230000
+            ls$nascimento/Lavos, Montemor-o-Velho%Montemayor# @wikidata:Q1339040' 'a Laveos iuxta Conimbricam' Schütte, Monumenta historica Japoniae I, « Doc. 93 — Cat. I Prov.Japon., 1650 », entrada 35/16230000
             ls$jesuita-entrada/Goa# @wikidata:Q1171/16410000
             ls$estadia/Malaca# @wikidata:Q61089/16510000
             ls$jesuita-tarefa/Tenta estabelecer uma missão em Malaca/16510000#Il a été 2 ans parmi les Hollandais à Malacca, qui l'ont tenu en prison pour deux autres années.
@@ -166,7 +166,17 @@ kleio$gacto2.str/translations=74
             ls$jesuita-votos/Coadjutor Espiritual/16590202
             ls$jesuita-votos-local/Bandra, Índia#Bandora, actuel Bandra. @wikidata:Q257622/16590202
             ls$morte/?/16940000#antes de? já não está no catálogo de Goa desse ano
-            ls$dehergne/402/obs=Henriques, Manuel (port.) P. 402 N. Montemayor, 1623 et -E. Goa 1641 (Goa 25, 233). Il tente d'établir une mission à Malacca, 1651-1655 (JA 49-IV-52, f a, en tête du volume)., 1657, Macao., Indes, 1671., en 1673 « procurator in praedio quod vocatur Bandora », près de Bombay (JS 25, 204)., procureur de Chine et du Japon à Goa en oct. 1690 (JA 49-IV-65 f° 336). V. 2 févr. 1659, à Bandora, coadj. spir. (S 26, 39). Il signe Henriquez (Lus. 7, 285). Bandora, actuel Bandra. M. (n'est plus au catal. de Goa, 1694., HS 49 l'ignore). Il a été 2 ans parmi les Hollandais à Malacca, qui l'ont tenu en prison pour deux autres années. Procureur de la province du Japon à Goa (Goa 25, 318).
+            ls$dehergne/402/obs="""
+               Henriques, Manuel (port.) P. 402
+               N. Montemayor, 1623 et -E. Goa 1641 (Goa 25, 233). Il tente d'établir une mission à Malacca,
+               1651-1655 (JA 49-IV-52, f a, en tête du volume)., 1657, Macao., Indes, 1671., en 1673 « procurator
+               in praedio quod vocatur Bandora », près de Bombay (JS 25, 204)., procureur de Chine et du Japon à
+               Goa en oct. 1690 (JA 49-IV-65 f° 336).
+               V. 2 févr. 1659, à Bandora, coadj. spir. (S 26, 39).
+               Il signe Henriquez (Lus. 7, 285). Bandora, actuel Bandra.
+               M. (n'est plus au catal. de Goa, 1694., HS 49 l'ignore). Il a été 2 ans parmi les Hollandais à
+               Malacca, qui l'ont tenu en prison pour deux autres années. Procureur de la province du Japon à Goa
+               (Goa 25, 318)."""
 
          n$Jean-Baptiste Heou Yu/id=deh-jean-baptiste-heou-yu
             ls$nacionalidade/China
@@ -370,7 +380,7 @@ kleio$gacto2.str/translations=74
             ls$nacionalidade/China
             ls$jesuita-estatuto/Noviço
             ls$nome-chines/Hiu Li-Tcheng Ping-Yuan
-            ls$nascimento/Wou-ho, Anhwei/16970000
+            ls$nascimento/Wou-ho, Anhwei#@wikidata:Q1334665/16970000
             ls$jesuita-cargo/Catequista
             ls$estadia/Pequim# @wikidata:Q956
             ls$morte/Pequim# @wikidata:Q956/17670729/obs=faz os votos de religião no seu leito de morte
