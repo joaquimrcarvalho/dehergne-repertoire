@@ -1,0 +1,58 @@
+{
+ "id": "deh-antonio-pais",
+ "name": "António Pais",
+ "lugar": "Goa (Índia)",
+ "data": "1565-04",
+ "confianca": "alta",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Entrou em **Goa, em Abril de 1565** (Dehergne: «En 1565 était à Goa (DI. VI, 627) — E. avril 1565 (Goa 24, 72v)»; variante 1566 noutras fontes). A corroborá-lo, o arquivo tem as listas dos catálogos de Goa transcritas na **Documenta Indica**: no catálogo de **Dezembro de 1565** (*DI* VI, p. 627, doc. 89; pha doc 77, p. 701), secção «Que não tem votos», «**Antonio Paez, enfe[rmeiro], de 18 annos**» — em Goa, sem votos, com 18 anos (nasc. c. 1547; o «1536» de Dehergne é leitura duvidosa). Depois: listas de irmãos em Goa em 13-XII-1567 (*DI* VII, p. 411; pha doc 78, p. 491) e, já na missão da China, nos catálogos de Dez. 1574 (*DI* IX, p. 479; pha doc 80, p. 549) e de 23-I-1576 (*DI* X, p. 505; pha doc 81, p. 575).",
+ "analise": [
+  {
+   "titulo": "Decisão (resumo para o .cli)",
+   "texto": "**Decisão: entrada em Goa (Índia), Abril de 1565; confiança alta.** O catálogo de Goa de Dez. 1565 (Documenta Indica VI:p.627) lista «Antonio Paez, enfermeiro, de 18 annos» na secção «Que não tem votos» — em Goa, ainda sem votos, com 18 anos (nasc. c. 1547; o «1536» de Dehergne é leitura duvidosa), o que situa a entrada em Goa em Abril de 1565 (Dehergne: «E. avril 1565», Goa 24, 72v). Confirmação do percurso: irmão em Goa a 13‑XII‑1567 (DI VII:p.411); na missão da China em Dez. 1574 (DI IX:p.479) e a 23‑I‑1576, secção «11. China» (DI X:p.505). Cotas abreviadas: **DI VI:627; VII:411; IX:479; X:505**."
+  },
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "O percurso é oriental: estava em Goa em 1565 e aí entrou na Companhia, em Abril desse ano, segundo a citação «Goa 24, 72v» do Dehergne; a data aparece também como 1566 noutras fontes (Documenta Indica VI e VII). Fica Goa com a data de 1565 (mês de Abril), notando a variante de 1566."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "A cota exacta da entrada (ARSI Goa 24, 72v) não está no arquivo; a Documenta Indica (transcrição de catálogos de Goa) corrobora a presença e a condição em Dez. 1565. Atenção a um homónimo: no catálogo de Goa de Dez. 1557 (DI, doc. 118; pha doc 69, p. 872) há um «Antonio Pais» entre os irmãos noviços — é pessoa distinta (o nosso teria então ~10 anos de Companhia em 1565, contra «sem votos, 18 anos»).",
+ "evidencias": [
+  {
+   "citacao": "Documenta Indica, vol. VI (1563-1566), p. 627 (doc. 89, «Goae Decembris 1565»), secção «Que não tem votos»: «85 Antonio Paez, enfe[rmeiro], de 18 annos» — pha doc 77, p. 701: [p. 701](http://127.0.0.1:8765/doc/documenta-indica-documenta-indica-1563-1566/p701).",
+   "comando": "pha page 77 701 --edited",
+   "o_que_prova": "em Goa, sem votos, com 18 anos (Dez. 1565)",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Documenta Indica, vol. VII (1566-1569), p. 411 (doc. 2, «Goae 13 Decembris 1567»): «Antonio Pais» na lista dos irmãos — pha doc 78, p. 491: [p. 491](http://127.0.0.1:8765/doc/documenta-indica-documenta-indica-1566-1569/p491).",
+   "comando": "pha page 78 491 --edited",
+   "o_que_prova": "irmão em Goa em 1567",
+   "forca": "contexto"
+  },
+  {
+   "citacao": "Documenta Indica, vol. IX (1573-1575), p. 479 (doc. 98, «Decembri 1574»): «Antonio Pais» na lista da missão da China (Macau) — pha doc 80, p. 549: [p. 549](http://127.0.0.1:8765/doc/documenta-indica-documenta-indica-1573-1575/p549).",
+   "comando": "pha page 80 549 --edited",
+   "o_que_prova": "na missão da China em Dez. 1574",
+   "forca": "contexto"
+  },
+  {
+   "citacao": "Documenta Indica, vol. X (1575-1577), p. 505 (doc. 27, «Coae 23 Ianuarii 1576»), secção «11. China»: «Antonio Pais» — pha doc 81, p. 575: [p. 575](http://127.0.0.1:8765/doc/documenta-indica-documenta-indica-1575-1577/p575).",
+   "comando": "pha page 81 575 --edited",
+   "o_que_prova": "na missão da China (Macau) em 23-I-1576",
+   "forca": "contexto"
+  },
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 604a — «En 1565 était à Goa (DI. VI, 627) -E. avril 1565 (Goa 24, 72v)… N. à Toreguia, 1536» — [doc 65, p. 230](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p230)",
+   "comando": "pha page 65 230 --edited",
+   "o_que_prova": "data e lugar de entrada segundo Dehergne",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "deh-manuel-dos-reis",
+ "name": "Manuel dos Reis",
+ "lugar": "não determinado",
+ "data": "1655",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Dehergne: «N. 1634, Lisbonne -E. 1655 (JS 25, 186v)» — cota do catálogo do Japão, não da província de Portugal. Nascido em Lisboa, com 21 anos, entrou decerto num noviciado português, mas não há catálogo de 1655 no SSD (o de 1654, Lus. 45, é anterior).\n\n**Catálogo de 1658 — procura nos índices e em Lisboa:** o índice da província (LUS 45, f. 247) e o índice transstagano (ff. 225‑227) foram lidos nas secções E/M (os «Manoel» aparecem como «Emanuel»): não há «dos Reis» — os Reis/Roiz que aparecem são «Emanuel Roiz» (Rodrigues), noutros números. A página de Lisboa (f. 250, «Qui ad negocia Ulysipponem inhabitant») também não o mostra. Sem aparecer nos índices nem na casa de Lisboa, o rasto perde-se; o lugar de entrada continua **não determinado**.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Dehergne: «N. 1634, Lisbonne -E. 1655 (JS 25, 186v)» — cota do catálogo do Japão, não da província de Portugal. Nascido em Lisboa, com 21 anos, entrou decerto num noviciado português, mas não há catálogo de 1655 no SSD (o de 1654, Lus. 45, é anterior)."
+  },
+  {
+   "titulo": "1658: sem «dos Reis» nos índices (província e transstagano)",
+   "texto": "**Catálogo de 1658 — procura nos índices e em Lisboa:** o índice da província (LUS 45, f. 247) e o índice transstagano (ff. 225‑227) foram lidos nas secções E/M (os «Manoel» aparecem como «Emanuel»): não há «dos Reis» — os Reis/Roiz que aparecem são «Emanuel Roiz» (Rodrigues), noutros números. A página de Lisboa (f. 250, «Qui ad negocia Ulysipponem inhabitant») também não o mostra. Sem aparecer nos índices nem na casa de Lisboa, o rasto perde-se; o lugar de entrada continua **não determinado**."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Sem lugar nem cota portuguesa; o catálogo de 1654 (Lus. 45, ff. 75-84v) antecede a entrada e não serve. Fica indeterminado.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 264 — sem lugar de entrada — [doc 65, p. 118](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p118)",
+   "comando": "pha page 65 118 --edited",
+   "o_que_prova": "Dehergne não regista o lugar",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "ARSI, *Lus. 45*, catálogo de 1658 — índice da província (f. 247) e índice transstagano (ff. 225-227): sem «Manoel/Emanuel dos Reis»; Lisboa (f. 250) também não o lista.",
+   "comando": "open \"/Volumes/ARSI/ARSI Lusitania/v2-2025-01-19/LUS. 45/247.jpg\"",
+   "o_que_prova": "não foi encontrado nos índices de 1658 nem na casa de Lisboa",
+   "forca": "negativa"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

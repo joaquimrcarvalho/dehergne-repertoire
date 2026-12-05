@@ -1,0 +1,50 @@
+{
+ "id": "deh-joao-cortes",
+ "name": "João Cortes",
+ "lugar": "não determinado",
+ "data": "",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "A notícia do Dehergne não regista a data nem o lugar de entrada deste missionário, e não há cota de catálogo da província de Portugal que permita localizar o assento. Fica «não determinado»; a identificação da casa exigiria uma busca nominal nos catálogos ARSI da época (não datada) ou noutra fonte.\n\n**A carta ânua de 1648 — identificação:** Dehergne (notícia 201, doc 65, p. 100) cita «**JS 122, 312**» para o passo «estudante venido de Macau a Hamcheu» (Hangzhou, Chekiang) e chama-lhe «**Lettre annuelle de 1648**». No seu guia de 1982 («Lettres annuelles et sources complémentaires des missions jésuites de Chine», doc 75, p. 9 = impressa 255), a **Annua 1648** é localizada em «**P Annua 1648, BNL 722, 360‑364**» — **Biblioteca Nacional de Lisboa, ms. 722, ff. 360‑364** —, e a carta que a acompanha é «**Gouvea, Fo cheu, 8 août 1649, JS 122, 310‑323**». Ou seja: o original/cópia romana está em **ARSI, Japonica‑Sinica 122, ff. 310‑323** (o f. 312, citado por Dehergne, cai dentro desta carta), e a **cópia da ânua de 1648** está na **BNL, ms. 722, ff. 360‑364**. Onde consultar: ARSI (Roma) para o original; BNL (Lisboa) para a cópia; a Ajuda tem a ânua de Hamcheu (J 49‑V‑13, 609‑612), não esta.\n\n**Edição impressa:** as cartas ânuas de Gouvea foram publicadas em **António de Gouvea, *Cartas ânuas da China (1636, 1643 a 1649)*, ed. Horácio Peixoto de Araújo, Macau: Instituto Português do Oriente / Lisboa: Biblioteca Nacional, 1998** (ISBN 972‑8013‑26‑9 / 972‑565‑258‑9; OCLC 43806180) — volume que reúne as ânuas de 1643‑1649 e onde se pode ler o texto da ânua de **1648** (a carta de Gouvea de 8‑VIII‑1649, BNL 722, ff. 360‑364 / JS 122, ff. 310‑323). O Zotero tem o registo (item 9703), sem anexo digital; o códice BNL 722 está digitalizado na BNP (**PURL 42190**).",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "A notícia do Dehergne não regista a data nem o lugar de entrada deste missionário, e não há cota de catálogo da província de Portugal que permita localizar o assento. Fica «não determinado»; a identificação da casa exigiria uma busca nominal nos catálogos ARSI da época (não datada) ou noutra fonte."
+  },
+  {
+   "titulo": "A carta ânua de 1648: onde está",
+   "texto": "**A carta ânua de 1648 — identificação:** Dehergne (notícia 201, doc 65, p. 100) cita «**JS 122, 312**» para o passo «estudante venido de Macau a Hamcheu» (Hangzhou, Chekiang) e chama-lhe «**Lettre annuelle de 1648**». No seu guia de 1982 («Lettres annuelles et sources complémentaires des missions jésuites de Chine», doc 75, p. 9 = impressa 255), a **Annua 1648** é localizada em «**P Annua 1648, BNL 722, 360‑364**» — **Biblioteca Nacional de Lisboa, ms. 722, ff. 360‑364** —, e a carta que a acompanha é «**Gouvea, Fo cheu, 8 août 1649, JS 122, 310‑323**». Ou seja: o original/cópia romana está em **ARSI, Japonica‑Sinica 122, ff. 310‑323** (o f. 312, citado por Dehergne, cai dentro desta carta), e a **cópia da ânua de 1648** está na **BNL, ms. 722, ff. 360‑364**. Onde consultar: ARSI (Roma) para o original; BNL (Lisboa) para a cópia; a Ajuda tem a ânua de Hamcheu (J 49‑V‑13, 609‑612), não esta."
+  },
+  {
+   "titulo": "Edição impressa das ânuas de Gouvea",
+   "texto": "**Edição impressa:** as cartas ânuas de Gouvea foram publicadas em **António de Gouvea, *Cartas ânuas da China (1636, 1643 a 1649)*, ed. Horácio Peixoto de Araújo, Macau: Instituto Português do Oriente / Lisboa: Biblioteca Nacional, 1998** (ISBN 972‑8013‑26‑9 / 972‑565‑258‑9; OCLC 43806180) — volume que reúne as ânuas de 1643‑1649 e onde se pode ler o texto da ânua de **1648** (a carta de Gouvea de 8‑VIII‑1649, BNL 722, ff. 360‑364 / JS 122, ff. 310‑323). O Zotero tem o registo (item 9703), sem anexo digital; o códice BNL 722 está digitalizado na BNP (**PURL 42190**)."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Dehergne sem «E.» (entrada) e sem cota de catálogo português. Notícia: Cortes João (port.) scolastique. 201 JS 122, 312 parle de cet « estudante venido de Macau a Hamcheu » Hangchow, Chekiang. Lettre annuelle de 1648. C'est tout ce que nous en savons. — busca nominal possível nos catálogos ARSI do século XVII/XVIII, mas sem data de entrada que a oriente.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 201 — sem data nem lugar de entrada — [doc 65, p. 100](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p100)",
+   "comando": "pha page 65 100 --edited",
+   "o_que_prova": "Dehergne não regista a entrada",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "Joseph Dehergne, *Lettres annuelles et sources complémentaires des missions jésuites de Chine* (1982), p. 255: «P Annua 1648, BNL 722, 360-364»; «Gouvea, Fo cheu, 8 août 1649, JS 122, 310-323».",
+   "comando": "pha page 75 9 --edited",
+   "o_que_prova": "a Annua 1648 está na BNL ms. 722, ff. 360-364; a carta de Gouvea (8-VIII-1649) em JS 122, 310-323",
+   "forca": "direta"
+  },
+  {
+   "citacao": "António de Gouvea, *Cartas ânuas da China (1636, 1643 a 1649)*, ed. Horácio Peixoto de Araújo, Macau: Instituto Português do Oriente; Lisboa: Biblioteca Nacional, 1998 (ISBN 972-8013-26-9).",
+   "comando": "Zotero item 9703",
+   "o_que_prova": "edição impressa das ânuas de Gouvea, incluindo a de 1648",
+   "forca": "contextual"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

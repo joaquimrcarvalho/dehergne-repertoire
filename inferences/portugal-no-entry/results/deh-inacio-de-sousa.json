@@ -1,0 +1,30 @@
+{
+ "id": "deh-inacio-de-sousa",
+ "name": "Inácio de Sousa",
+ "lugar": "não determinado",
+ "data": "",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "O sujeito da notícia (Emb. para a China 1734, morto em Goa em 1734) não tem data de entrada registada; as datas «E. 1719» e «E. 1674» pertencem a dois homónimos (um no Brasil, outro em Senna). A cota Lus. 48, 199v é da embarção, não da entrada.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "O sujeito da notícia (Emb. para a China 1734, morto em Goa em 1734) não tem data de entrada registada; as datas «E. 1719» e «E. 1674» pertencem a dois homónimos (um no Brasil, outro em Senna). A cota Lus. 48, 199v é da embarção, não da entrada."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Dehergne não regista a entrada do nosso Inácio de Sousa; Lus. 48 (não digitalizado) só serve para a embarção de 1734. Homonímia a esclarecer.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 806 — sem data nem lugar de entrada — [doc 65, p. 296](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p296)",
+   "comando": "pha page 65 296 --edited",
+   "o_que_prova": "Dehergne não regista a entrada",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

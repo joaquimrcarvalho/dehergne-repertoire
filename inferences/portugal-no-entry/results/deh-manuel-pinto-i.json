@@ -1,0 +1,30 @@
+{
+ "id": "deh-manuel-pinto-i",
+ "name": "Manuel Pinto",
+ "lugar": "não determinado",
+ "data": "",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "A notícia do Dehergne não regista a data nem o lugar de entrada deste missionário, e não há cota de catálogo da província de Portugal que permita localizar o assento. Fica «não determinado»; a identificação da casa exigiria uma busca nominal nos catálogos ARSI da época (não datada) ou noutra fonte.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "A notícia do Dehergne não regista a data nem o lugar de entrada deste missionário, e não há cota de catálogo da província de Portugal que permita localizar o assento. Fica «não determinado»; a identificação da casa exigiria uma busca nominal nos catálogos ARSI da época (não datada) ou noutra fonte."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Dehergne sem «E.» (entrada) e sem cota de catálogo português. Notícia: Pinto, Manuel (port.) (I) fr. coadj. 645 M. 1611, côtes du Fou-kien, massacré, en route vers le Japon (v. d'ABREU, Antonio). Pf. 125. — N. v. 1575. M entre 1611 et 1619 (HS 43, 57v). — busca nominal possível nos catálogos ARSI do século XVII/XVIII, mas sem data de entrada que a oriente.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 645 — sem data nem lugar de entrada — [doc 65, p. 243](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p243)",
+   "comando": "pha page 65 243 --edited",
+   "o_que_prova": "Dehergne não regista a entrada",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

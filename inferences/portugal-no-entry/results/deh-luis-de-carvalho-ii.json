@@ -1,0 +1,42 @@
+{
+ "id": "deh-luis-de-carvalho-ii",
+ "name": "Luís de Carvalho",
+ "lugar": "não determinado",
+ "data": "1749-03-27",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Não está no bloco L do registo BNP 231: entre 31-VII-1747 e 1750 **não há nenhum assento na letra L** (ff. 119r-121v; imagens 245-250). Dehergne cita para este «Lus. 49, 55v» (catálogo ARSI) e diz «novice entré pour la Chine» — um noviciado das missões. Entrada de 1749 e destino missionário ⇒ hipótese **Arroios (Lisboa)**, não provada.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "O registo provincial não tem assento de 27-III-1749 para nenhum Luís de Carvalho (a série salta de 1747 para 1750). O Dehergne indica a cota Lus. 49, 55v e diz «novice entré pour la Chine»; a ausência é compatível com o noviciado de Arroios (missões), cujos noviços o registo só regista esporadicamente."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Ausente do bloco L do BNP 231 (imagens 245-250): sem assento de 27-III-1749 (salta de 31-VII-1747 para 1750). Dehergne cita Lus. 49, 55v («novice entré pour la Chine»). Hipótese: noviciado de Arroios (Lisboa); confirmar nas Zusätze do Lus. 48/49.",
+ "evidencias": [
+  {
+   "citacao": "BNP, Pombalina 231, bloco L, ff. 119r-121v (imagens hires_000245-250): entradas de 1712 a 1757; não há assento de 1748 nem de 1749 (salta de 31-VII-1747 para 1750)",
+   "comando": "open \"/Users/jrc/develop/dehergne-repertoire-mbook-air/inferences/portugal-no-entry/results/_scratch/bnp47525/hires_000249.jpg\"",
+   "o_que_prova": "ausência de assento em 1749 no registo provincial",
+   "forca": "contrária"
+  },
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 147 — «N. 11 août 1733 à Miranda de Corvo … E. 27 mars 1749, novice entré pour la Chine (Lus. 49, 55v)» — [doc 65, p. 84](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p84)",
+   "comando": "pha page 65 84 --edited",
+   "o_que_prova": "data de entrada e cota ARSI",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "Noviciado de Arroios (Lisboa), para as missões, fundado em 1705; em 1749 tinha 23 noviços (doc 129 p. 86 e 92-93; doc 64 pp. 32-36)",
+   "comando": "pha page 129 86 --edited; pha page 64 34 --edited",
+   "o_que_prova": "existência e âmbito do noviciado de Arroios",
+   "forca": "contexto"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

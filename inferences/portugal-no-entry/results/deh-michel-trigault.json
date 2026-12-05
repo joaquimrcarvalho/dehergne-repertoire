@@ -1,0 +1,22 @@
+{
+ "id": "deh-michel-trigault",
+ "name": "Michel Trigault",
+ "lugar": "Coimbra (Noviciado de Coimbra)",
+ "data": "1618-01-09",
+ "confianca": "alta",
+ "resumo": "Entrou em **Coimbra**, a 9 de Janeiro de 1618, como noviço do Colégio de Coimbra. O catálogo da província de 1619 (*Lus. 44 II*, f. 363), na lista «Irmãos Nouiços» do Colégio de Coimbra (secção iniciada a f. 357v), n.º 168, diz: «I. Miquel Trigaucio, de Flandes, d'idade de 17 annos, entrou a 9 de Janr.º de 1618». Dehergne dizia «E. au Portugal (Lus. 44 II, 363, le 9 janv. 1618)» — a cota é exactamente este fólio; o país «Portugal» passa a casa: Coimbra.",
+ "analise": [
+  {
+   "titulo": "Decisão (resumo para o .cli)",
+   "texto": "Coimbra (Noviciado de Coimbra), 9-I-1618; confiança alta. No catálogo de 1619 (ARSI Lus. 44 II, f. 363), na lista «Irmãos Nouiços» do Colégio de Coimbra (secção iniciada a f. 357v), n.º 168: «I. Miquel Trigaucio, de Flandes, d'idade de 17 annos, entrou a 9 de Janr.º de 1618»."
+  }
+ ],
+ "evidencias": [
+  {
+   "citacao": "ARSI, *Lus. 44 II*, catálogo de 1619, f. 363 (imagem `362v.jpg`), lista «Irmãos Nouiços» do Colégio de Coimbra, n.º 168: «I. Miquel Trigaucio, de Flandes, d'idade de 17 annos, entrou a 9 de Janr.º de 1618».",
+   "comando": "open \"/Volumes/ARSI/ARSI Lusitania/v2-2025-01-19/LUS. 44 II/362v.jpg\"",
+   "o_que_prova": "noviço do Colégio de Coimbra, entrada a 9-I-1618",
+   "forca": "direta"
+  }
+ ]
+}

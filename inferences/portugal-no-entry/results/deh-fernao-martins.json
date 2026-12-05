@@ -1,0 +1,54 @@
+{
+ "id": "deh-fernao-martins",
+ "name": "Fernão Martins",
+ "lugar": "Goa (Noviciado de Goa)",
+ "data": "1566",
+ "confianca": "alta",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Resolvido: entrou no **noviciado de Goa em 1566**. Prova directa no **Catalogus informationum sociorum Indiae de Outubro de 1575** (Documenta Indica, Doc. 3; pha doc 81, p. 115, n.º 111, «Collegium Cochinense»): «*Ferdinandus Martins, 32 annorum — **ad noviciatum anno 66, ad vota simplicia 68 Goae** — … **sacerdos anno 74 Goae** — ministri, confessoris et procuratoris*». Corrobora-o o **catálogo de Goa de 13-XII-1567** (pha doc 78, p. 493): «*A Ferdinando Martins incipiunt nomina novitiorum primi anni*» — noviço em Goa; e o **catálogo de Goa de Dez. 1574** (pha doc 80, p. 545), onde já figura como «P. Fernão Martinz». A isto acresce o **testemunho de Pedro Gómez na sua carta de Macau, 25-X-1581** — Schütte, *MHJ*, **Doc. 19 A, p. 117** (pha doc 18, p. 147): «*El P.º Fernán Martínez es Portugués, puesto que **se crió desde niño en la Yndia**, es de **38 años** y a **15 que está en la Compañía**…*» (⇒ entrada c. 1566, nasc. c. 1543), texto reproduzido por **Elia, Fonti Ricciane I, 287-288 n. 2**; o próprio Dehergne cita D'Elia para a variante «N. 1543, -E. 1567» e para os votos de Junho de 1590 (FR I, 288). A idade do catálogo (32 anos em Out. 1575) aponta para nascimento em **1543** (e não 1545), como D'Elia.",
+ "analise": [
+  {
+   "titulo": "Cronologia reconstruída",
+   "texto": "1566: noviciado em Goa (catálogo de 1575: «ad noviciatum anno 66»); 13-XII-1567: primeiro da lista dos noviços do primeiro ano (catálogo de Goa); 1568: votos simples em Goa («ad vota simplicia 68 Goae»); 1569: irmão coadjutor do sacristão no Colégio de Goa (catálogo de 1569, doc 78 p. 624); 1574: ordenado sacerdote em Goa; Dez. 1574: «P. Fernão Martinz» no catálogo de Goa; Out. 1575: no Colégio de Cochim, ministro, confessor e procurador. A data «1567» de D'Elia (via Dehergne) não se impõe: o catálogo de 1575 diz noviciado em 1566 e em Dez. 1567 ele já é noviço (do «primeiro ano»); o testemunho de Pedro Gómez (15 anos de Companhia em 1581) também dá 1566. Fica 1566."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "",
+ "evidencias": [
+  {
+   "citacao": "Documenta Indica, Doc. 3 — Catalogus informationum sociorum Indiae, Goa, Out. 1575 (pha doc 81, p. 115; impressa p. 41), «VII. Collegium Cochinense», n.º 111: «Ferdinandus Martins, 32 annorum — ad noviciatum anno 66, ad vota simplicia 68 Goae — 3 anos gramaticae… — sacerdos anno 74 Goae — ministri, confessoris et procuratoris» — [doc 81, p. 115](http://127.0.0.1:8765/doc/documenta-indica-documenta-indica-1575-1577/p115)",
+   "comando": "pha page 81 115 --edited",
+   "o_que_prova": "noviciado em Goa em 1566, votos simples em 1568 em Goa, sacerdote em 1574 em Goa",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Documenta Indica, catálogo de Goa de 13-XII-1567 (pha doc 78, p. 493): «A Ferdinando Martins incipiunt nomina novitiorum primi anni» — o nosso Fernão Martins é o primeiro dos noviços do primeiro ano [doc 78, p. 493](http://127.0.0.1:8765/doc/documenta-indica-documenta-indica-1566-1569/p493)",
+   "comando": "pha page 78 493 --edited",
+   "o_que_prova": "noviço em Goa em Dez. 1567",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Documenta Indica, catálogo de Goa de Dez. 1574 (pha doc 80, p. 545): «P. Fernão Martinz» na lista dos padres do Colégio de Goa — já sacerdote (ordenado em 1574) [doc 80, p. 545](http://127.0.0.1:8765/doc/documenta-indica-documenta-indica-1573-1575/p545)",
+   "comando": "pha page 80 545 --edited",
+   "o_que_prova": "padre em Goa em Dez. 1574",
+   "forca": "contexto"
+  },
+  {
+   "citacao": "P. Pedro Gómez, carta de Macau, 25-X-1581 — Schütte, *Monumenta historica Japoniae*, **Doc. 19 A, p. 117** (pha doc 18, p. 147): «El P.º Fernán Martínez es Portugués, puesto que se crió desde niño en la Yndia, es de 38 años y a 15 que está en la Compañía, sabe algunos casos de conciencia, confiesa y es Prefecto de la iglesia…» — [doc 18, p. 147](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p147); o mesmo texto é reproduzido por P. M. d'Elia, *Fonti Ricciane*, I, 287-288 n. 2.",
+   "comando": "pha page 18 147 --edited",
+   "o_que_prova": "criado na Índia desde criança; 15 anos de Companhia em 25-X-1581 ⇒ entrada c. 1566; 38 anos ⇒ nasc. c. 1543",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 521 — sem lugar de entrada — [doc 65, p. 205](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p205)",
+   "comando": "pha page 65 205 --edited",
+   "o_que_prova": "Dehergne não regista o lugar",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

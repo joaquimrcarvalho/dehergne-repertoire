@@ -1,0 +1,36 @@
+{
+ "id": "deh-luis-de-carvalho-i",
+ "name": "Luís de Carvalho",
+ "lugar": "Coimbra (Noviciado de Coimbra)",
+ "data": "1744-08-27",
+ "confianca": "alta",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Entrou no **Noviciado de Coimbra** a 27 de Agosto de 1744, como estudante (BNP, Pombalina 231, f. 120v — doc 251, [p. 248](http://127.0.0.1:8765/doc/jesuit-catalogues-pombalina-231-bnp-pombalina-231-catalogo-dos-sojeitos-1711-1758/p248)): «Luís de Carvalho, filho de Ant.º de S.ª…, natural de **Guimarães**, Arceb.º de Braga, … entrou no nosso **Noviciado de Coimbra** p.ª estudante desta Prov.ª **aos 27 de Ag.º de 1744**; foi baptizado aos 29 de Julho de 1730».",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "O registo dos entrantes (BNP 231) regista-o no Noviciado de Coimbra, como estudante, a 27 de Agosto de 1744; a naturalidade (Guimarães) e a data coincidem com a notícia do Dehergne (E. 27 août 1744). O baptismo lido é 29 de Julho de 1730 (Dehergne dá o nascimento a 20 de Julho — divergência de um algarismo, provavelmente 20 vs 29)."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "",
+ "evidencias": [
+  {
+   "citacao": "BNP, Pombalina 231, «Catalogo dos Sogeitos… 1711-1758», f. 120v — doc 251, [p. 248](http://127.0.0.1:8765/doc/jesuit-catalogues-pombalina-231-bnp-pombalina-231-catalogo-dos-sojeitos-1711-1758/p248), último assento (ano 1744): «Luís de Carvalho … n.º de Guimarães, Arceb.º de Braga … entrou no nosso Noviciado de Coimbra p.ª estudante desta Prov.ª aos 27 de Ag.º de 1744; foi baptizado aos 29 de Julho de 1730»",
+   "comando": "pha page 251 248 --raw",
+   "o_que_prova": "noviciado de Coimbra e data de entrada 27-VIII-1744",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 146 — «N. 20 juill. 1730 à Guimaraes et E. 27 août 1744» — [doc 65, p. 84](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p84)",
+   "comando": "pha page 65 84 --edited",
+   "o_que_prova": "data de entrada segundo Dehergne, sem lugar",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

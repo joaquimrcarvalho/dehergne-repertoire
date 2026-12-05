@@ -1,0 +1,40 @@
+{
+ "id": "deh-andre-fernandes-ii",
+ "name": "André Fernandes",
+ "lugar": "não determinado",
+ "data": "",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "A notícia do Dehergne (n.º 289) não dá a entrada do nosso André Fernandes (o que morreu na China/Macao em 1661): a data «E. 2 avril 1622» pertence a outro André Fernandes, natural de Viana do Alentejo, nomeado bispo do Japão. O nosso não tem data nem cota de catálogo português.\n\n**Buscas de 2026‑11‑23:** o MHJ de Schütte (doc 18) foi pesquisado nos catálogos da província do Japão de 1650/1654 (pp. 1095‑1165) e em todo o volume por «André/Andreas Fernandes/Fernandez»: **não há nenhum André Fernandes** correspondente ao nosso (os resultados são o homónimo do século XVI). O HS 48, 11v (cote de Dehergne) não está no arquivo. As buscas nos catálogos portugueses de 1658/1661 (Lus. 45, índices ff. 246‑249 e 302‑303) ficaram **pendentes**: o SSD ARSI Lusitania está desmontado. O lugar e a data de entrada continuam **não determinados**.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "A notícia do Dehergne (n.º 289) não dá a entrada do nosso André Fernandes (o que morreu na China/Macao em 1661): a data «E. 2 avril 1622» pertence a outro André Fernandes, natural de Viana do Alentejo, nomeado bispo do Japão. O nosso não tem data nem cota de catálogo português."
+  },
+  {
+   "titulo": "Buscas de 2026-11-23: MHJ sem resultado; SSD desmontado",
+   "texto": "**Buscas de 2026‑11‑23:** o MHJ de Schütte (doc 18) foi pesquisado nos catálogos da província do Japão de 1650/1654 (pp. 1095‑1165) e em todo o volume por «André/Andreas Fernandes/Fernandez»: **não há nenhum André Fernandes** correspondente ao nosso (os resultados são o homónimo do século XVI). O HS 48, 11v (cote de Dehergne) não está no arquivo. As buscas nos catálogos portugueses de 1658/1661 (Lus. 45, índices ff. 246‑249 e 302‑303) ficaram **pendentes**: o SSD ARSI Lusitania está desmontado. O lugar e a data de entrada continuam **não determinados**."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Sem data de entrada em Dehergne; a data de 1622 é de um homónimo (o bispo do Japão). Sem cota LUS. A procurar nos catálogos ARSI por nome (não datado).",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 289 — sem data nem lugar de entrada — [doc 65, p. 125](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p125)",
+   "comando": "pha page 65 125 --edited",
+   "o_que_prova": "Dehergne não regista a entrada",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "Schütte, *Monumenta Historica Japoniae I* (doc 18), catálogos de 1650/1654 (pp. 1095-1165): sem André Fernandes correspondente.",
+   "comando": "pha search \"André Fernandes\"",
+   "o_que_prova": "o MHJ não lista o nosso André Fernandes nos catálogos da província do Japão",
+   "forca": "negativa"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

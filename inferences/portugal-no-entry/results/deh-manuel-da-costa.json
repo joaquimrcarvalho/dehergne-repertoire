@@ -1,0 +1,46 @@
+{
+ "id": "deh-manuel-da-costa",
+ "name": "Manuel da Costa",
+ "lugar": "não determinado",
+ "data": "1748-12-09",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Não está no bloco M do registo BNP 231 (ff. 129r-142r; imagens 265-291): não há assento de 9-XII-1748 (o bloco 1746-49 tem Manoel do Couto, 27-XI-1746, e Manoel de Barros, 13-VI-1749). A própria notícia do Dehergne diz «E. au noviciat **pour la Chine**, 9 déc. 1748 (W, p. 426)» — um noviciado das missões (Arroios/Lisboa), e não um dos noviciados provinciais registados. Entrada pós-1735 e destino missionário confirmam a hipótese Arroios, a confirmar nas Zusätze do Lus. 48/49.\n\n**Re-verificação no doc 251 (Pombalina 231, secção M):** em [p. 284](http://127.0.0.1:8765/doc/jesuit-catalogues-pombalina-231-bnp-pombalina-231-catalogo-dos-sojeitos-1711-1758/p284) e [p. 285](http://127.0.0.1:8765/doc/jesuit-catalogues-pombalina-231-bnp-pombalina-231-catalogo-dos-sojeitos-1711-1758/p285) estão os Manoéis de 1746‑1750 — Manoel de Lago (Coimbra, 27‑XI‑1746), Manoel Fragoso, Manoel de Serra, Manoel de Sampaio, Manoel de Piquiçado, Manoel de Barros (Coimbra, 26‑XII‑1749), Manuel do Amaral (Évora, 2‑III‑1748), Manuel Dias… — **mas não há Manoel da Costa com 9‑XII‑1748**. Confirma-se que não está no registo provincial; a expressão de Dehergne «E. au noviciat **pour la Chine**» aponta para o noviciado das missões (Arroios), sem registo directo nesta série.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Não está no bloco M do registo BNP 231 (ff. 129r-142r; imagens 265-291): não há assento de 9-XII-1748 (o bloco 1746-49 tem Manoel do Couto, 27-XI-1746, e Manoel de Barros, 13-VI-1749). A própria notícia do Dehergne diz «E. au noviciat **pour la Chine**, 9 déc. 1748 (W, p. 426)» — um noviciado das missões (Arroios/Lisboa), e não um dos noviciados provinciais registados. Entrada pós-1735 e destino missionário confirmam a hipótese Arroios, a confirmar nas Zusätze do Lus. 48/49."
+  },
+  {
+   "titulo": "Re-verificação no doc 251: sem assento em 1748",
+   "texto": "**Re-verificação no doc 251 (Pombalina 231, secção M):** em [p. 284](http://127.0.0.1:8765/doc/jesuit-catalogues-pombalina-231-bnp-pombalina-231-catalogo-dos-sojeitos-1711-1758/p284) e [p. 285](http://127.0.0.1:8765/doc/jesuit-catalogues-pombalina-231-bnp-pombalina-231-catalogo-dos-sojeitos-1711-1758/p285) estão os Manoéis de 1746‑1750 — Manoel de Lago (Coimbra, 27‑XI‑1746), Manoel Fragoso, Manoel de Serra, Manoel de Sampaio, Manoel de Piquiçado, Manoel de Barros (Coimbra, 26‑XII‑1749), Manuel do Amaral (Évora, 2‑III‑1748), Manuel Dias… — **mas não há Manoel da Costa com 9‑XII‑1748**. Confirma-se que não está no registo provincial; a expressão de Dehergne «E. au noviciat **pour la Chine**» aponta para o noviciado das missões (Arroios), sem registo directo nesta série."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Ausente do bloco M do BNP 231 (leitura integral; imagens 265-291): sem assento de 9-XII-1748. Dehergne indica expressamente «noviciat pour la Chine» (W p. 426). Hipótese: Arroios (Lisboa); confirmar em Lus. 48/49.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 215 — sem lugar de entrada — [doc 65, p. 103](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p103)",
+   "comando": "pha page 65 103 --edited",
+   "o_que_prova": "Dehergne não regista o lugar",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "BNP, Pombalina 231, secção M (doc 251), [p. 284](http://127.0.0.1:8765/doc/jesuit-catalogues-pombalina-231-bnp-pombalina-231-catalogo-dos-sojeitos-1711-1758/p284): Manoéis de 1746‑1749 — Manoel de Lago, Manoel de Barros…; não há Manoel da Costa com 9‑XII‑1748.",
+   "comando": "pha page 251 284 --raw",
+   "o_que_prova": "o registo provincial não tem assento de Manuel da Costa em 1748",
+   "forca": "contrária"
+  },
+  {
+   "citacao": "Noviciado de Arroios (Lisboa), para as missões, fundado em 1705; em 1749 tinha 23 noviços (doc 129 p. 86 e 92-93; doc 64 pp. 32-36); o registo BNP 231 só regista Arroios esporadicamente (doc 208 p. 10 n.º 458; p. 32 n.º 750)",
+   "comando": "pha page 129 86 --edited; pha page 64 34 --edited",
+   "o_que_prova": "existência e âmbito do noviciado de Arroios",
+   "forca": "contexto"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

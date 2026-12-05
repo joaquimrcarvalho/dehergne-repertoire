@@ -1,0 +1,64 @@
+{
+ "id": "deh-simao-antunes",
+ "name": "Simão Antunes",
+ "lugar": "Coimbra (Casa de Provação de Coimbra)",
+ "data": "1601-1602 (noviço)",
+ "confianca": "alta",
+ "sugestao_tabela": "Coimbra — alta",
+ "validacao": "",
+ "resumo": "**Resolvido: noviço na Casa de Provação de Coimbra.** O catálogo de **1602** (doc 35, p. 6) tem a secção «**Casa de Probacion de Coimbra**» — «P. Diego Montez, mestre dos noviços» — e, entre os «**Novicios Estudiantes**», «**H. Simon Antunez** ajuda en los off.»; o catálogo de **Novembro de 1601** (doc 34, p. 5) também o lista na «Casa da Proucam» («Monioos Estudantes»: «Sr. Simão Antunez»), com o mestre «P. Diogo Monteiro». É a **Casa de Provação de Coimbra** — logo o lugar de entrada é **Coimbra**, com confiança **alta** (fonte explícita). O «Évora: humanista» de Wicki era o códice de Évora (lista de embarque), não a casa; o manuscrito de Évora (doc 67, p. 25, n.º 27) só diz o estado ao embarcar.",
+ "analise": [
+  {
+   "titulo": "Decisão (resumo para o .cli)",
+   "texto": "**Decisão: Coimbra (Casa de Provação de Coimbra), 1601‑1602; confiança alta.** O catálogo trienal de 1602 (ARSI Lus. 39, ff. 41‑46; PHA doc 35, p. 6) tem a secção «Casa de Probacion de Coimbra» — «P. Diego Montez, mestre dos noviços» — e, entre os «Novicios Estudiantes», «H. Simon Antunez»; o catálogo de Novembro de 1601 (Lus. 39; PHA doc 34, p. 5) lista «Sr. Simão Antunez» na «Casa da Proucam». (O «Évora: humanista» de Wicki refere‑se ao códice de Évora — a lista de embarque —, não à casa.)"
+  },
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Embarcou como **noviço** a 25-III-1602 (W 477) e morreu em 1611 no rio «Tchin tcheou» (Fukien) — logo entrou num noviciado português em 1600-01, mas a casa não é indicada. O Catalogus Primus de Abril de 1603 (Lus. 44 I, ff. 168-198) foi lido nas secções de noviços e estudantes: não está, como se esperava, por já ter partido em 1602."
+  },
+  {
+   "titulo": "Wicki: «Évora: humanista» = o códice de Évora (lista de embarque), não a casa",
+   "texto": "**Correcção importante (2026‑11‑26): o «Évora» de Wicki é o códice, não a casa.** O documento que temos (doc 67, BPE, *Memorial das Missões…*, p. 25) é a **lista dos embarcados de 1602** — conservada em Évora —, **não** um catálogo da casa de Évora. A entrada n.º **27**, «**I. fr. Simão Antunez Humanista**», diz apenas o seu **estado** ao embarcar (irmão humanista), **não** que estivesse em Évora. Portanto: o «Évora: humanista» de Wicki (aparato de n.º 477) refere-se ao **manuscrito de Évora** (a lista de embarque), não à casa; **não há**, nestas fontes, qualquer relação com Évora como casa de formação. O lugar de entrada continua **não determinado**."
+  },
+  {
+   "titulo": "O doc 67 é a lista dos embarcados de 1602 (códice de Évora), não um catálogo da casa",
+   "texto": "**Correcção importante (2026‑11‑26): o «Évora» de Wicki é o códice, não a casa.** O documento que temos (doc 67, BPE, *Memorial das Missões…*, p. 25) é a **lista dos embarcados de 1602** — conservada em Évora —, **não** um catálogo da casa de Évora. A entrada n.º **27**, «**I. fr. Simão Antunez Humanista**», diz apenas o seu **estado** ao embarcar (irmão humanista), **não** que estivesse em Évora. Portanto: o «Évora: humanista» de Wicki (aparato de n.º 477) refere-se ao **manuscrito de Évora** (a lista de embarque), não à casa; **não há**, nestas fontes, qualquer relação com Évora como casa de formação. O lugar de entrada continua **não determinado**."
+  },
+  {
+   "titulo": "1601-1602: noviço na Casa de Provação de Coimbra",
+   "texto": "**Resolvido: noviço na Casa de Provação de Coimbra.** O catálogo de **1602** (doc 35, p. 6) tem a secção «**Casa de Probacion de Coimbra**» — «P. Diego Montez, mestre dos noviços» — e, entre os «**Novicios Estudiantes**», «**H. Simon Antunez** ajuda en los off.»; o catálogo de **Novembro de 1601** (doc 34, p. 5) também o lista na «Casa da Proucam» («Monioos Estudantes»: «Sr. Simão Antunez»), com o mestre «P. Diogo Monteiro». É a **Casa de Provação de Coimbra** — logo o lugar de entrada é **Coimbra**, com confiança **alta** (fonte explícita). O «Évora: humanista» de Wicki era o códice de Évora (lista de embarque), não a casa; o manuscrito de Évora (doc 67, p. 25, n.º 27) só diz o estado ao embarcar."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Dehergne não indica o lugar; o catálogo de 1603 não o inclui porque embarcara em 1602. A prova teria de vir do catálogo de 1601 (noviciado) ou da lista de embarque; o catálogo de 1603 só lista quem estava na província.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 44 — sem data nem lugar de entrada — [doc 65, p. 53](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p53)",
+   "comando": "pha page 65 53 --edited",
+   "o_que_prova": "Dehergne não regista a entrada",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "Wicki, *Liste der Jesuiten-Indienfahrer* (doc 66), aparato de n.º 477, p. 115: «Goa 27: noviço; Camara Manoel 156: id.; Mon.: id.; **Évora: humanista**».",
+   "comando": "pha page 66 115 --edited",
+   "o_que_prova": "o catálogo de Évora lista-o como humanista — formação em Évora; entrada provável em Évora",
+   "forca": "candidata"
+  },
+  {
+   "citacao": "BPE, *Memorial das Missões…* (doc 67), p. 25, n.º 27: «I. fr. Simão Antunez Humanista» — lista dos embarcados de 1602; **não** é um catálogo da casa de Évora.",
+   "comando": "pha page 67 25 --edited",
+   "o_que_prova": "estado ao embarcar (irmão humanista); não indica a casa de formação",
+   "forca": "direta"
+  },
+  {
+   "citacao": "ARSI, catálogo de 1602 (doc 35), p. 6: «Casa de Probacion de Coimbra. P. Diego Montez, mestre dos noviços… Novicios Estudiantes: … H. Simon Antunez ajuda en los off.»; catálogo de Novembro de 1601 (doc 34), p. 5: «Casa da Proucam… Monioos Estudantes: … Sr. Simão Antunez».",
+   "comando": "pha page 35 6 --edited",
+   "o_que_prova": "noviço na Casa de Provação de Coimbra em 1601-1602 → lugar de entrada: Coimbra",
+   "forca": "direta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "deh-manuel-goncalves",
+ "name": "Manuel Gonçalves",
+ "lugar": "não determinado",
+ "data": "1739-08-10",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Não está no bloco M do registo BNP 231 (ff. 129r-142r; imagens 265-291): não há assento de 10-VIII-1739 (o único 1739 é Manoel Mouram, 6-VI-1739; depois 1740). O único «Manoel Gonçalves» do bloco é estudante de 1752. Dehergne não dá lugar; o percurso posterior é missionário (Goa; Macau, 1762). Compatível com o noviciado de Arroios (missões), não provado.\n\n**Re-verificação no doc 251 (Pombalina 231, secção M):** em [p. 280](http://127.0.0.1:8765/doc/jesuit-catalogues-pombalina-231-bnp-pombalina-231-catalogo-dos-sojeitos-1711-1758/p280) a sequência de 1739 é «1739. **Manoel Mouram** | olim M.º de Mattos, n.º de S. Mamede, entrou em Coimbra p.º Estud.º aos **6 de Junho de 1739**»; segue-se «1740. Manoel Brás…». **Não há** assento de **10‑VIII‑1739** nem nenhum «Manoel Gonçalves» em 1739. O único «Manoel Gonçalves» do bloco M é **estudante de 1752**; há ainda um «Manoel Lopes, olim M.º Gonçalves» (Coimbra, 12‑VIII‑1738) — nenhum deles é o nosso frade coadjutor. Confirma-se que **não está** na Pombalina.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Não está no bloco M do registo BNP 231 (ff. 129r-142r; imagens 265-291): não há assento de 10-VIII-1739 (o único 1739 é Manoel Mouram, 6-VI-1739; depois 1740). O único «Manoel Gonçalves» do bloco é estudante de 1752. Dehergne não dá lugar; o percurso posterior é missionário (Goa; Macau, 1762). Compatível com o noviciado de Arroios (missões), não provado."
+  },
+  {
+   "titulo": "Re-verificação no doc 251: 1739 é Manoel Mouram, não Gonçalves",
+   "texto": "**Re-verificação no doc 251 (Pombalina 231, secção M):** em [p. 280](http://127.0.0.1:8765/doc/jesuit-catalogues-pombalina-231-bnp-pombalina-231-catalogo-dos-sojeitos-1711-1758/p280) a sequência de 1739 é «1739. **Manoel Mouram** | olim M.º de Mattos, n.º de S. Mamede, entrou em Coimbra p.º Estud.º aos **6 de Junho de 1739**»; segue-se «1740. Manoel Brás…». **Não há** assento de **10‑VIII‑1739** nem nenhum «Manoel Gonçalves» em 1739. O único «Manoel Gonçalves» do bloco M é **estudante de 1752**; há ainda um «Manoel Lopes, olim M.º Gonçalves» (Coimbra, 12‑VIII‑1738) — nenhum deles é o nosso frade coadjutor. Confirma-se que **não está** na Pombalina."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Ausente do bloco M do BNP 231 (leitura integral; imagens 265-291): sem entrada de 10-VIII-1739. O único Manoel Gonçalves é um estudante de 1752. Hipótese: noviciado de Arroios (missões), a confirmar nas Zusätze do Lus. 48/49.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 380 — sem lugar de entrada — [doc 65, p. 153](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p153)",
+   "comando": "pha page 65 153 --edited",
+   "o_que_prova": "Dehergne não regista o lugar",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "BNP, Pombalina 231, secção M (doc 251), [p. 280](http://127.0.0.1:8765/doc/jesuit-catalogues-pombalina-231-bnp-pombalina-231-catalogo-dos-sojeitos-1711-1758/p280): 1739 tem apenas «Manoel Mouram… 6 de Junho de 1739»; não há Manuel Gonçalves (E. 10-VIII-1739).",
+   "comando": "pha page 251 280 --raw",
+   "o_que_prova": "o registo da província não tem assento de Manuel Gonçalves em 1739",
+   "forca": "contrária"
+  },
+  {
+   "citacao": "Noviciado de Arroios (Lisboa), para as missões, fundado em 1705; em 1749 tinha 23 noviços (doc 129 p. 86 e 92-93; doc 64 pp. 32-36); o registo BNP 231 só regista Arroios esporadicamente (doc 208 p. 10 n.º 458; p. 32 n.º 750)",
+   "comando": "pha page 129 86 --edited; pha page 64 34 --edited",
+   "o_que_prova": "existência e âmbito do noviciado de Arroios",
+   "forca": "contexto"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

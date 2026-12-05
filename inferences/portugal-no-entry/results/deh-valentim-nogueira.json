@@ -1,0 +1,30 @@
+{
+ "id": "deh-valentim-nogueira",
+ "name": "Valentim Nogueira",
+ "lugar": "não determinado",
+ "data": "",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Embarcou a 22/23-II-1646 para a ilha de Hainan e morreu a 26-II-1646. Dehergne nota que não encontra este nome nos catálogos de Portugal de 1642 a 1645; o T1 de 1645 (Lus. 44 II, ff. 630-649) foi lido integralmente (incluindo todas as listas de noviços) e não tem nenhum «Nogueira». É de esperar: entrou depois da feitura do catálogo (fins de 1645) e partiu em Fevereiro de 1646.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Embarcou a 22/23-II-1646 para a ilha de Hainan e morreu a 26-II-1646. Dehergne nota que não encontra este nome nos catálogos de Portugal de 1642 a 1645; o T1 de 1645 (Lus. 44 II, ff. 630-649) foi lido integralmente (incluindo todas as listas de noviços) e não tem nenhum «Nogueira». É de esperar: entrou depois da feitura do catálogo (fins de 1645) e partiu em Fevereiro de 1646."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Sem data nem lugar de entrada; ausente dos catálogos de Portugal de 1642-1645 (Dehergne confirma) porque entrou tarde e partiu logo em 1646. Fica indeterminado.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 587 — sem data nem lugar de entrada — [doc 65, p. 225](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p225)",
+   "comando": "pha page 65 225 --edited",
+   "o_que_prova": "Dehergne não regista a entrada",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

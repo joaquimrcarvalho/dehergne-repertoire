@@ -1,0 +1,30 @@
+{
+ "id": "deh-goncalo-martins",
+ "name": "Gonçalo Martins",
+ "lugar": "não determinado",
+ "data": "1620",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Não determinado. Dehergne cita o catálogo de Goa (Goa 25, 185) e calcula a entrada em 1620 a partir dos anos de Companhia («E. 1620»); mas o catálogo pode ser de um ano posterior e nada diz sobre a casa de entrada — apenas que estava na província de Goa. Natural de S. Diego de Poiares, 1599; procurador da missão da China em Goa em 1662 e 1664.",
+ "analise": [
+  {
+   "titulo": "Decisão (resumo para o .cli)",
+   "texto": "**Decisão: não determinado.** Não determinado. Dehergne cita o catálogo de Goa (Goa 25, 185) e calcula a entrada em 1620 a partir dos anos de Companhia («E. 1620»); mas o catálogo pode ser de um ano posterior e nada diz sobre a casa de entrada — apenas que estava na província de Goa. Natural de S. Diego de Poiares, 1599; procurador da missão da China em Goa em 1662 e 1664."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Pesquisa no arquivo pha (2026-11-19): sem outros registos além da notícia do Dehergne. Não consta das listas de embarque de Wicki (doc 66 — entrou já em Goa, não embarcou como jesuíta) nem do «Memorial das Missões» de Évora (doc 67); não aparece nos catálogos da China (era da província de Goa). Os volumes novos do arquivo (Annuae litterae 1593-1614 e Litterae duorum annorum 1613-1614, docs 293-303) ainda estão em processamento e são anteriores à sua entrada (1620), pelo que não o abrangem. A cota de entrada — ARSI **Goa 25, f. 185** — não está digitalizada no SSD nem no pha; o dado fica assente na citação do Dehergne.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 523 — «N. S. Diego de Poiares, 1599 -E. 1620 (Goa 25, 185)» — [doc 65, p. 205](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p205)",
+   "comando": "pha page 65 205 --edited",
+   "o_que_prova": "entrada em Goa em 1620",
+   "forca": "direta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

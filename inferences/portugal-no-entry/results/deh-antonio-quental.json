@@ -1,0 +1,40 @@
+{
+ "id": "deh-antonio-quental",
+ "name": "António Quental",
+ "lugar": "não determinado",
+ "data": "",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Escolástico embarcado «não padre» para a China em 1695 (W 1352) e morto no mar a 28-VIII-1695. Dehergne não regista a entrada e nota expressamente que não o encontra nos catálogos de Portugal de 1693 nem de 1696, nem no de Goa. O T1 de 1696 (Lus. 46, ff. 319-347v) foi lido integralmente e não tem nenhum «Quental» — ausência esperada, pois tinha partido em 1695.\n\n**Buscas de 2026‑11‑25:** (1) Franco, *Synopsis* (doc 16, p. 491): «An. 1695… **Antonius Quental. Luc.**» — confirma o embarque em 1695, na lista dos que passaram à Índia/China, mas **não dá a entrada**. (2) O catálogo de **1690** (Lus. 46, doc 231, transcrito) **não tem** nenhum Quental — logo, se entrou, foi depois de 1690; (3) o **índice do catálogo de 1693** (Lus. 46, f. 303, «Index Primi Catalogi tantum 1693») foi agora lido na secção A: **não há «Antonius Quental»** — confirma Dehergne; (4) o de **1696** foi lido: não tem Quental, pois partira em 1695. Assim, **nenhum catálogo cobre a sua entrada** (entre 1691 e 1695); o lugar continua **não determinado**.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Escolástico embarcado «não padre» para a China em 1695 (W 1352) e morto no mar a 28-VIII-1695. Dehergne não regista a entrada e nota expressamente que não o encontra nos catálogos de Portugal de 1693 nem de 1696, nem no de Goa. O T1 de 1696 (Lus. 46, ff. 319-347v) foi lido integralmente e não tem nenhum «Quental» — ausência esperada, pois tinha partido em 1695."
+  },
+  {
+   "titulo": "Buscas de 2026-11-25: Synopsis (1695), sem catálogo da entrada",
+   "texto": "**Buscas de 2026‑11‑25:** (1) Franco, *Synopsis* (doc 16, p. 491): «An. 1695… **Antonius Quental. Luc.**» — confirma o embarque em 1695, na lista dos que passaram à Índia/China, mas **não dá a entrada**. (2) O catálogo de **1690** (Lus. 46, doc 231, transcrito) **não tem** nenhum Quental — logo, se entrou, foi depois de 1690; (3) o **índice do catálogo de 1693** (Lus. 46, f. 303, «Index Primi Catalogi tantum 1693») foi agora lido na secção A: **não há «Antonius Quental»** — confirma Dehergne; (4) o de **1696** foi lido: não tem Quental, pois partira em 1695. Assim, **nenhum catálogo cobre a sua entrada** (entre 1691 e 1695); o lugar continua **não determinado**."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Sem data nem lugar de entrada em Dehergne; ausente dos catálogos de Portugal (1693, 1696) e de Goa, como o próprio Dehergne assinala. Lido o T1 de 1696: nenhum Quental. Fica indeterminado; a via seria o catálogo de Goa (não digitalizado).",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 668 — sem data nem lugar de entrada — [doc 65, p. 466](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p466)",
+   "comando": "pha page 65 466 --edited",
+   "o_que_prova": "Dehergne não regista a entrada",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "António Franco, *Synopsis Annalium Societatis Jesu in Lusitania* (doc 16), p. 491: «An. 1695… Antonius Quental. Luc.» — lista dos que embarcaram para o Oriente.",
+   "comando": "pha page 16 491 --edited",
+   "o_que_prova": "embarque em 1695 (confirma W 1352), sem indicação da casa de entrada",
+   "forca": "contextual"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "deh-bento-de-gois",
+ "name": "Bento de Góis",
+ "lugar": "Goa (Noviciado de Goa — Domus Probationis Goana)",
+ "data": "1584-02 (1.ª entrada); 1588-03 (2.ª entrada)",
+ "confianca": "alta",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Resolvido com os catálogos da Índia publicados na *Documenta Indica*. **1) Catálogo de Dezembro de 1584** (DI, Doc. 35 — *Catalogus sociorum Provinciae Indiae Orientalis*; pha doc 84, impressas pp. 620-623), na secção «**III. Domus Probationis Goana**», n.º 116: «*Benedictus de Gois — oppido Villa Franca, angrensis diaecesis in Lusitania — 23 annos natus — robustus — **ingressus est anno 1584 mense Februario** — officia domestica*»; «*Mediocre iudicium et prudentiam coadiutoris habet, hilaris, ad omnia officia talentum ostendit*». **2) Catálogo de 31-XII-1588** (DI, Doc. 27 — Goa; pha doc 90, impressa p. 185), n.º 146: «*Ir. Benito de Goez, portugués, de la isla de Sant Miguel, de la Villa Franca, obispado de Angra, de 26 años, robusto, **de nueve meses de la Compañía***» — a **reentrada de Março de 1588** (Dehergne: «sorti pour devenir prêtre, il entre de nouveau en 1588»). Conclusão: entrou como irmão coadjutor no **noviciado de Goa**, em **Fevereiro de 1584**; saiu e reentrou em **Março de 1588**, outra vez no noviciado de Goa.",
+ "analise": [
+  {
+   "titulo": "As duas entradas, provadas",
+   "texto": "O catálogo de 1584, organizado por casas, põe-no na «Domus Probationis Goana» (n.º 116) com entrada em Fevereiro de 1584; o catálogo de 31-XII-1588 (n.º 146) mostra-o novamente noviço, com 9 meses de Companhia — reentrada em Março de 1588. Ambos contradizem a ideia de entrada em Portugal e fixam **Goa** como lugar."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "",
+ "evidencias": [
+  {
+   "citacao": "Documenta Indica, Doc. 35 — Catalogus sociorum Provinciae Indiae Orientalis, Dez. 1584 (pha doc 84, impressas pp. 620-623), secção «III. Domus Probationis Goana», n.º 116: «Benedictus de Gois — oppido Villa Franca, angrensis diaecesis in Lusitania — 23 annos natus — robustus — ingressus est anno 1584 mense Februario — officia domestica» — [p. 622 (PDF 672)](http://127.0.0.1:8765/doc/documenta-indica-documenta-indica-1583-1585/p672) · cabeça da secção [p. 619-620 (PDF 669)](http://127.0.0.1:8765/doc/documenta-indica-documenta-indica-1583-1585/p669)",
+   "comando": "pha page 84 672 --edited; pha page 84 669 --edited",
+   "o_que_prova": "entrada em Fevereiro de 1584 no noviciado de Goa (Domus Probationis Goana), como irmão coadjutor",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Documenta Indica, Doc. 27 — Catalogue of the Province of India, Goa, 31-XII-1588 (pha doc 90, impressa p. 185), n.º 146: «Ir. Benito de Goez, portugués, de la isla de Sant Miguel, de la Villa Franca, obispado de Angra, de 26 años, robusto, de nueve meses de la Compañía» — [p. 185 (PDF 266)](http://127.0.0.1:8765/doc/documenta-indica-documenta-indica-1588-1592/p266)",
+   "comando": "pha page 90 266 --edited",
+   "o_que_prova": "reentrada em Março de 1588 (9 meses de Companhia em 31-XII-1588), noviço em Goa",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 366 — sem lugar de entrada — [doc 65, p. 463](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p463)",
+   "comando": "pha page 65 463 --edited",
+   "o_que_prova": "Dehergne não regista o lugar",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

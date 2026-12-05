@@ -1,0 +1,34 @@
+{
+ "id": "deh-francisco-rodrigues",
+ "name": "Francisco Rodrigues",
+ "lugar": "não determinado",
+ "data": "",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Dehergne distingue vários homónimos e diz que **um deles** «N. à Lisbonne en 1677 et E. à Goa, 25 mars 1693 (Goa 27, 129v)». Não é possível fixar qual dos dois Franciscos Rodrigues embarcados (1694 e 1699) é este; por isso o lugar fica provável: Goa (Índia), onde teria entrado em 1693, antes de passar à vice-província da China.\n\n**Decisão (2026‑11‑25): indeterminado.** A entrada em **Goa a 25‑III‑1693** (Goa 27, 129v) é atribuída por Dehergne a «um deles», sem que se possa distinguir os dois Franciscos Rodrigues embarcados (1694 e 1699 — W 1339 e W 1414, ambos marcados por Wicki como «Doppelgänger»); o catálogo de Goa não está no arquivo. O lugar fica **não determinado**.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "A notícia do Dehergne (n.º 701) menciona dois missionários com este nome (embarcados em 1694 e 1699) e diz que «l'un d'eux est N. à Lisbonne en 1677 et E. à Goa, 25 mars 1693 (Goa 27, 129v)». A identificação do nosso `deh-francisco-rodrigues` com esse homónimo não está fixada; o lugar (Goa) é, por isso, provável e não certo."
+  },
+  {
+   "titulo": "Decisão: não determinado",
+   "texto": "**Decisão (2026‑11‑25): indeterminado.** A entrada em **Goa a 25‑III‑1693** (Goa 27, 129v) é atribuída por Dehergne a «um deles», sem que se possa distinguir os dois Franciscos Rodrigues embarcados (1694 e 1699 — W 1339 e W 1414, ambos marcados por Wicki como «Doppelgänger»); o catálogo de Goa não está no arquivo. O lugar fica **não determinado**."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Homonímia não resolvida. Dehergne cita Goa 27, 129v para a entrada de um dos dois Franciscos Rodrigues (Lisboa, 1677, E. Goa 25-III-1693), mas não fixa qual é o nosso. Fontes: Goa 27 (não digitalizado no SSD) e Lus. 13/15 (ausentes).",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 701 — «L'un d'eux est N. à Lisbonne en 1677 et E. à Goa, 25 mars 1693 (Goa 27, 129v)» — [doc 65, p. 263](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p263)",
+   "comando": "pha page 65 263 --edited",
+   "o_que_prova": "entrada em Goa, 25-III-1693, de um dos homónimos",
+   "forca": "candidata"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

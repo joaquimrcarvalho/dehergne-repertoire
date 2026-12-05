@@ -1,0 +1,54 @@
+{
+ "id": "deh-tome-aranha",
+ "name": "Tomé Aranha",
+ "lugar": "Évora (Colégio de Évora — noviciado)",
+ "data": "1707-01-20",
+ "confianca": "média",
+ "sugestao_tabela": "Évora — média",
+ "validacao": "",
+ "resumo": "**Atribuição a Évora (média).** Em **1711** estava no **Colégio de Évora**, a estudar **filosofia (1.º ano)**; o noviciado (1707‑09) terá sido feito lá — a continuidade noviciado → filosofia na mesma casa é o argumento. A alternativa seria **Santo Antão (Lisboa)**, que também tinha estudos; mas não há qualquer indício de mudança de casa entre 1707 e 1711. Fica **média** (não alta) porque nenhum catálogo de 1707‑08 (o do noviciado) está disponível para o confirmar; a data de entrada (20‑I‑1707) é, essa, documentada no catálogo de 1711.",
+ "analise": [
+  {
+   "titulo": "Decisão (resumo para o .cli)",
+   "texto": "**Decisão: Évora (Colégio de Évora — noviciado), 20‑I‑1707; confiança média — provável.** O catálogo de 1711 (ARSI Lus. 47, f. 133) diz: «Fr. Thomas Aranha, … natus 6 Jan. 1689, ingressus Societ. 20 Jan. 1707, … studet Philosophiae 1.º anni»; a página f. 133 é da secção de Évora. O noviciado (1707‑09) terá sido feito na mesma casa (não há catálogo de 1707‑08 para o confirmar); a alternativa Santo Antão (Lisboa) não tem qualquer indício de mudança."
+  },
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "A notícia do Dehergne não regista a data nem o lugar de entrada deste missionário, e não há cota de catálogo da província de Portugal que permita localizar o assento. Fica «não determinado»; a identificação da casa exigiria uma busca nominal nos catálogos ARSI da época (não datada) ou noutra fonte."
+  },
+  {
+   "titulo": "1711: entrada 20-I-1707; filosofia em Évora",
+   "texto": "**Catálogo de 1711 (Lus. 47): entrada 20‑I‑1707.** No índice de 1711 (f. 171) está «Fr. Thomas Aranha — 348»; no T1 (f. 133, imagem `133.jpg`), o assento de **Fr. Thomas Aranha** (n.º 347, na margem; o índice dá 348, numeração do T2) diz: «natus 6 Jan. 1689, ingressus Societ. **20 Jan. 1707**, … studet Philosophiae 1.º anni». A página f. 133 pertence à secção de **Évora** (1711 T1: Coimbra 120‑129, Évora 129v‑137), pelo que em 1711 estudava filosofia em **Évora**. A **casa do noviciado (1707‑09)** não fica documentada — Não há catálogo de 1707/1708 no SSD; o assento só dá a data de entrada. O lugar de entrada continua **não determinado**; Évora é apenas a casa de 1711 (filosofia)."
+  },
+  {
+   "titulo": "Évora, média: noviciado na mesma casa da filosofia",
+   "texto": "**Atribuição a Évora (média).** Em **1711** estava no **Colégio de Évora**, a estudar **filosofia (1.º ano)**; o noviciado (1707‑09) terá sido feito lá — a continuidade noviciado → filosofia na mesma casa é o argumento. A alternativa seria **Santo Antão (Lisboa)**, que também tinha estudos; mas não há qualquer indício de mudança de casa entre 1707 e 1711. Fica **média** (não alta) porque nenhum catálogo de 1707‑08 (o do noviciado) está disponível para o confirmar; a data de entrada (20‑I‑1707) é, essa, documentada no catálogo de 1711."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Dehergne sem «E.» (entrada) e sem cota de catálogo português. Notícia: Aranha, Tomé (port.) P. 45 Emb. 14 mars 1716 sur le S. Ana pour Macao (W 1605). A. Macao 31 août 1716., dirigé sur la Cochinchine. M. «in via», le 7 mai 1717 (HS 50, 102v) ou le 17 mai, en vue de la Cochinchine où il se rendait, dans un nau — busca nominal possível nos catálogos ARSI do século XVII/XVIII, mas sem data de entrada que a oriente.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 45 — sem data nem lugar de entrada — [doc 65, p. 53](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p53)",
+   "comando": "pha page 65 53 --edited",
+   "o_que_prova": "Dehergne não regista a entrada",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "*Sinica Franciscana*, vol. V (ed. 1954), p. 737, n. 4 (carta de 1717; PDF p. 757): «P. Thomas Aranha SI qui prope oram Cochinchinae **17 maii 1717 naufragio occubuit**, cf. Pfister, Notices, 643, n. 2; De Vincentiis, Documenti e titoli, 270» (o Dehergne cita «SF V, 687»; a nota está na p. 737).",
+   "comando": "open \"/tmp/sf5.pdf\"  # Sinica Franciscana V (1954), PDF p. 757 = impressa 737, n. 4",
+   "o_que_prova": "morte no naufrágio de 17-V-1717 ao largo da Cochinchina (confirma a data); não dá o lugar de entrada",
+   "forca": "direta"
+  },
+  {
+   "citacao": "ARSI, *Lus. 47*, catálogo de 1711, f. 133 (imagem `133.jpg`): «Fr. Thomas Aranha, … natus 6 Jan. 1689, ingressus Societ. 20 Jan. 1707, … studet Philosophiae 1.º anni»; índice de 1711, f. 171: «Fr. Thomas Aranha — 348».",
+   "comando": "open \"/Volumes/ARSI/ARSI Lusitania/v2-2025-01-19/LUS. 47/133.jpg\"",
+   "o_que_prova": "entrada na Companhia a 20-I-1707; em 1711 estuda filosofia em Évora; casa do noviciado não indicada",
+   "forca": "direta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

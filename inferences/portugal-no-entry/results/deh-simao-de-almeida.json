@@ -1,0 +1,46 @@
+{
+ "id": "deh-simao-de-almeida",
+ "name": "Simão de Almeida",
+ "lugar": "não determinado",
+ "data": "1746-03-18",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Não está no registo dos entrantes da província (BNP, Pombalina 231): o bloco S (ff. 205r-206v; imagens 415-418) foi lido integralmente e **não tem nenhuma entrada datada de 1746** — a série salta de 1745 para 1747, tal como no bloco L. A data de entrada do Dehergne vem do catálogo romano da missão da China (JS 134, 441v), não do registo provincial. Entrada posterior a 27-IV-1735 e vocação missionária (China, 1747; Macau, 1751): compatível com o noviciado de Arroios (Lisboa), cujos noviços o registo não inclui — hipótese, não prova.\n\n**Pombalina 231, doc 251, secção S (p. 417):** a série de 1740‑1747 tem «Simão Ant.º» (Lisboa, 8‑VIII‑1740), «Simão Coutinho» (Évora, 12‑II‑1745) e «Simão Baratta» (Évora, 27‑XI‑1745) — e **salta para 1747**, sem nenhum assento de **18‑III‑1746**. O nosso Simão de Almeida (Viseu, b. 1718) **não está** no registo provincial; a data de entrada vem do catálogo romano da China (JS 134, 441v). A hipótese do noviciado de Arroios continua sem prova.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "O bloco S do registo BNP 231 vai de 1712 a 1755, mas não tem assento de 1746 (1745 → 1747). A ausência, a data de entrada vinda de JS 134 e o destino missionário apontam para o noviciado de Arroios (missões), cujo registo está nas Zusätze do ARSI Lus. 48/49 (não digitalizadas)."
+  },
+  {
+   "titulo": "Pombalina 231 (doc 251): sem assento em 1746",
+   "texto": "**Pombalina 231, doc 251, secção S (p. 417):** a série de 1740‑1747 tem «Simão Ant.º» (Lisboa, 8‑VIII‑1740), «Simão Coutinho» (Évora, 12‑II‑1745) e «Simão Baratta» (Évora, 27‑XI‑1745) — e **salta para 1747**, sem nenhum assento de **18‑III‑1746**. O nosso Simão de Almeida (Viseu, b. 1718) **não está** no registo provincial; a data de entrada vem do catálogo romano da China (JS 134, 441v). A hipótese do noviciado de Arroios continua sem prova."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Ausente do bloco S do registo BNP 231 (ff. 205r-206v; imagens 415-418), que não tem qualquer entrada de 1746. Dehergne cita JS 134, 441v (catálogo romano da China) para a entrada. Hipótese: noviciado de Arroios (Lisboa), 1746; confirmar nas Zusätze do Lus. 48/49.",
+ "evidencias": [
+  {
+   "citacao": "BNP, Pombalina 231, secção S (doc 251), [p. 417](http://127.0.0.1:8765/doc/jesuit-catalogues-pombalina-231-bnp-pombalina-231-catalogo-dos-sojeitos-1711-1758/p417): Simão Ant.º (1740), Simão Coutinho (1745), Simão Baratta (1745) — sem Simão de Almeida em 18-III-1746.",
+   "comando": "pha page 251 417 --raw",
+   "o_que_prova": "o registo provincial não tem assento de Simão de Almeida em 1746 (salta de 1745 para 1747)",
+   "forca": "contrária"
+  },
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 27 — «N. 25 déc. 1718, Vizeu -E. 18 mars 1746 (JS 134, 441v)» — [doc 65, p. 48](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p48)",
+   "comando": "pha page 65 48 --edited",
+   "o_que_prova": "data de entrada vinda do catálogo da China",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "Noviciado de Arroios (Lisboa), para as missões, fundado em 1705; em 1749 tinha 23 noviços (doc 129 p. 86 e pp. 92-93; doc 64 pp. 32-36)",
+   "comando": "pha page 129 86 --edited; pha page 64 34 --edited",
+   "o_que_prova": "existência e âmbito do noviciado de Arroios",
+   "forca": "contexto"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

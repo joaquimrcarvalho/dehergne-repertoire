@@ -1,0 +1,89 @@
+# Lugares (paróquias) da Comarca de Viseu — Corografia de Carvalho da Costa
+
+Fonte: doc 339, TRATADO V — «Da Comarca da Cidade de Vizeu» (pp. 657‑696), ed. 1868.
+Só os nomes dos lugares (oragos retirados), por ordem alfabética. Grafias conforme o OCR.
+
+- Aguas boas
+- Alcafaches
+- Alcofra
+- Arcuzello
+- Aroens
+- Azurara
+- Barreyros
+- Beijos
+- Bio de Moinhos
+- Boa Aldeya
+- Bodiosa
+- Cabanaes
+- Calde
+- Campia
+- Carvalhal de Vermilhos
+- Carvíilhaens
+- Cassurraens
+- Castellãos
+- Cepoens
+- Cezuris
+- Cota
+- Couto de bayxo
+- Couto de cima
+- Covas de Rio
+- Covello de Payva
+- Cunha alta
+- Destrir
+- Ermil
+- Esmolfe
+- Espinho
+- Fail
+- Ferreyros
+- Figueyredo das Donas
+- Figueyredo de Alva
+- Forles
+- Fornello
+- Fornos de Maceyradaõ
+- Fraguzella
+- Framinhaõ
+- Freyxiosa
+- Gwidal
+- Insoa
+- Junqueyra
+- Ladajjio
+- Lasinde
+- Lobaõ
+- Lobelhe do Mato
+- Mamouros
+- Manhouce
+- Mareco
+- Mesquitella
+- Mioma
+- Molellos
+- Molledo
+- Mosteyrinho
+- Muymenta
+- Passos
+- Pepin
+- Pessegueyro
+- Pindello
+- Pindo
+- Povoa de Cervaes
+- Queyriga
+- Quintella
+- Reygoso
+- Ribaseita
+- Ribolhos
+- Roquas
+- Santar
+- Sarrazes
+- Sever
+- Silgueyros
+- Silva Escura
+- Sobral
+- Souto
+- Tonda
+- Tondella
+- Trancozello
+- Vaizea
+- Varziellas
+- Ventosa
+- Villa Boa
+- Villa Cova
+- Villa da Igreja

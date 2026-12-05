@@ -1,0 +1,66 @@
+{
+ "id": "deh-manuel-cortese",
+ "name": "Manuel Cortese",
+ "lugar": "Macau (Colégio de Macau)",
+ "data": "1641",
+ "confianca": "alta",
+ "sugestao_tabela": "Macau — alta",
+ "validacao": "MACAU, ALTA. Nasceu em Macau, é da província do Japão e entrou em 1641 (9 anos em 1650; 13 em 1654). Não havia noviciado no Japão (sem casas desde 1614) e a relação de 1646 diz que o Colégio de Macau é «cabeça e seminário, donde se crião os sujeitos de Japão» (doc 18, p. 1099); Schütte nota que não há catálogos próprios da província do Japão entre 1635 e 1648 (doc 18, p. 1103). A entrada em Macau é, por isso, a conclusão estrutural; Goa exigiria uma transferência posterior sem indício.",
+ "resumo": "Macau (Colégio de Macau), 1641; confiança alta. Dehergne (n.º 202) diz «N. de portugais à Macao — E. 1641», sem lugar. O catálogo do Japão de 1650 (Schütte, MHJ, p. 1126) dá «P. Emmanuel Cortese, Lusitanus, natus Amacai … Fuit in Societate annos 9» — entrada em 1641; o de 1654 (p. 1158) confirma (13 anos). A província do Japão não tinha noviciado (perdera as casas em 1614) e a formação fazia-se no Colégio de Macau, «cabeça e seminário» da província. Nascido em Macau e macaísta, a entrada em Macau é a conclusão estrutural; Goa (onde está em 1653) exigiria uma transferência sem indício.",
+ "analise": [
+  {
+   "titulo": "Decisão (resumo para o .cli)",
+   "texto": "**Decisão: Macau (Colégio de Macau), 1641; confiança alta.** Macau (Colégio de Macau), 1641; confiança alta. Dehergne (n.º 202) diz «N. de portugais à Macao — E. 1641», sem lugar. O catálogo do Japão de 1650 (Schütte, MHJ, p. 1126) dá «P. Emmanuel Cortese, Lusitanus, natus Amacai … Fuit in Societate annos 9» — entrada em 1641; o de 1654 (p. 1158) confirma (13 anos). A província do Japão não tinha noviciado (perdera as casas em 1614) e a formação fazia-se no Colégio de Macau, «cabeça e seminário» da província. Nascido em Macau e macaísta, a entrada em Macau é a conclusão estrutural; Goa (onde está em 1653) exigiria uma transferência sem indício."
+  },
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Dehergne: «Cortese, Manuel (macaïste) — N. de portugais à Macao -E. 1641». Sem cota nem lugar. Nascido em Macau e conhecido como «macaísta», é provável que tenha entrado na Companhia no Oriente (Macau ou Goa), não em Portugal."
+  },
+  {
+   "titulo": "MHJ: província do Japão, entrada em 1641 — casa não declarada",
+   "texto": "**MHJ (Schütte), província do Japão:** no catálogo de **1650** (doc 18, [p. 1126](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p1126)) é «P. Emmanuel Cortese, Lusitanus, **natus Amacai**, … **Fuit in Societate annos 9**» (→ entrada em 1641); no de **1654** (doc 18, [p. 1158](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p1158)) «P. Emmanuel Cortesius, Lusitanus, **Amacaensis**, … **Fuit in Societate annos 13**» (→ 1641). Confirma a data e a província (Japão/Macau), mas **não diz onde fez o noviciado**. Nascido em Macau e «macaísta», e com o noviciado da província do Japão em Macau, a entrada em **Macau** é a hipótese mais provável; Goa (onde está na missão em 1653, Goa 27, 63) é a alternativa. Sem documento que nomeie a casa, fica **não determinado**."
+  },
+  {
+   "titulo": "Schütte: sem catálogos do Japão em 1635‑1648; Macau é a casa de formação",
+   "texto": "**Verificação no Schütte:** não há catálogos próprios da província do Japão entre **1635 e 1648** — «Ab anno 1635 usque ad annum 1648 Catalogi (proprie dicti) Provinciae Japonicae omnino deesse videntur» (doc 18, [p. 1103](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p1103)); e a relação de 1646 diz que os sujeitos da província do Japão residem no **Colégio de Macau**, «cabeça e seminário, donde se crião os sujeitos de Japão» (doc 18, [p. 1099](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p1099)). O Japão não tinha noviciado (não tinha casas desde 1614); a formação da província fazia-se em Macau. Como Cortese nasceu em Macau, é da província do Japão e entrou em 1641 (9 anos em 1650, 13 em 1654), a entrada em **Macau** é a conclusão estrutural — confiança **alta**: não havia noviciado no Japão e a formação da província fazia-se em Macau; não há catálogo de 1641, mas a estrutura da província força a conclusão. Goa (onde está em 1653) exigiria uma transferência posterior, para a qual não há indício."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Sem cota de catálogo português; a notícia não indica o lugar. Hipótese: entrada no Oriente (Macau/Goa), 1641. Fontes a procurar: catálogos de Goa/Macau (não digitalizados).",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 202 — sem lugar de entrada — [doc 65, p. 100](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p100)",
+   "comando": "pha page 65 100 --edited",
+   "o_que_prova": "Dehergne não regista o lugar",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "Schütte, *Monumenta Historica Japoniae I* (doc 18), [p. 1126](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p1126) — catálogo da província do Japão (Manuel Cortese/Cortesius).",
+   "comando": "pha page 18 1126 --edited",
+   "o_que_prova": "1650: «natus Amacai… Fuit in Societate annos 9» → entrada em 1641",
+   "forca": "contextual"
+  },
+  {
+   "citacao": "Schütte, *Monumenta Historica Japoniae I* (doc 18), [p. 1158](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p1158) — catálogo da província do Japão (Manuel Cortese/Cortesius).",
+   "comando": "pha page 18 1158 --edited",
+   "o_que_prova": "1654: «Amacaensis… Fuit in Societate annos 13» → entrada em 1641",
+   "forca": "contextual"
+  },
+  {
+   "citacao": "Schütte, *Monumenta Historica Japoniae I* (doc 18), [p. 1103](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p1103) — verificação sobre a província do Japão/Macau.",
+   "comando": "pha page 18 1103 --edited",
+   "o_que_prova": "não há catálogos próprios da província do Japão entre 1635 e 1648",
+   "forca": "contextual"
+  },
+  {
+   "citacao": "Schütte, *Monumenta Historica Japoniae I* (doc 18), [p. 1099](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p1099) — verificação sobre a província do Japão/Macau.",
+   "comando": "pha page 18 1099 --edited",
+   "o_que_prova": "o Colégio de Macau é «cabeça e seminário, donde se crião os sujeitos de Japão»",
+   "forca": "contextual"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "deh-francisco-cabral",
+ "name": "Francisco Cabral",
+ "lugar": "Goa (Noviciado de Goa)",
+ "data": "1554-12 (pouco depois de 15-XII-1554)",
+ "confianca": "alta",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Resolvido com a *Documenta Indica*: entrou como noviço **em Goa, pouco depois de 15-XII-1554**. **1)** Carta do P. Baltasar Dias ao P. Jacóbo Mirón, **Goa, 4-I-1555** (DI, Doc. 38; pha doc 69, p. 296, impressa p. 210): «*Também depois que escrevi recebi um mancebo, filho de Aires Pires Cabral, desembargador. Chama-se Francisco Cabral, muito conhecido em Coimbra dos Padres e Irmãos… Está agora nos Exercícios*». **2)** Catálogo de Goa, **21-31-XII-1555** (DI, Doc. 72; pha doc 69, p. 497, impressa p. 411): «Francisco Cabral» entre os **Novicios**; nota do editor: «*Ingressus erat Societatem paulo post 15 Dec. 1554, ita ut modo primum annum novitiatus absolveret*». **3)** Carta de Goa, 15-XII-1555 (DI, Doc. 67; pha doc 69, p. 461): «*Francisco Cabral, estudante de Coimbra, filho de Aires Pires Cabral, o qual cá recebeo o P. Baltasar Diaz*». **4)** Catálogo da província da Índia, **Dez. 1557** (DI, Doc. 118; pha doc 69, p. 872, impressa p. 786): «Francisquo Cabral» já entre os irmãos que «tem feitos os votos e acabado o tempo da noviciaria». Dehergne (doc 65, p. 78) dá «E. déc. 1554» sem lugar e «A. Goa, 1558 (Goa 24, 3)» — mas os documentos acima mostram-no em Goa já em Dez. 1554/1555, pelo que a data de 1558 não pode ser a primeira chegada.",
+ "analise": [
+  {
+   "titulo": "As primeiras notícias em Goa",
+   "texto": "Baltasar Dias recebe-o em Goa depois de 15-XII-1554 («depois que escrevi recebi um mancebo…»); em 21-31-XII-1555 está na lista dos noviços de Goa (com a nota de que entrou pouco depois de 15-XII-1554, estando a acabar o primeiro ano de noviciado); em 15-XII-1555 é «estudante de Coimbra… recebido pelo P. Baltasar Dias»; em Dez. 1557 já acabou o noviciado. A indicação «A. Goa, 1558» do Dehergne (Goa 24, 3) terá outra explicação (possivelmente a ordenação sacerdotal de 1558, que Dehergne também data de 1558). A entrada é, sem dúvida, em Goa."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "",
+ "evidencias": [
+  {
+   "citacao": "Documenta Indica, Doc. 38 — P. Baltasar Dias S.J. ao P. Jacóbo Mirón, Goa, 4-I-1555 (pha doc 69, p. 296; impressa p. 210), §2: «Também depois que escrevi recebi um mancebo, filho de Aires Pires Cabral, desembargador. Chama-se Francisco Cabral, muito conhecido em Coimbra dos Padres e Irmãos… Está agora nos Exercícios» — [doc 69, p. 296](http://127.0.0.1:8765/doc/documenta-indica-documenta-indica-1553-1557/p296)",
+   "comando": "pha page 69 296 --edited",
+   "o_que_prova": "recebido como noviço em Goa em fins de Dez. 1554",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Documenta Indica, Doc. 72 — catálogo de Goa, 21-31-XII-1555 (pha doc 69, p. 497; impressa p. 411): «Francisco Cabral» entre os Novicios; nota: «Ingressus erat Societatem paulo post 15 Dec. 1554, ita ut modo primum annum novitiatus absolveret» — [doc 69, p. 497](http://127.0.0.1:8765/doc/documenta-indica-documenta-indica-1553-1557/p497)",
+   "comando": "pha page 69 497 --edited",
+   "o_que_prova": "noviço em Goa em Dez. 1555, entrado pouco depois de 15-XII-1554",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Documenta Indica, Doc. 67 — Goa, 15-XII-1555 (pha doc 69, p. 461; impressa p. 375): «Francisco Cabral, estudante de Coimbra, filho de Aires Pires Cabral, o qual cá recebeo o P. Baltasar Diaz» — [doc 69, p. 461](http://127.0.0.1:8765/doc/documenta-indica-documenta-indica-1553-1557/p461)",
+   "comando": "pha page 69 461 --edited",
+   "o_que_prova": "recebido em Goa pelo P. Baltasar Dias; estudante de Coimbra",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Documenta Indica, Doc. 118 — Catalogus sociorum Provinciae Indicae, Dez. 1557 (pha doc 69, p. 872; impressa p. 786): «Francisquo Cabral» entre os irmãos que já fizeram os votos e acabaram o noviciado — [doc 69, p. 872](http://127.0.0.1:8765/doc/documenta-indica-documenta-indica-1553-1557/p872)",
+   "comando": "pha page 69 872 --edited",
+   "o_que_prova": "noviciado concluído até Dez. 1557 (coerente com entrada em Dez. 1554)",
+   "forca": "contexto"
+  },
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 125 — sem lugar de entrada — [doc 65, p. 460](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p460)",
+   "comando": "pha page 65 460 --edited",
+   "o_que_prova": "Dehergne não regista o lugar",
+   "forca": "indireta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

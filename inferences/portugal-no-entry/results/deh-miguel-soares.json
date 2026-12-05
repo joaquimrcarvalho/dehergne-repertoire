@@ -1,0 +1,46 @@
+{
+ "id": "deh-miguel-soares",
+ "name": "Miguel Soares",
+ "lugar": "não determinado",
+ "data": "1578",
+ "confianca": "nenhuma",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "Dehergne: «N. Santarem, 1552 -E. 1578 (JS 25, 33v: Soarus)» — cota do catálogo do Japão. A cota Lus. 19, 110 é da profissão em Macau (1598), não da entrada. Sem catálogo português de 1578 no SSD.\n\n**MHJ (Schütte), catálogos do Japão:** aparece como irmão nas listas de 1580‑1590s — «El Her. Miguel Soares, Português» ([p. 142](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p142)), «Ir. Miguel Soares» em Funai ([p. 154](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p154)), entre os «Irmãos de Europa» ([p. 211](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p211)) — e, já padre, no catálogo de 1596/97: «P. Miguel Soares, Portugués, del distrito de la villa de Santarém, de 41 años de edad, robusto, de 15 años de la Compañía… Es procurador de Japón en el puerto de la China» ([p. 348](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p348)). Confirma o percurso no Japão, mas **não dá a casa de entrada**; não há catálogo português de 1578 no SSD.",
+ "analise": [
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Dehergne: «N. Santarem, 1552 -E. 1578 (JS 25, 33v: Soarus)» — cota do catálogo do Japão. A cota Lus. 19, 110 é da profissão em Macau (1598), não da entrada. Sem catálogo português de 1578 no SSD."
+  },
+  {
+   "titulo": "MHJ: irmão no Japão (1580s-1590s), sem casa de entrada",
+   "texto": "**MHJ (Schütte), catálogos do Japão:** aparece como irmão nas listas de 1580‑1590s — «El Her. Miguel Soares, Português» ([p. 142](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p142)), «Ir. Miguel Soares» em Funai ([p. 154](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p154)), entre os «Irmãos de Europa» ([p. 211](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p211)) — e, já padre, no catálogo de 1596/97: «P. Miguel Soares, Portugués, del distrito de la villa de Santarém, de 41 años de edad, robusto, de 15 años de la Compañía… Es procurador de Japón en el puerto de la China» ([p. 348](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p348)). Confirma o percurso no Japão, mas **não dá a casa de entrada**; não há catálogo português de 1578 no SSD."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne._",
+ "nao_encontrado": "Sem cota portuguesa para a entrada; a cota Lus. 19 é da profissão. Fica indeterminado.",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire des Jésuites de Chine (doc 65), notícia n.º 798 — sem lugar de entrada — [doc 65, p. 294](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p294)",
+   "comando": "pha page 65 294 --edited",
+   "o_que_prova": "Dehergne não regista o lugar",
+   "forca": "indireta"
+  },
+  {
+   "citacao": "Schütte, *Monumenta Historica Japoniae I* (doc 18), [p. 142](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p142).",
+   "comando": "pha page 18 142 --edited",
+   "o_que_prova": "lista de irmãos: «El Her. Miguel Soares, Português»",
+   "forca": "contextual"
+  },
+  {
+   "citacao": "Schütte, *Monumenta Historica Japoniae I* (doc 18), [p. 348](http://127.0.0.1:8765/doc/schute-monumenta-historica-japonica-schutte-medina-mon-hist-japoniae-1553-1654/p348).",
+   "comando": "pha page 18 348 --edited",
+   "o_que_prova": "catálogo de 1596/97: P. Miguel Soares, de Santarém, 41 anos, 15 de Companhia, procurador do Japão",
+   "forca": "contextual"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}

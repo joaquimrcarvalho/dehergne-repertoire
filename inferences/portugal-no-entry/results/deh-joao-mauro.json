@@ -1,0 +1,40 @@
+{
+ "id": "deh-joao-mauro",
+ "name": "João Mauro",
+ "lugar": "Lisboa",
+ "data": "1698-01-22",
+ "confianca": "alta",
+ "sugestao_tabela": "",
+ "validacao": "",
+ "resumo": "A notícia do Dehergne para «João Mauro» (n.º 535a) é, segundo o próprio, «le P. João Mourão, mal écrit» — ou seja, o missionário João Mourão, cuja entrada está registada: **Lisboa, 22 de Janeiro de 1698** (Goa 27, 129v), na notícia n.º 577. O registo da base já tem essa entrada em `deh-joao-mourao`; `deh-joao-mauro` é a forma abreviada/errada do mesmo nome (nome chinês «Mo»).",
+ "analise": [
+  {
+   "titulo": "Decisão (resumo para o .cli)",
+   "texto": "**Decisão: Lisboa, 22‑I‑1698; confiança alta.** Dehergne (n.º 535a) diz que «João Mauro» é «le P. João Mourão, mal écrit»; a notícia do mesmo Mourão (n.º 577) regista a entrada em Lisboa a 22 de Janeiro de 1698 (Goa 27, 129v)."
+  },
+  {
+   "titulo": "A entrada na Companhia",
+   "texto": "Dehergne identifica expressamente «João Mauro» com «João Mourão» (notícia 535a: «Nous pensons qu'il s'agit du P. João Mourão, mal écrit»). A notícia de Mourão (577) dá a entrada: «E. 22 janv. 1698, Lisbonne (Goa 27, 129v)». Trata-se, portanto, de Lisboa — com a reserva de uma duplicação de registos (deh-joao-mauro e deh-joao-mourao) a limpar na base."
+  }
+ ],
+ "biografia": "_a completar com a notícia do Dehergne (n.º 577)._",
+ "nao_encontrado": "",
+ "evidencias": [
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 535a — «Mauro, João (port.) P. 535a Mo (M 443, 669: arr. en 1710). Nous pensons qu'il s'agit du P. João Mourão, mal écrit» — [doc 65, p. 209](http://127.0.0.1:8765/doc/reference-works-joseph-dehergne-1973-repertoire-des-jesuites-de-chine-de-1542-a-1800/p209)",
+   "comando": "pha page 65 209 --edited",
+   "o_que_prova": "identificação com João Mourão",
+   "forca": "direta"
+  },
+  {
+   "citacao": "Dehergne, Répertoire (doc 65), notícia n.º 577 — «Mourão, João… N. Vila de Chaves, 2 août 1681 -E. 22 janv. 1698, Lisbonne (Goa 27, 129v)»",
+   "comando": "python3 tools/packet.py deh-joao-mourao",
+   "o_que_prova": "entrada em Lisboa, 22-I-1698",
+   "forca": "direta"
+  }
+ ],
+ "refs_obsidian": [
+  "[[0 Portugal no entry]]",
+  "[[Portugal no entry - sem lugar na BD]]"
+ ]
+}
