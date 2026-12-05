@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=263
+kleio$gacto2.str/translations=267
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-175
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-a/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs="""
@@ -17,6 +17,11 @@ kleio$gacto2.str/translations=263
                Encyclopedia, Mário Santiago de Carvalho,
                Simone Guidi (eds.), doi = “10.5281/zenodo.3355406”,
                URL = http://www.conimbricenses.org/encyclopedia/aigenler-adam, latest revision: July, 30th, 2019
+
+      Golvers, N. (2017). Scientific books and individual curricula among Jesuit Indipetae in Portugal 
+               and China (17th–18th cent.). 
+               Evphrosyne: Revista de Filologia Clássica, 45, 205-. 
+               https://doi.org/10.1484/J.EUPHR.5.125177
 
 
       """
@@ -255,15 +260,23 @@ kleio$gacto2.str/translations=263
             ls$jesuita-estatuto/Padre
             ls$nome/Albericus
             ls$nome/Albéric
-            ls$nascimento/Dorenbüren#ILOC/15860500
-            ls$jesuita-entrada/?/16051105
+            ls$nascimento/Dornbin%Dorenbüren#@wikidata:Q171219/15860500
+            ls$jesuita-entrada/Landesberg%?#@wikidata:Q494299 Golvers, 2017, p.208 n.9/16051105
             ls$embarque/S. Carlos#segundo Wicky/16180416
             ls$wicky/658/16180416
             ls$wicky-viagem/57/16180400#meados do mês, 16180416 segundo Dehergne
             ls$jesuita-votos/4V/16150705
             ls$jesuita-votos-local/Verdun# @wikidata:Q154748 (Verdun, Meuse) ou wikidata:Q1368088 (Verdun, Ariège)/16150705
             ls$morte/[No mar, a caminho da China]/16180000
-            ls$dehergne/11/obs=Alberich, Johann (allem.) P. 11 Albertcus., Pf.: Albéric. N. mai 1586, Dorenbüren -E. 5 nov. 1605 (G. Sup. 21, 6). Emb. 16 avril 1618 pour la Chine (W 658). V. 5 juill. 1615 «Virduni», Verdun, pr. (Gai. 3, 11). M. en mer, 1618. Pf. 114.
+            ls$dehergne/11/obs="""
+               Alberich, Johann (allem.) P. 11 Albertcus., Pf.: Albéric.
+               N. mai 1586, Dorenbüren
+               -E. 5 nov. 1605 (G. Sup. 21, 6).
+               Emb. 16 avril 1618 pour la Chine (W 658).
+               V. 5 juill. 1615 «Virduni», Verdun, pr. (Gai. 3, 11).
+               M. en mer, 1618.
+               Pf. 114.
+               """
 
          n$Francisco Alberto/id=deh-francisco-alberto
             ls$nacionalidade/Portugal
@@ -722,7 +735,7 @@ kleio$gacto2.str/translations=263
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
             ls$nome/Sebastião de Almeyda
-            ls$nascimento/Lagéas#Lajes? Há várias terras com este nome ILOC/16220000
+            ls$nascimento/Lajes, Seia%Lagéas# @wikidata:Q1800786 'Lágeas, concelho de Seia' Rodrigues, Companhia de Jesus: Portugal e Missões (1935) p.47 n.11/16220000
             ls$jesuita-entrada/Goa# @wikidata:Q1171/16370000
             ls$embarque/S. Pedro de Alcântara/16650420
             ls$wicky/1068/16650420
@@ -776,7 +789,7 @@ kleio$gacto2.str/translations=263
          n$Domingos Álvares/id=deh-domingos-alvares
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Padre
-            ls$nascimento/Lanhoso, diocese de Braga%deve ser Póvoa do Lanhoso @wikidata:Q551689, mas também há a freguesia do Lanhoso wikidata:Q1805492, a qual se referirá?/16510000
+            ls$nascimento/Lanhoso, diocese de Braga%deve ser Póvoa do Lanhoso#@wikidata:Q551689, mas também há a freguesia do Lanhoso wikidata:Q1805492, a qual se referirá?/16510000
             ls$jesuita-entrada/Lisboa# @wikidata:Q597/16710000
             ls$embarque/Sto. António/16800404
             ls$wicky/1193/16800404
@@ -1627,7 +1640,35 @@ kleio$gacto2.str/translations=263
             ls$wicky/1067/16650420
             ls$wicky-viagem/93/16650420
             rel$institucional/Substitui/Manuel Mendes/deh-joao-antonio-de-azevedo-ref1/data=16920000
-            ls$dehergne/58/obs=Azevedo, João Antonio de (port.) P. 58 Emb. 20 avril 1665 sur le S. Pedro de Alcântara (W 1067) pas pour la Chine. En 1692, il remplace le P. Emmanuel Mendes à Nanchang (Nan-tch'ang fou) du Kiangsi (prétend JA 49-V-22 f° 168). Une confusion avec le P. J.A. Arnedo, lui aussi au Kiangsi, ne nous semble pas exclue. La notice serait alors à supprimer.
+            ls$dehergne/58/obs="""
+               Azevedo, João Antonio de (port.) P. 58
+               Emb. 20 avril 1665 sur le S. Pedro de Alcântara (W 1067) pas pour la
+                  Chine.
+               En 1692, il remplace le P. Emmanuel Mendes à Nanchang (Nan-tch'ang fou)
+                  du Kiangsi (prétend JA 49-V-22 f° 168).
+               Une confusion avec le P. J.A. Arnedo, lui aussi au Kiangsi, ne nous
+                  semble pas exclue.
+               La notice serait alors à supprimer.
+               """
+            atr$nota/jrc/2026-12-01/obs="""Verified JA 49-V-22 fº 168 "Ânua de Nan Chám de 1692" 
+                       says that in the end pf 1691 father Manuel Mendes
+                       went to Shanghai "Xam Hay" and "entrou o Padre João
+                       António de Azevedo" (clear handwriting) "o qual
+                       entrou na quella igreja com a entrada do anno 1692"
+                       There is also the signature of the Ânua in
+                       clear handwriting "João Antônio de Azevedo" f.170v
+                       But this manuscript is a later copy of the ânua.
+                       So it may be a copist error. 
+                       Futher on the manuscript(f. 177v)
+                       "Pontos para annua do anno de 1691 da Provincia de Chê Kiam" 
+                       has "Os pontos das annuas do anno 1685 athé o anno 1690 se mandarão a Padre 
+                       João Antonio Arnedo, que era naquele tempo o Compositor da annuas  
+                       - seguem se agora os pontos dos annos 1691 e 1692" 
+                       está claramente Arnedo not Azevedo. So this implies that
+                       the signature of Azevedo on the 1692 Ânua is a copist error.
+                       And so is the information that a João António de Azevedo
+                       replaced Manuel Mendes in Nanchang in 1692.
+                       """
 
             referido$Manuel Mendes/id=deh-joao-antonio-de-azevedo-ref1/obs=Dehergne 545
                ls$nome/Emanuel Mendes
@@ -1676,7 +1717,17 @@ kleio$gacto2.str/translations=263
             ls$jesuita-votos/4V/16850202
             ls$jesuita-votos-local/Goa (casa professa)# @wikidata:Q1171/16850202
             ls$morte/?/16920804#ou 16920605/obs=On le dit M. le 4 août 1692 « in Resid. Sineu » (HS 50, 38), où on a voulu lire « Sinensi », dans une résidence de Chine. Ne serait-ce pas plutôt Sinoa (Sin-Houa), ancien nom de Hué? Un autre catalogue de défunts, retenu par Pf. 981, le fait mourir le 5 juin 1692, et le croit venu en Chine.
-            ls$dehergne/61/obs=Azevedo, Mauro de (port.) P. 61 N. Celorico, 1647 -E. Goa, 1666 (Goa 25, 318v). On le dit M. le 4 août 1692 «in Resid. Sineu» (HS 50, 38), où on a voulu lire «Sinensi», dans une résidence de Chine. Ne serait-ce pas plutôt Sinoa (Sin-Houa), ancien nom de Hué? Un autre catalogue de défunts, retenu par Pf. 981, le fait mourir le 5 juin 1692, et le croit venu en Chine. Le catal. de Japon 1692 (JS 25) n'en parle pas. Il semble être resté aux Indes, où il fait ses V. à la maison professe de Goa, pr., 2 févr. 1685 (Lus. 10, 218). N'est plus au catal. de Goa 1694. — Pf. 981.
+            ls$dehergne/61/obs="""
+            Azevedo, Mauro de (port.) P. 61
+            N. Celorico, 1647
+            - E. Goa, 1666 (Goa 25, 318v).
+            On le dit M. le 4 août 1692 «in Resid. Sineu» (HS 50, 38), où on a voulu lire «Sinensi», dans une résidence de Chine.
+            Ne serait-ce pas plutôt Sinoa (Sin-Houa), ancien nom de Hué?
+            Un autre catalogue de défunts, retenu par Pf. 981, le fait mourir le 5 juin 1692, et le croit venu en Chine.
+            Le catal. de Japon 1692 (JS 25) n'en parle pas.
+            Il semble être resté aux Indes, où il fait ses V. à la maison professe de Goa, pr., 2 févr. 1685 (Lus. 10, 218).
+            N'est plus au catal. de Goa 1694.
+            — Pf. 981."""
 
          n$Lodovico Azzi/id=deh-lodovico-azzi
             ls$nacionalidade/Itália
