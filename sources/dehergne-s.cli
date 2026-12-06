@@ -1217,7 +1217,18 @@ kleio$gacto2.str/translations=214
             ls$profissao/Boticário
             ls$profissao/Médico
             ls$estadia/China# @wikidata:Q148/1768#cerca de, voluntaria-se para as missões da China como médico
-            ls$dehergne/771/obs=Silva (Sylva), Manuel de (port.) (II) fr. coadj. 771 N. Tomar, 6 mai 1726 -E. 6 août 1747 (Lus. 48, 364). Demande la Chine., emb. 1751 (W 2005 dit: pour le Japon), pharmacien., volontaire, vers 1768, pour les missions de Chine comme médecin (Krahl, 132). Un homonyme, N. Coïmbre, 13 déc. 1697, E. 29 mars 1712, M. 1 déc. 1771 à Castelgandolfo (HS 53a, 185).
+            ls$dehergne/771/obs="""
+               Silva (Sylva), Manuel de (port.) (II) fr. coadj. 771
+               N. Tomar, 6 mai 1726
+               -E. 6 août 1747 (Lus. 48, 364).
+               Demande la Chine.,
+               emb. 1751 (W 2005 dit: pour le Japon),
+               pharmacien.,
+               volontaire, vers 1768, pour les missions de Chine comme médecin
+                  (Krahl, 132).
+               Un homonyme, N. Coïmbre, 13 déc. 1697, E. 29 mars 1712,
+               M. 1 déc. 1771 à Castelgandolfo (HS 53a, 185).
+            """
 
             referido$Manuel de Silva/id=deh-manuel-de-silva-ref1
                ls$nacionalidade/Portugal
