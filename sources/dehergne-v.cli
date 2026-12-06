@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=128
+kleio$gacto2.str/translations=129
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin2-61
    link$archive/"https://archive.org/details/bhsi37/page/$1/mode/1up"/obs="""
 
@@ -827,7 +827,7 @@ kleio$gacto2.str/translations=128
             ls$nacionalidade/Portugal
             ls$jesuita-estatuto/Escolástico
             ls$nascimento/Verros#ILOC Lus. no info only brevis in 1615 and 1617/1597
-            ls$jesuita-entrada/Évora%?# @wikidata:Q179948 Lus. 39/28-11-1614%1614#Lus. 39 98v
+            ls$jesuita-entrada/Évora%?# @wikidata:Q179948 Lus. 39/1614-11-28%1614#Lus. 39 98v
             ls$embarque/S. Carlos/16180400#meados do mês
             ls$wicky/664/16180400
             ls$wicky-viagem/57/16180400#meados do mês
