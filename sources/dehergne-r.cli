@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=224
+kleio$gacto2.str/translations=225
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-121
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    link$bdcconline/"https://bdcconline.net/en/stories/$1"/obs=Biographical Dictionary of Chinese Christianity
@@ -2107,10 +2107,66 @@ kleio$gacto2.str/translations=224
             ls$partida/Roma# @wikidata:Q220/15881100#chamado para projectar uma embaixada do papa
             ls$jesuita-ordenacao-padre/Lisboa# @wikidata:Q597/15780312#primeira missa
             ls$morte/Salerno# @wikidata:Q1083/16070511
-            ls$dehergne/731/obs=Ruggieri (Rogerio), Pompilio., puis Michèle (ital.) P. 731 Rogelro., Rougier., Jogerius (Goa 24, 146). Lo Ming-kien, Fou-Tch'ou (Pf.). N. Spinazzola, (« Apulia » = dans les Pouilles), 1543 - Docteur en droit. -E. 28 oct. 1572, Rome. Emb. le 24 mars 1578 sur le S. Luis (W 198: P. Michèle Ruggieri)., arr. Macao vers le 20 juill. 1579., il y fonde le Catecumenado de S. Martin, pour la conversion des Chinois., avril 1580, oct. 1581 etc, brefs séjour à Canton., 1581, catéchisme (BVEFG. 1276)., juindéc. 1582, Tchao-k'ing fou (Shiuhing)., Macao., pour la première fois messe à Tchao-k'ing, 1er janv. 1583., Chao-hing, fonde la mission du Tchô-kiang avec le P. d'ALMEiDA, fin 1585., autre tentative à Kouei-lin (Kweilin), Kouang-si, 1587., cette même année, fonde la mission du Hou-kouang., appelé à Rome, nov. 1588, pour y projeter une ambassade du Pape (D'Elia I, 147., II, 638). Son Caté- chisme (Tacchi Venturi II, 498-540, ms de la BVE).
-            ls$dehergne/731/obs=P. Lisbonne 12 mars 1578, première messe (D. XI, 21*). V. (la formule est perdue). M. Salerne, 11 mai 1607 (HS 43a, 36v dit P. Michael Rogerius M. Naples 11 mai 1607). Oeuvres JS 101 I, II. Portrait: Ruggieri avec Matteo Ricci par Lommblin. Pf. 15., EC (Cel. Testore). Wilson, Arnold T., in Bull, of the School of Oriental Studies, Londres 1926., Wieger, L., Notes sur la première catéchèse écrite en chinois, 1582-1584, AHSI I (1932), 72-84 (cf D'Elia, I, 194)., D'Elia, P. M., Quadro storico sinologico del primo tibro di dottrina cristiana in cinese, AHSI 3 (1934), 193-222., Bernard, Aux Portes 143-194., Sczesniak, B., The Seventeenth Century Maps of China, Imago Mundi 13 (1956), 116-136., Shih, Joseph, Le P.R. et le problème de l'évangélisation en Chine, Rome, 1964., Brunner, 18-24., Streit IV n» 1937., Bortone, Fern.,
-            ls$dehergne/731/obs=P. Matteo Ricci, S., Il « Saggio d'Occidente », 2° éd. 1965, p. 477., D'Elia, La reprise des missions catholiques en Chine à la fin des Ming (1579- 1644), Journal of World History V (1959-^0), 679-691., Lach, 955., Schutte, 1000., Streit IV n» 1937. Ruggikri est inscrit le 28 oct. 1572 sous le nom de « Pompilio Rugœro napolitano » et il signe « Pompilio de Roggieri » (Rom. 171 A, f° 23v) sur le registre des entrées. Serait-il parent du P. Michael Rogerius N. à Capoue en 1536, E. 1572, pr. des 3 V. le 31 mars 1603? Il est, en tout cas, le fils de Luigi R. (qui fut longtemps au service du duc de Gravina) et de Giulia Fonella, napolitaine. Le Dizionario portoghese-cinese, composé par Ricci et Ruggieri, avec l'aide du fr. Sébastien Fernandes, entre 1583 et 1588, est le premier dictionnaire européen-chinois connu.
-            ls$dehergne/731/obs=Il va des mots abitar, à zunir (Paul Yang Fu-Mien, The Catholic Missionary Contribution to the Study of Chinese LHalects, Orbis, t. IX, Louvain, 1960, p. 158-185, avec fac-similé)., D'Elia II p. 32 hors-texte.
+            ls$dehergne/731/obs="""
+               Ruggieri (Rogerio), Pompilio., puis Michèle (ital.) P. 731
+               Rogelro., Rougier., Jogerius (Goa 24, 146). Lo Ming-kien,
+               Fou-Tch'ou (Pf.).
+               N. Spinazzola, (« Apulia » = dans les Pouilles), 1543
+               - Docteur en droit.
+               -E. 28 oct. 1572, Rome.
+               Emb. le 24 mars 1578 sur le S. Luis (W 198: P. Michèle Ruggieri).,
+               arr. Macao vers le 20 juill. 1579.,
+               il y fonde le Catecumenado de S. Martin, pour la conversion des Chinois.,
+               avril 1580, oct. 1581 etc, brefs séjour à Canton.,
+               1581, catéchisme (BVEFG. 1276).,
+               juindéc. 1582, Tchao-k'ing fou (Shiuhing)., Macao.,
+               pour la première fois messe à Tchao-k'ing, 1er janv. 1583.,
+               Chao-hing, fonde la mission du Tchô-kiang avec le P. d'ALMEiDA,
+                  fin 1585.,
+               autre tentative à Kouei-lin (Kweilin), Kouang-si, 1587.,
+               cette même année, fonde la mission du Hou-kouang.,
+               appelé à Rome, nov. 1588, pour y projeter une ambassade du Pape
+                  (D'Elia I, 147., II, 638).
+               Son Caté- chisme (Tacchi Venturi II, 498-540, ms de la BVE).
+               P. Lisbonne 12 mars 1578, première messe (D. XI, 21*).
+               V. (la formule est perdue).
+               M. Salerne, 11 mai 1607
+                  (HS 43a, 36v dit P. Michael Rogerius M. Naples 11 mai 1607).
+               Oeuvres JS 101 I, II.
+               Portrait: Ruggieri avec Matteo Ricci par Lommblin.
+               Pf. 15., EC (Cel. Testore).
+               Wilson, Arnold T., in Bull, of the School of Oriental Studies,
+                  Londres 1926.,
+               Wieger, L., Notes sur la première catéchèse écrite en chinois,
+                  1582-1584, AHSI I (1932), 72-84 (cf D'Elia, I, 194).,
+               D'Elia, P. M., Quadro storico sinologico del primo tibro di dottrina
+                  cristiana in cinese, AHSI 3 (1934), 193-222.,
+               Bernard, Aux Portes 143-194.,
+               Sczesniak, B., The Seventeenth Century Maps of China, Imago Mundi 13
+                  (1956), 116-136.,
+               Shih, Joseph, Le P.R. et le problème de l'évangélisation en Chine,
+                  Rome, 1964.,
+               Brunner, 18-24., Streit IV n» 1937., Bortone, Fern.,
+               P. Matteo Ricci, S., Il « Saggio d'Occidente », 2° éd. 1965, p. 477.,
+               D'Elia, La reprise des missions catholiques en Chine à la fin des Ming
+                  (1579- 1644), Journal of World History V (1959-^0), 679-691.,
+               Lach, 955., Schutte, 1000., Streit IV n» 1937.
+               Ruggikri est inscrit le 28 oct. 1572 sous le nom de
+                  « Pompilio Rugœro napolitano » et il signe « Pompilio de Roggieri »
+                  (Rom. 171 A, f° 23v) sur le registre des entrées.
+               Serait-il parent du P. Michael Rogerius N. à Capoue en 1536,
+                  E. 1572, pr. des 3 V. le 31 mars 1603?
+               Il est, en tout cas, le fils de Luigi R. (qui fut longtemps au service
+                  du duc de Gravina) et de Giulia Fonella, napolitaine.
+               Le Dizionario portoghese-cinese, composé par Ricci et Ruggieri,
+                  avec l'aide du fr. Sébastien Fernandes, entre 1583 et 1588,
+                  est le premier dictionnaire européen-chinois connu.
+               Il va des mots abitar, à zunir
+                  (Paul Yang Fu-Mien, The Catholic Missionary Contribution to the
+                  Study of Chinese LHalects, Orbis, t. IX, Louvain, 1960,
+                  p. 158-185, avec fac-similé).,
+               D'Elia II p. 32 hors-texte.
+            """
 
             referida$Almeida/id=deh-michele-ruggiere-ref1/obs=não consegui perceber qual dos Almeidas é
                ls$estadia/Chao-hing# @wikidata:Q42666/1585#fim do ano
@@ -2125,7 +2181,7 @@ kleio$gacto2.str/translations=224
                ls$dehergne/731-ref2/obs=Serait-il parent du P. Michael Rogerius N. à Capoue en 1536, E. 1572, pr. des 3 V. le 31 mars 1603?
 
             pai$Luigi Ruggiere/id=deh-michele-ruggiere-pai
-               rel$profissional/Ao serviço de/Nome desconhecido/dehmichele-ruggiere-ref3
+               rel$profissional/Ao serviço de/Nome desconhecido/deh-michele-ruggiere-ref3
 
             mae$Giulia Fonella/id=deh-michele-ruggiere-mae
                ls$nascimento/Nápoles# @wikidata:Q2634
