@@ -1,5 +1,5 @@
 KleioTranslator - server version 12.9 - build 592 2026-03-19 23:14:02
-2026-11-27 08:25:08
+2026-12-06 08:05:07
 
 
 Processing data file dehergne-a.cli
@@ -14,17 +14,17 @@ Declared structure: gacto2.str
 Used structure: /usr/local/timelink/clio/src/stru/gacto2.str
 Prefix: 
 Autorel: 
-Translation count: 262
+Translation count: 267
 Obs: 
 ** Processing source fonte$dehergne-a
-26: lista$dehergne-notices-a
+31: lista$dehergne-notices-a
 *** End of File
 
-Line 717 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-belchior-miguel-carneiro-leitao) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
-Line 923 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-andre-palmeiro) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
-Line 928 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-antonio-francisco-cardim) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
-Line 1087 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-jean-regis-lieou) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
-Line 1149 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-alessandro-cicero) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
+Line 737 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-belchior-miguel-carneiro-leitao) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
+Line 943 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-andre-palmeiro) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
+Line 948 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-antonio-francisco-cardim) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
+Line 1107 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-jean-regis-lieou) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
+Line 1169 "SAME AS" TO EXTERNAL REFERENCE EXPORTED (deh-alessandro-cicero) CHECK IF IT EXISTS BEFORE IMPORTING THIS FILE.
 
 Structure file: /usr/local/timelink/clio/src/stru/gacto2.str
 Structure processing report: /usr/local/timelink/clio/src/stru/gacto2.srpt
