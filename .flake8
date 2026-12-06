@@ -1,0 +1,4 @@
+[flake8]
+max-line-length = 90
+per-file-ignores =
+    *_nbqa_ipynb.py: E402

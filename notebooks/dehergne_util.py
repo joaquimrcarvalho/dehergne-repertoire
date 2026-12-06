@@ -1,11 +1,13 @@
 # Extensions for the dehergne notebooks
 
 import json
+import os
 import re
+from collections import defaultdict as _defaultdict
 from datetime import datetime
+from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
-from urllib.error import URLError
 
 from timelink.kleio.utilities import convert_timelink_date, format_timelink_date
 
@@ -18,6 +20,7 @@ def _fmt_tl_date(date_str):
         return format_timelink_date(date_str)
     except Exception:
         return str(date_str)
+
 
 locations_wikidata_info_file = (
     "../inferences/wikidata-references/locations_wikidata_info.xlsx"
@@ -530,9 +533,6 @@ def _to_float(value):
 #                pulled out of the timeline
 # ---------------------------------------------------------------------------
 
-import re as _re
-
-
 def _norm_year(date_str):
     """Extract a 4-digit year key from a Timelink date string, or ''."""
     if not date_str:
@@ -548,7 +548,7 @@ def _qid_from_url(url):
     if not url:
         return None
     s = str(url)
-    m = _re.search(r"(Q\d+)", s)
+    m = re.search(r"(Q\d+)", s)
     return m.group(1) if m else None
 
 
@@ -597,8 +597,7 @@ def _value_comment(bioitem):
         return ""
     if isinstance(ei, str):
         try:
-            import json as _json
-            ei = _json.loads(ei)
+            ei = json.loads(ei)
         except Exception:
             return ""
     try:
@@ -608,7 +607,7 @@ def _value_comment(bioitem):
     original = (tv.get("original") or "").strip()
     comment = (tv.get("comment") or "").strip()
     # strip @wikidata:Qxxxxx references from the comment (shown separately)
-    comment = _re.sub(r"@wikidata:Q\d+\s*", "", comment).strip()
+    comment = re.sub(r"@wikidata:Q\d+\s*", "", comment).strip()
     parts = []
     if original and original != "?":
         parts.append(f"original: {original}")
@@ -885,9 +884,9 @@ def build_biography(model, follow_identification=False, db=None):
 
     # Real-person (merged) ids from model.links (record linkage).
     real_person_ids = []
-    for l in getattr(model, "links", []) or []:
-        if l.rid:
-            real_person_ids.append(l.rid)
+    for link in getattr(model, "links", []) or []:
+        if link.rid:
+            real_person_ids.append(link.rid)
 
     # Optionally fetch the real-entity records + all occurrences in the
     # same merged cluster, using the timelink REntity model.
@@ -1010,8 +1009,7 @@ def relation_label(rel):
     if label:
         return label
     # fallback: "<Role> (<direction>)"
-    return f"{rel.get('role','?')} ({rel.get('direction','?')})"
-
+    return f"{rel.get('role', '?')} ({rel.get('direction', '?')})"
 
 
 # ---------------------------------------------------------------------------
@@ -1022,8 +1020,6 @@ def relation_label(rel):
 # dated occurrences sorted chronologically. The note filename is
 # "<value>__<type>.md" so they sort alphabetically by value.
 # ---------------------------------------------------------------------------
-
-from collections import defaultdict as _defaultdict
 
 
 def index_note_filename(the_type, value):
@@ -1054,13 +1050,13 @@ def collect_index_entries(persons):
     # Build a map: occurrence_id -> real_entity_id (from each entity's links)
     occ_to_real = {}
     for p in persons:
-        for l in getattr(p, "links", []) or []:
+        for link in getattr(p, "links", []) or []:
             # a Person's link.rid is its real entity; a REntity's link.entity
             # is one of its occurrences.
             if getattr(p, "pom_class", "") == "rentity":
-                occ_to_real[l.entity] = l.rid
-            elif l.rid:
-                occ_to_real[p.id] = l.rid
+                occ_to_real[link.entity] = link.rid
+            elif link.rid:
+                occ_to_real[p.id] = link.rid
 
     index = _defaultdict(dict)  # key -> {dedup_key: entry}
     for p in persons:
@@ -1235,20 +1231,14 @@ def generate_type_summaries(persons, output_dir, *, overwrite=True):
 # JSON file so repeated runs don't re-fetch.
 # ---------------------------------------------------------------------------
 
-import json as _json
-import os as _os
-import urllib.request as _urlreq
-from pathlib import Path as _Path
-
-
 # default location for the QID-label cache (relative to the notebooks/ cwd)
 _WD_LABEL_CACHE = "../inferences/wikidata-references/wd_labels_cache.json"
 
 
 def _load_wd_cache(cache_path):
-    if cache_path and _os.path.exists(cache_path):
+    if cache_path and os.path.exists(cache_path):
         try:
-            return _json.loads(_Path(cache_path).read_text(encoding="utf-8"))
+            return json.loads(Path(cache_path).read_text(encoding="utf-8"))
         except Exception:
             return {}
     return {}
@@ -1257,9 +1247,11 @@ def _load_wd_cache(cache_path):
 def _save_wd_cache(cache, cache_path):
     if not cache_path:
         return
-    _Path(cache_path).parent.mkdir(parents=True, exist_ok=True)
-    _Path(cache_path).write_text(_json.dumps(cache, ensure_ascii=False, indent=1),
-                                encoding="utf-8")
+    Path(cache_path).parent.mkdir(parents=True, exist_ok=True)
+    Path(cache_path).write_text(
+        json.dumps(cache, ensure_ascii=False, indent=1),
+        encoding="utf-8",
+    )
 
 
 def fetch_wikidata_labels(qids, cache_path=_WD_LABEL_CACHE, languages=("en", "pt")):
@@ -1281,10 +1273,10 @@ def fetch_wikidata_labels(qids, cache_path=_WD_LABEL_CACHE, languages=("en", "pt
         url = (f"https://www.wikidata.org/w/api.php?action=wbgetentities"
                f"&ids={ids_param}&props=labels|descriptions"
                f"&languages={lang}&format=json")
-        req = _urlreq.Request(url, headers={"User-Agent": "dehergne-project/1.0 (research)"})
+        req = Request(url, headers={"User-Agent": "dehergne-project/1.0 (research)"})
         try:
-            with _urlreq.urlopen(req, timeout=30) as r:
-                data = _json.load(r)
+            with urlopen(req, timeout=30) as r:
+                data = json.load(r)
         except Exception as e:
             # on failure, mark these as unknown so we don't retry forever
             for q in batch:
@@ -1295,14 +1287,14 @@ def fetch_wikidata_labels(qids, cache_path=_WD_LABEL_CACHE, languages=("en", "pt
         for q in batch:
             ent = entities.get(q, {})
             label = None
-            for l in languages:
-                lbl = ent.get("labels", {}).get(l, {})
+            for lang_code in languages:
+                lbl = ent.get("labels", {}).get(lang_code, {})
                 if lbl:
                     label = lbl.get("value")
                     break
             desc = None
-            for l in languages:
-                dsc = ent.get("descriptions", {}).get(l, {})
+            for lang_code in languages:
+                dsc = ent.get("descriptions", {}).get(lang_code, {})
                 if dsc:
                     desc = dsc.get("value")
                     break
@@ -1328,11 +1320,11 @@ def collect_wikidata_entries(persons):
     # build occ -> real id map
     occ_to_real = {}
     for p in persons:
-        for l in getattr(p, "links", []) or []:
+        for link in getattr(p, "links", []) or []:
             if getattr(p, "pom_class", "") == "rentity":
-                occ_to_real[l.entity] = l.rid
-            elif l.rid:
-                occ_to_real[p.id] = l.rid
+                occ_to_real[link.entity] = link.rid
+            elif link.rid:
+                occ_to_real[p.id] = link.rid
 
     # bucket bioitems by normalized year (per entity)
     by_year_entity = _defaultdict(lambda: _defaultdict(list))
@@ -1416,7 +1408,7 @@ def _year_of(date_str):
     """Extract a 4-digit year from a Timelink date string, or None."""
     if not date_str:
         return None
-    m = _re.match(r"(\d{4})", str(date_str))
+    m = re.match(r"(\d{4})", str(date_str))
     return int(m.group(1)) if m else None
 
 
@@ -1482,9 +1474,11 @@ def render_wikidata_note(qid, label_info, entries, copresence=None,
         d = e["date_str"] or "—"
         reid = e.get("real_entity_id")
         re_cell = f"[{reid}]({reid})" if reid and reid != e["person_id"] else "—"
-        lines.append(f"| {d} | {e['value']} | "
-                     f"{e['person_name']} "
-                     f"| {e['the_type']} | [{e['person_id']}]({e['person_id']}) | {re_cell} |")
+        lines.append(
+            f"| {d} | {e['value']} | {e['person_name']} "
+            f"| {e['the_type']} | [{e['person_id']}]({e['person_id']}) "
+            f"| {re_cell} |"
+        )
     lines.append("")
 
     # --- co-presence section (if data provided) ---
@@ -1590,8 +1584,8 @@ def expand_with_identifications(persons, session):
     # the input while iterating
     to_fetch = []  # (id, kind)  kind in {"rentity","occurrence"}
     for p in list(persons):
-        for l in getattr(p, "links", []) or []:
-            rid = l.rid
+        for link in getattr(p, "links", []) or []:
+            rid = link.rid
             if not rid:
                 continue
             to_fetch.append((rid, "rentity"))
@@ -1611,3 +1605,551 @@ def expand_with_identifications(persons, session):
             by_id[eid] = obj
 
     return list(by_id.values())
+
+
+# ---------------------------------------------------------------------------
+# Recruitment analysis helpers
+#
+# Person-level extraction of the Dehergne Répertoire, classification of
+# presence in China, historical periods and the novitiate tables used by
+# inferences/recruitment/build_recruitment_tables.py and by the notebooks.
+#
+# These helpers go through the Timelink ORM (no direct SQLite access) so they
+# work with any backend Timelink supports and can share the notebook's
+# ``tlnb.db``.  pandas is imported lazily, as elsewhere in this module.
+# ---------------------------------------------------------------------------
+
+DEHERGNE_CHINA_COUNTRIES = {
+    "People's Republic of China",
+    "Qing dynasty",
+    "Ming dynasty",
+    "Republic of China",
+    "Yuan dynasty",
+}
+
+# Attributes that describe where a person was, not where they were born or
+# where they entered the Society.
+DEHERGNE_PRESENCE_TYPES = frozenset({
+    "estadia", "chegada", "partida", "morte", "jesuita-votos-local",
+    "jesuita-ordenacao-padre", "residencia", "trajeto",
+    "estadia-x", "partida-x",
+})
+
+# `partida` gives the destination of a journey, not proof of arrival.  It is
+# kept as a separate, weaker evidence level ("partiu para a China").
+DEHERGNE_STRICT_PRESENCE_TYPES = DEHERGNE_PRESENCE_TYPES - {"partida", "partida-x"}
+
+DEHERGNE_MACAU_RE = re.compile(r"^(macau|macao)", re.I)
+
+# Only used when a place has no Wikidata id; bracketed values are excluded
+# before this is applied.
+DEHERGNE_CHINA_NAME_RE = re.compile(
+    r"(?<!co)china|chine|cant[ãa]o|canton|macau|macao|pequim|p[ée]kin|peking|"
+    r"nankin|nanquim|chekiang|kiang|shanghai|yangchow|hainan|fukien|fou-kien|"
+    r"tch[öo]-kiang|kan-tcheou|quemoy|shangchuan|sancian|lampacao|lampacau",
+    re.I,
+)
+
+DEHERGNE_NATIONALITY_GROUPS = {
+    "Portugal": "Portugal",
+    "França": "França",
+    "China": "China",
+    "Itália": "Itália",
+    "Espanha": "Espanha",
+    "Alemanha": "Alemanha/Áustria/Boémia",
+    "Áustria": "Alemanha/Áustria/Boémia",
+    "Boémia": "Alemanha/Áustria/Boémia",
+    "Tirol": "Alemanha/Áustria/Boémia",
+    "Alsácia": "Alemanha/Áustria/Boémia",
+    "Bélgica": "Bélgica/Flandres/Holanda",
+    "Flandres": "Bélgica/Flandres/Holanda",
+    "Holanda": "Bélgica/Flandres/Holanda",
+}
+
+DEHERGNE_NATIONALITY_COLUMNS = [
+    "Portugal", "França", "China", "Itália", "Espanha",
+    "Alemanha/Áustria/Boémia", "Bélgica/Flandres/Holanda", "Outros",
+    "(sem nacionalidade)",
+]
+
+# Default periodisation: (label, first_year, last_year).  ``None`` means
+# open-ended, so the first period absorbs entries before 1552 and the last
+# absorbs the single China presence after 1800.
+DEHERGNE_PERIODS_DEFAULT = (
+    ("1552-1610", None, 1610),
+    ("1611-1644", 1611, 1644),
+    ("1645-1687", 1645, 1687),
+    ("1688-1724", 1688, 1724),
+    ("1725-1800", 1725, None),
+)
+
+# Labels only, kept for callers that just need the column/order names.
+DEHERGNE_RECRUITMENT_PERIODS = [
+    label for label, _, _ in DEHERGNE_PERIODS_DEFAULT
+] + ["Sem data"]
+
+DEHERGNE_NOVITIATE_ORDER = [
+    "Coimbra", "Lisboa (Santo Antão)", "Lisboa, Arroios", "Évora",
+    "Fora de Portugal", "?", "Sem registo",
+]
+
+
+def year_from_date(value):
+    """First four-digit year (1500-1899) in a Timelink date string.
+
+    Handles qualifiers such as ``>17410115`` and returns ``None`` for
+    missing/unknown dates (``0``, empty, NaN).
+    """
+    if value is None:
+        return None
+    text = str(value).strip()
+    if not text or text.lower() in ("nan", "none", "nat"):
+        return None
+    match = re.search(r"(1[5-8]\d\d)", text)
+    return int(match.group(1)) if match else None
+
+
+def nationality_group(value):
+    """Map a transcribed nationality to one of the table columns.
+
+    A person can carry more than one nationality; the first known group wins.
+    """
+    if value is None:
+        return "(sem nacionalidade)"
+    parts = [p.strip() for p in str(value).split("|") if p.strip()]
+    if not parts or all(p in ("?", "None") for p in parts):
+        return "(sem nacionalidade)"
+    for part in parts:
+        if part in DEHERGNE_NATIONALITY_GROUPS:
+            return DEHERGNE_NATIONALITY_GROUPS[part]
+    return "Outros"
+
+
+def recruitment_period(year, periods=None):
+    """Assign a year to a period.
+
+    Parameters
+    ----------
+    year:
+        Year (int, float, string) or missing value.
+    periods:
+        Sequence of ``(label, first_year, last_year)`` tuples.  ``None`` for
+        ``first_year``/``last_year`` means open-ended.  Defaults to
+        :data:`DEHERGNE_PERIODS_DEFAULT`.
+    """
+    try:
+        y = int(year)
+    except (TypeError, ValueError):
+        return "Sem data"
+    periods = periods or DEHERGNE_PERIODS_DEFAULT
+    for label, first_year, last_year in periods:
+        if (first_year is None or y >= first_year) and (
+            last_year is None or y <= last_year
+        ):
+            return label
+    return "Fora do período"
+
+
+def load_dehergne_attributes(db):
+    """Load all attributes of the main ``n$`` entries through Timelink.
+
+    Parameters
+    ----------
+    db:
+        An open ``TimelinkDatabase`` (``tlnb.db`` in the notebooks) or an
+        already-open SQLAlchemy session.  Access goes through the Timelink ORM,
+        so the same code works with SQLite, PostgreSQL or any other backend
+        Timelink supports.
+
+    Returns one row per attribute, with the person name and the ``@wikidata``
+    comment taken from the attribute's ``extra_info``.  ``referido$`` persons
+    are excluded (only ``groupname='n'``).
+    """
+    from contextlib import nullcontext
+
+    import pandas as pd
+    from sqlalchemy import select
+    from sqlalchemy.orm import selectinload
+    from timelink.api.models import Person
+
+    session_ctx = db.session() if hasattr(db, "session") else nullcontext(db)
+    rows = []
+    with session_ctx as session:
+        stmt = (
+            select(Person)
+            .where(Person.groupname == "n")
+            .options(selectinload(Person.attributes))
+        )
+        for person in session.execute(stmt).scalars().all():
+            for attr in person.attributes:
+                extra = attr.extra_info
+                if isinstance(extra, str):
+                    try:
+                        extra = json.loads(extra)
+                    except (TypeError, ValueError):
+                        extra = {}
+                if not isinstance(extra, dict):
+                    extra = {}
+                value_info = extra.get("the_value") or {}
+                rows.append({
+                    "person_id": person.id,
+                    "person_name": person.name,
+                    "the_type": attr.the_type,
+                    "the_value": attr.the_value,
+                    "the_date": attr.the_date,
+                    "attr_id": attr.id,
+                    "comment": value_info.get("comment") or "",
+                })
+    return pd.DataFrame(rows)
+
+
+def build_dehergne_person_table(attributes, wikidata_file=None, periods=None):
+    """Build one row per main entry from :func:`load_dehergne_attributes`.
+
+    Parameters
+    ----------
+    attributes:
+        DataFrame returned by :func:`load_dehergne_attributes`.
+    wikidata_file:
+        Path to ``locations_wikidata_info.xlsx``.  By default the copy under
+        ``inferences/wikidata-references/`` in this project is used.
+    periods:
+        Optional periodisation as a sequence of
+        ``(label, first_year, last_year)`` tuples (``None`` = open-ended).
+        Defaults to :data:`DEHERGNE_PERIODS_DEFAULT`.  The same value should
+        be passed to :func:`nationality_period_crosstab` and
+        :func:`novitiate_period_crosstab` when tabulating.
+
+    Returns
+    -------
+    pandas.DataFrame
+        One row per ``groupname='n'`` person (984 in the current database):
+
+        ``id``
+            Timelink person id, e.g. ``deh-matteo-ricci``.
+        ``name``
+            ``Person.name`` (the main entry name); falls back to the first
+            ``nome`` attribute only if the person record has no name.
+        ``dehergne``
+            Entry number in the Répertoire (``1``, ``704a``, ...); NaN if the
+            entry has no number.
+        ``nacionalidade``
+            Distinct ``nacionalidade`` values joined by ``" | "``;
+            ``"(sem nacionalidade)"`` when none is recorded.
+        ``nascimento_ano``
+            Earliest birth year from ``nascimento``; NaN if absent.
+        ``entrada_local``
+            Distinct ``jesuita-entrada`` places joined by ``" | "``, ordered
+            by date; ``"?"`` for an unknown place and ``"(sem registo)"``
+            when the attribute is absent.  A double entry keeps both places.
+        ``entrada_ano``
+            Earliest year from ``jesuita-entrada``; NaN if absent or undated.
+        ``embarque_ano``
+            Earliest year from ``embarque``; NaN if absent.
+        ``primeira_china_ano``
+            Earliest year among the **strict** China-presence attributes
+            (``estadia``, ``chegada``, ``morte``, ``jesuita-votos-local``,
+            ``jesuita-ordenacao-padre``, ``residencia``, ``trajeto``).
+            ``partida`` is excluded.  NaN if there is no such evidence.
+        ``primeira_china_ano_broad``
+            Same, but also accepts ``partida`` (departure/destination) as
+            evidence.  It is the fallback used to date a vocation when the
+            entry and embarkation dates are missing.
+        ``in_china``
+            True when there is at least one strict China-presence place.
+            Macau counts as China; NaN/``?``/bracketed voyage places do not.
+        ``in_china_broad``
+            True when ``partida`` is also accepted as China evidence.
+        ``partida_only``
+            True when the only China evidence is ``partida`` (the person
+            departed for China but no arrival/stay is documented).
+        ``in_mainland``
+            True when at least one strict China place is not Macau/Macao.
+        ``macau_only``
+            True when there is strict China presence but every China place is
+            Macau/Macao.
+        ``morte_local``
+            First ``morte`` value as transcribed (may be a bracketed voyage
+            place such as ``[No mar, a caminho da China]``); NaN if absent.
+            It is context only and does **not** affect the China flags.
+        ``natg``
+            Nationality grouped for the tables: Portugal, França, China,
+            Itália, Espanha, Alemanha/Áustria/Boémia,
+            Bélgica/Flandres/Holanda, Outros or ``(sem nacionalidade)``.
+        ``per_voc``
+            Recruitment period for a **vocation**: ``entrada_ano``, else
+            ``embarque_ano``, else ``primeira_china_ano_broad``; one of the
+            labels in ``periods``, or ``"Sem data"`` if all are missing.
+        ``per_china``
+            Recruitment period from ``primeira_china_ano`` (strict); one of
+            the labels in ``periods``.  Only meaningful when ``in_china`` is
+            True; otherwise ``"Sem data"``.
+        ``per_china_broad``
+            Recruitment period from ``primeira_china_ano_broad``; used for the
+            ``partida_only`` table.
+        ``nov``
+            Novitiate group derived from ``entrada_local`` by
+            :func:`novitiate_group`: Coimbra, Lisboa (Santo Antão),
+            Lisboa, Arroios, Évora, Fora de Portugal, ``"?"`` or
+            ``"Sem registo"``.
+
+    Boolean columns are never NaN; year columns are floats because they come
+    from pandas/numpy and may be NaN.  ``referido$`` persons are not included.
+    """
+    from pathlib import Path
+
+    import pandas as pd
+
+    periods = periods or DEHERGNE_PERIODS_DEFAULT
+    if wikidata_file is None:
+        wikidata_file = (
+            Path(__file__).resolve().parents[1]
+            / "inferences"
+            / "wikidata-references"
+            / "locations_wikidata_info.xlsx"
+        )
+    wd = pd.read_excel(wikidata_file, dtype=str)
+    wd = wd.drop_duplicates("wikidata_id").set_index("wikidata_id")
+
+    def first(series):
+        return series.iloc[0] if len(series) else None
+
+    rows = []
+    for pid, g in attributes.groupby("person_id"):
+        def values(the_type):
+            return (
+                g.loc[g.the_type == the_type, "the_value"]
+                .dropna()
+                .astype(str)
+                .str.strip()
+            )
+
+        name = first(g["person_name"].dropna()) or first(values("nome"))
+        dehergne = first(values("dehergne"))
+
+        nats = sorted({v for v in values("nacionalidade") if v not in ("", "?", "None")})
+        nationality = " | ".join(nats) if nats else "(sem nacionalidade)"
+
+        ent = g[g.the_type == "jesuita-entrada"].copy()
+        ent["year"] = ent.the_date.map(year_from_date)
+        ent = ent.sort_values(["year", "the_date"], na_position="last")
+        entry_places = [
+            v for v in ent.the_value.astype(str).str.strip()
+            if v not in ("", "None")
+        ]
+        entry_place = (
+            " | ".join(dict.fromkeys(entry_places)) if entry_places
+            else "(sem registo)"
+        )
+        entry_year = ent["year"].dropna().min() if ent["year"].notna().any() else None
+
+        emb = g[g.the_type == "embarque"].copy()
+        emb["year"] = emb.the_date.map(year_from_date)
+        embark_year = emb["year"].dropna().min() if emb["year"].notna().any() else None
+
+        birth = g[g.the_type == "nascimento"].copy()
+        birth["year"] = birth.the_date.map(year_from_date)
+        birth_year = birth["year"].dropna().min() if birth["year"].notna().any() else None
+
+        pres = g[g.the_type.isin(DEHERGNE_PRESENCE_TYPES)].copy()
+        pres["value"] = pres.the_value.fillna("").astype(str).str.strip()
+        pres = pres[~pres.value.isin(["", "?", "None"])]
+        pres = pres[~pres.value.str.startswith("[")]
+        pres["year"] = pres.the_date.map(year_from_date)
+        pres["qid"] = pres.comment.map(extract_wikidata_from_string)
+        pres["country"] = pres.qid.map(wd["country_label"])
+        pres["is_china"] = pres.country.isin(DEHERGNE_CHINA_COUNTRIES) | (
+            pres.country.isna()
+            & pres.value.str.contains(DEHERGNE_CHINA_NAME_RE)
+        )
+        pres["is_macau"] = pres.value.str.match(r"^(macau|macao)", case=False, na=False)
+
+        china_all = pres[pres.is_china]
+        china = china_all[china_all.the_type.isin(DEHERGNE_STRICT_PRESENCE_TYPES)]
+        mainland = china[~china.is_macau]
+        first_china = (
+            china["year"].dropna().min()
+            if china["year"].notna().any()
+            else None
+        )
+        first_china_broad = (
+            china_all["year"].dropna().min()
+            if china_all["year"].notna().any()
+            else None
+        )
+
+        death = g[g.the_type == "morte"].the_value.dropna().astype(str).str.strip()
+
+        rows.append({
+            "id": pid,
+            "name": name,
+            "dehergne": dehergne,
+            "nacionalidade": nationality,
+            "nascimento_ano": birth_year,
+            "entrada_local": entry_place,
+            "entrada_ano": entry_year,
+            "embarque_ano": embark_year,
+            "primeira_china_ano": first_china,
+            "primeira_china_ano_broad": first_china_broad,
+            "in_china": len(china) > 0,
+            "in_china_broad": len(china_all) > 0,
+            "partida_only": len(china_all) > 0 and len(china) == 0,
+            "in_mainland": len(mainland) > 0,
+            "macau_only": len(china) > 0 and len(mainland) == 0,
+            "morte_local": first(death),
+        })
+
+    out = pd.DataFrame(rows)
+    out["natg"] = out.nacionalidade.map(nationality_group)
+    out.loc[out.nacionalidade == "(sem nacionalidade)", "natg"] = "(sem nacionalidade)"
+
+    # vocation date: entry, else embarkation, else first China (broad)
+    y = pd.to_numeric(out.entrada_ano, errors="coerce")
+    y = y.fillna(pd.to_numeric(out.embarque_ano, errors="coerce"))
+    y = y.fillna(pd.to_numeric(out.primeira_china_ano_broad, errors="coerce"))
+    out["per_voc"] = y.map(lambda value: recruitment_period(value, periods))
+    out["per_china"] = pd.to_numeric(
+        out.primeira_china_ano, errors="coerce"
+    ).map(lambda value: recruitment_period(value, periods))
+    out["per_china_broad"] = pd.to_numeric(
+        out.primeira_china_ano_broad, errors="coerce"
+    ).map(lambda value: recruitment_period(value, periods))
+    out["nov"] = out.entrada_local.map(novitiate_group)
+    return out
+
+
+def _period_labels_for(persons, period_col, periods):
+    """Period labels, always including ``Sem data``, plus any extra values."""
+    labels = [label for label, _, _ in periods]
+    if "Sem data" not in labels:
+        labels.append("Sem data")
+    extras = [
+        value for value in persons[period_col].dropna().unique()
+        if value not in labels
+    ]
+    return labels + sorted(extras)
+
+
+def nationality_period_crosstab(persons, period_col="per_voc", periods=None):
+    """Nationality × period table used by T1A/T1B/T1C.
+
+    Parameters
+    ----------
+    persons:
+        Person-level table from :func:`build_dehergne_person_table`.
+    period_col:
+        ``per_voc`` for vocations, ``per_china`` or ``per_china_broad`` for
+        presence in China.
+    periods:
+        Periodisation used to order the rows.  Must match the one passed to
+        :func:`build_dehergne_person_table`; defaults to
+        :data:`DEHERGNE_PERIODS_DEFAULT`.
+    """
+    import pandas as pd
+
+    periods = periods or DEHERGNE_PERIODS_DEFAULT
+    d = pd.crosstab(persons[period_col], persons["natg"])
+    d = d.reindex(
+        _period_labels_for(persons, period_col, periods)
+    ).fillna(0).astype(int)
+    for col in DEHERGNE_NATIONALITY_COLUMNS:
+        if col not in d:
+            d[col] = 0
+    d = d[DEHERGNE_NATIONALITY_COLUMNS]
+    d["Total"] = d.sum(axis=1)
+    d["% Portugal"] = (
+        d["Portugal"] / d["Total"].replace(0, pd.NA) * 100
+    ).round(1).fillna("—")
+    d.loc["Total"] = d.sum(numeric_only=True)
+    d.loc["Total", "% Portugal"] = round(
+        d.loc["Total", "Portugal"] / d.loc["Total", "Total"] * 100, 1
+    )
+    d.index.name = "Período"
+    return d
+
+
+def novitiate_group(value):
+    """Group a transcribed ``jesuita-entrada`` place into a novitiate row.
+
+    Dehergne only says "Lisboa"; the label "Lisboa (Santo Antão)" follows the
+    terminology requested for the recruitment tables.  The Lisbon province
+    novitiate was at Monte Olivete and Arroios was the missions novitiate, so
+    the institutional mapping should be confirmed against the catalogues.
+    """
+    text = "" if value is None else str(value)
+    if text.startswith("Coimbra"):
+        return "Coimbra"
+    if text.startswith("Lisboa, Arroios"):
+        return "Lisboa, Arroios"
+    if text.startswith("Lisboa"):
+        return "Lisboa (Santo Antão)"
+    if text.startswith("Évora"):
+        return "Évora"
+    if text == "?":
+        return "?"
+    if text == "(sem registo)":
+        return "Sem registo"
+    return "Fora de Portugal"
+
+
+def novitiate_period_crosstab(persons, periods=None):
+    """Novitiate × period table used by T2A/T2B/T2C.
+
+    ``periods`` must match the periodisation used to build ``persons``;
+    defaults to :data:`DEHERGNE_PERIODS_DEFAULT`.
+    """
+    import pandas as pd
+
+    periods = periods or DEHERGNE_PERIODS_DEFAULT
+    d = pd.crosstab(persons["per_voc"], persons["nov"])
+    d = d.reindex(
+        _period_labels_for(persons, "per_voc", periods)
+    ).fillna(0).astype(int)
+    for col in DEHERGNE_NOVITIATE_ORDER:
+        if col not in d:
+            d[col] = 0
+    d = d[DEHERGNE_NOVITIATE_ORDER]
+    d["Total"] = d.sum(axis=1)
+    d.loc["Total"] = d.sum(numeric_only=True)
+    d.index.name = "Período de entrada"
+    return d
+
+
+def novitiate_size_summary(persons):
+    """T3: China missionaries per Portuguese novitiate vs. recorded entrants.
+
+    ``entradas_registadas`` is the number of Portuguese China-related people
+    Dehergne records, not the real size of the novitiate.  The external size
+    and the ratio are left empty for the caller to fill from catalogues.
+    """
+    import pandas as pd
+
+    pt = persons[persons.nacionalidade == "Portugal"].copy()
+    order = ["Coimbra", "Lisboa (Santo Antão)", "Lisboa, Arroios", "Évora"]
+    g = pt.groupby("nov").agg(
+        missionarios_china=("in_china", "sum"),
+        missionarios_continental=("in_mainland", "sum"),
+        entradas_registadas=("id", "size"),
+    )
+    g["so_macau"] = g.missionarios_china - g.missionarios_continental
+    g["pct_do_total_china"] = (
+        g.missionarios_china / g.missionarios_china.sum() * 100
+    ).round(1)
+    g["pct_dos_noviciados_conhecidos"] = (
+        g.missionarios_china / g.missionarios_china.sum() * 100
+    ).round(1)
+    g["pct_entradas_que_foram_china"] = (
+        g.missionarios_china / g.entradas_registadas * 100
+    ).round(1)
+    g["dimensao_noviciado_externa"] = pd.NA
+    g["missionarios_por_100_novicos"] = pd.NA
+    g = g.reindex(order)
+    known = g["missionarios_china"].sum()
+    g["pct_do_total_china"] = (
+        g["missionarios_china"] / pt["in_china"].sum() * 100
+    ).round(1)
+    g["pct_dos_noviciados_conhecidos"] = (
+        g["missionarios_china"] / known * 100
+    ).round(1)
+    g.index.name = "Noviciado"
+    return g

@@ -117,8 +117,8 @@ What is missing today:
 - no web site, navigation, search, maps or deployment workflow;
 - the QID pages are useful but raw: untranslated types, no English place names,
   no structured filters, no residence status;
-- the 1644/1701 “people in residences” association is a QID-based heuristic, not
-  a statement that a person was resident in that year;
+- the 1644/1701 “people in residences” association is a QID-based heuristic: it
+  lists everyone linked to the place, and the list year is not a census date;
 - the maps are self-contained Plotly files of ~4.7 MB each, unsuitable as
   per-page web assets.
 
@@ -145,8 +145,10 @@ What is missing today:
    from an inference, or from a Wikidata identification. A QID link is an
    identification, not a historical source.
 6. **Do not overclaim.** A person “linked to Q16572” is not necessarily a
-   resident of Canton in 1644 or 1701. Residence membership, co-presence and
-   inferred dates must be labelled as such.
+   resident there merely because the place appears in a residence list. The link
+   may come from any date. Label the evidence — a documented stay, a named
+   occupant, or a co-presence estimate — rather than inferring residence from
+   the list year.
 7. **Progressive enhancement.** Core content — biography, timeline, place list —
    works without JavaScript. Maps, filters and comments enhance it.
 8. **Reproducible builds.** CI must not need the editorial database, a Kleio
@@ -520,15 +522,17 @@ One page per Wikidata place QID, regardless of the many historical spellings.
      precision/uncertainty.
    - Group by half-century or decade for very large places; add a client-side
      event-type filter. The table remains readable without JS.
-6. **Sections**: “Residents and visitors” (stays), “Born here”, “Died here”,
+6. **Sections**: “People who stayed here”, “Born here”, “Died here”,
    “Arrivals and departures”, “Other mentions”. Broad regions (China, Japan,
    Europe) are labelled “mentions”, not “residents”.
 7. **Jesuit residence**: if the QID appears in the 1644 or 1701 lists, show the
-   residence status for that year, the order (Jesuit, Dominican, Franciscan,
-   MEP, …), occupied/unoccupied, the hierarchy, and a link to the year page.
-   Do **not** automatically list everyone who ever mentioned the place as a
-   resident of that year; separate “documented in the residence list” from
-   “people with a stay recorded in the database”.
+   residence status, order (Jesuit, Dominican, Franciscan, MEP, …),
+   occupied/unoccupied, hierarchy and a link to the list page. Treat the list
+   year as the snapshot reference, not as a person-level date: the lists
+   aggregate information from different periods. List people recorded at the
+   place at any date, with their dates, rather than filtering them to the list
+   year. If the printed list names occupants and those names are transcribed,
+   show them as an additional, clearly sourced layer.
 8. **Co-presence (optional)**: “People attested at this place at overlapping
    times”, clearly labelled as estimated from stay intervals. This reuses
    `copresence.py`.
@@ -540,21 +544,29 @@ One page per Wikidata place QID, regardless of the many historical spellings.
 
 These are special pages, not just filtered place pages.
 
-**Overview page for each year**
+**Overview page for each list (1644 and 1701)**
 
 - A short English introduction explaining what the list is, the source page
   (`@dehergne:396` for 1644; p. 357 for 1701), and the legend (`R`, `R'`,
   orders, occupied/unoccupied).
 - A hierarchical table by province → *fou* → *tcheou-hien*, preserving the
   order of the original list. Columns:
-  `Residence | Type | Status in <year> | Order | QID | Coordinates | People | Comment`.
+  `Residence | Type | Status in <list year> | Order | QID | Coordinates | People recorded here (any date) | Comment`.
 - A map with markers coloured by status/order and hierarchy lines from province
   to *fou*, mirroring the printed maps.
 - A download link for CSV/JSON.
-- A “data caveats” note: the 1701 transcription records `active` and
-  `religious-order` attributes but does not currently contain the names of the
-  missionaries in the printed list; people shown are linked by QID and/or stay
-  evidence, not necessarily residents in 1701.
+- A clear note on what the list is: a snapshot/aggregate of residences, not a
+  census of individuals. The list year is a reference point; the dates of the
+  people come from their biographies and may fall before or after it. The
+  `People` column therefore lists people recorded at that location at any date,
+  with their dates and event types, and does not claim they were resident in the
+  list year. Use the residence’s own QID: do not roll people up from child
+  places into a parent residence; a person linked to a province QID is shown at
+  the province level.
+- If the printed list names the missionaries occupying a residence and those
+  names are transcribed, show them as an additional **named in the list** layer,
+  with a source citation. This is an enhancement, not a prerequisite for the
+  page.
 - A link to the comparison page.
 
 **Per-residence detail** — `/residences/<year>/<id>/` (optional but cheap to
@@ -562,10 +574,12 @@ generate)
 
 - The residence record, hierarchy, status history, order history, comments
   (translated), source line, QID, map.
-- “People with a stay at this place” (from person attributes), with dates and a
-  clear “not necessarily resident in this year” caveat.
-- “People explicitly associated with this residence in the source” if/when the
-  source lists names.
+- “People recorded at this place (any date)” — from person attributes, with
+  dates, event types and source links. The list year is not used as a filter;
+  the page does not claim that a person recorded here was resident in the list
+  year.
+- “Named in the printed list” — if/when the names of occupants are transcribed,
+  shown separately with a source citation.
 - Link to the place page.
 
 **Comparison page** — `/residences/compare/`
@@ -1396,10 +1410,11 @@ what is inferred and what is identified.
 - **Place identification confidence**: `verified`, `provisional`, `suspect`,
   `unlinked`. Surface suspect QID links (e.g. a value that does not match the
   QID’s label/coordinates) on the place page and the data-quality dashboard.
-- **Residence membership**: separate “named in the residence list”, “documented
-  stay overlapping the year”, “linked by QID only” and “co-presence estimate”.
-  The 1644/1701 pages must not imply that every person linked to a QID was a
-  resident in that year.
+- **Residence membership**: the 1644 and 1701 lists are snapshots/aggregates of
+  residences, not censuses dated to a single year. List people recorded at the
+  location at any date, with their own dates and event types; do not filter them
+  to the list year. If the printed list names occupants, show that as a separate
+  “named in the list” layer. Co-presence remains a separate estimate.
 - **Co-presence**: label as an estimate derived from stay intervals; link to
   the method note.
 - **Source citations**: keep bibliographic abbreviations verbatim and link them
@@ -1505,9 +1520,13 @@ Recommended defaults are in bold.
 6. **Place scope:** **QID pages only + an “unidentified places” page** vs
    provisional pages for unlinked strings. (Recommendation: QID pages first;
    provisional pages only for high-frequency unlinked places.)
-7. **Residence people:** **show linked people with a clear caveat** vs wait
-   until the printed 1701 names are transcribed. (Recommendation: show with a
-   caveat and a data task.)
+7. **Residence people:** both lists are snapshots/aggregates of residences, not
+   censuses. Option A: list only people whose dates overlap the list year.
+   Option B: list everyone recorded at the location at any date, with dates and
+   event types, and show the list’s status/order separately. (Recommendation:
+   B — the list year is a reference point, not a person-level filter. If the
+   printed names of occupants are transcribed, add them as a separate “named in
+   the list” layer; this is an enhancement, not a prerequisite.)
 8. **Domain:** project Pages URL vs **custom domain before launch**.
    (Recommendation: decide early; a custom domain makes URL changes and
    migrations easier.)
@@ -1679,7 +1698,7 @@ Source: Dehergne 1973, p. 353 and map; transcription
 
 [Map]
 
-| Province | Residence | Type | Status | Order | QID | People | Comment |
+| Province | Residence | Type | Status | Order | QID | People recorded here (any date) | Comment |
 |---|---|---|---|---|---|---|---|
 | Chekiang | Hangchou | capital of province | R | Jesuit | Q... | ... | ... |
 | ... | ... | ... | ... | ... | ... | ... | ... |

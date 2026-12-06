@@ -52,7 +52,7 @@ To use these notebooks you need to install VSCode, the Python interpreter and su
 
 ### Shared Modules
 Reusable Python modules in this folder, imported by the notebooks:
-* **[dehergne_util.py](dehergne_util.py)** - Core helpers: date handling, age calculation, Wikidata link/coordinate extraction, CHGIS TGAZ client
+* **[dehergne_util.py](dehergne_util.py)** - Core helpers: date handling, age calculation, Wikidata link/coordinate extraction, CHGIS TGAZ client, and the person-level extraction / China-presence / recruitment-table helpers
 * **[temporal_semantics.py](temporal_semantics.py)** - Classify attribute types by temporal role and build stay intervals for overlap analysis
 * **[copresence.py](copresence.py)** - Co-presence analysis ("who was at the same place at the same time") with Mermaid and networkx export
 * **[biographical_note.py](biographical_note.py)** - Generate bilingual (PT/EN) biographical narratives from structured timeline data
