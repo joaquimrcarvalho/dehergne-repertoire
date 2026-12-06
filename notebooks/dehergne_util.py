@@ -1124,8 +1124,8 @@ def render_index_note(the_type, value, entries):
         d = e["date_str"] or "—"
         pid = e["person_id"]
         reid = e.get("real_entity_id")
-        re_cell = f"[{reid}]({reid})" if reid and reid != pid else "—"
-        lines.append(f"| {d} | {e['person_name']} | [{pid}]({pid}) | {re_cell} |")
+        re_cell = f"[{reid}](../{reid})" if reid and reid != pid else "—"
+        lines.append(f"| {d} | {e['person_name']} | [{pid}](../{pid}) | {re_cell} |")
     lines.append("")
     return "\n".join(lines)
 
@@ -1473,10 +1473,10 @@ def render_wikidata_note(qid, label_info, entries, copresence=None,
     for e in entries:
         d = e["date_str"] or "—"
         reid = e.get("real_entity_id")
-        re_cell = f"[{reid}]({reid})" if reid and reid != e["person_id"] else "—"
+        re_cell = f"[{reid}](../../{reid})" if reid and reid != e["person_id"] else "—"
         lines.append(
             f"| {d} | {e['value']} | {e['person_name']} "
-            f"| {e['the_type']} | [{e['person_id']}]({e['person_id']}) "
+            f"| {e['the_type']} | [{e['person_id']}](../../{e['person_id']}) "
             f"| {re_cell} |"
         )
     lines.append("")

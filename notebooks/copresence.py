@@ -161,7 +161,7 @@ def render_copresence_section(qid, label_info, copresence_data):
     lines.append("|--------|---------|")
     for decade in sorted(decade_groups):
         persons = sorted(decade_groups[decade], key=lambda x: x[1])
-        links = ", ".join(f"[{name}]({pid})" for pid, name in persons)
+        links = ", ".join(f"[{name}](../../{pid})" for pid, name in persons)
         lines.append(f"| {decade}s | {links} |")
     lines.append("")
     n_pairs = len(pairs)

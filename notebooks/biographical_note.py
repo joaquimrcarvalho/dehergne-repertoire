@@ -178,9 +178,9 @@ def _format_place(value, wd_qid, wd_labels, lang):
     value, it appears in parentheses after the link.
 
     Examples:
-        [Coimbra](Q45412)
-        [Cantão](Q16572) (Guangzhou)
-        [Nan-tch'ang fou](Q171943) (Nanchang)
+        [Coimbra](index/wikidata/Q45412)
+        [Cantão](index/wikidata/Q16572) (Guangzhou)
+        [Nan-tch'ang fou](index/wikidata/Q171943) (Nanchang)
         Trancoso, diocese de Viseu      (no QID — plain text)
         (desconhecido)                  (value was '?')
     """
@@ -191,8 +191,8 @@ def _format_place(value, wd_qid, wd_labels, lang):
         label_info = wd_labels.get(wd_qid, {})
         label = (label_info or {}).get("label")
         if label and label.lower() != val.lower():
-            return f"[{val}]({wd_qid}) ({label})"
-        return f"[{val}]({wd_qid})"
+            return f"[{val}](index/wikidata/{wd_qid}) ({label})"
+        return f"[{val}](index/wikidata/{wd_qid})"
     return val
 
 
