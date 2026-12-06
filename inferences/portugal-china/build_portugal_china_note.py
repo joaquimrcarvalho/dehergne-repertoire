@@ -90,6 +90,11 @@ MANUAL_PAGES = {
     "deh-francisco-vieira": 329,
     "deh-manuel-ribeiro-senior": 255,
     "deh-manuel-de-carvalho-i": 84,
+    "deh-manoel-soares": 294,       # impresso 197 (gralha por 797)
+    "deh-diogo-lopes": 193,          # notícia 486a (sufixo de letra)
+    "deh-francisco-da-silveira": 289,  # notícia 779a; impresso «T19a» (gralha por 719a)
+    "deh-joao-cortes": 100,          # cabeçalho «Cortes Joäo … 201» (sem vírgula)
+    "deh-francisco-da-silva-iii": 287,  # notícia 775; impresso 715
 }
 
 

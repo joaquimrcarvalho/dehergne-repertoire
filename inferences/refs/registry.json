@@ -1,0 +1,117 @@
+{
+ "DI": {
+  "I": {
+   "doc": 19,
+   "offset": 140
+  },
+  "II": {
+   "doc": 68,
+   "offset": 64
+  },
+  "III": {
+   "doc": 69,
+   "offset": 86
+  },
+  "IV": {
+   "doc": 70,
+   "offset": 69
+  },
+  "V": {
+   "doc": 71,
+   "offset": 84
+  },
+  "VI": {
+   "doc": 77,
+   "offset": 74
+  },
+  "VII": {
+   "doc": 78,
+   "offset": 80
+  },
+  "VIII": {
+   "doc": 79,
+   "offset": 97
+  },
+  "IX": {
+   "doc": 80,
+   "offset": 70
+  },
+  "X": {
+   "doc": 81,
+   "offset": 70
+  },
+  "XI": {
+   "doc": 82,
+   "offset": 86
+  },
+  "XII": {
+   "doc": 83,
+   "offset": 69
+  },
+  "XIII": {
+   "doc": 84,
+   "offset": 49
+  },
+  "XIV": {
+   "doc": 89,
+   "offset": 93
+  },
+  "XV": {
+   "doc": 90,
+   "offset": 81
+  },
+  "XVI": {
+   "doc": 91,
+   "offset": 104
+  }
+ },
+ "PF": {
+  "47": {
+   "doc": 47,
+   "offset": 39,
+   "printed_min": 102,
+   "printed_max": 2774,
+   "pages": 427
+  },
+  "50": {
+   "doc": 50,
+   "offset": 2,
+   "printed_min": 129,
+   "printed_max": 5284,
+   "pages": 483
+  }
+ },
+ "FR": {
+  "noviciado-evora-1714": {
+   "doc": 52,
+   "offset": null,
+   "printed_min": null,
+   "printed_max": null
+  },
+  "lisboa-1717": {
+   "doc": 53,
+   "offset": null,
+   "printed_min": null,
+   "printed_max": null
+  },
+  "coimbra-1719-v1": {
+   "doc": 54,
+   "offset": 20,
+   "printed_min": 6,
+   "printed_max": 856
+  },
+  "coimbra-1719-v2": {
+   "doc": 55,
+   "offset": 18,
+   "printed_min": 6,
+   "printed_max": 784
+  },
+  "segundo-seculo-1691-1731": {
+   "doc": 305,
+   "offset": null,
+   "printed_min": null,
+   "printed_max": null
+  }
+ },
+ "W": {}
+}
