@@ -29,3 +29,8 @@ extras/ARSI-catalogs-indexes/
 # auto-structure derived from the .cli headers by the Kleio translation step
 sources/*-auto-structure.json
 sources/*-auto-structure.yaml
+# working scratch / regenerable artefacts
+inferences/portugal-china/.work/
+inferences/pires-1956/pires-map.json
+# machine-specific VS Code settings (interpreter path, local flake8 args)
+.vscode/settings.json
