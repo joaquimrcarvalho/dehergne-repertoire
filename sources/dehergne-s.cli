@@ -896,7 +896,21 @@ kleio$gacto2.str/translations=215
             ls$jesuita-votos/Coadjutor Espiritual/16161126
             ls$jesuita-votos-local/Malaca# @wikidata:Q61089/16161126
             ls$morte/Goa# @wikidata:Q1171/1622
-            ls$dehergne/758/obs=Sequeira, Bartolomeu de (port.) (I) P. 758 N. v. 1569, Lisbonne -E. 1587, Goa (Goa 24, 159v: Siqueira). De 1602 à 1616, Japon, Nagasaki., nov. 1616, Malacca. En 1618 était « Procurador Gérai das Provincias da China e Japâo », économe général, à Goa, et c'est à ce titre que nous le citons (lettre du P. Joâo Roiz Giram, de « Machao », 12 nov. 1618). V. Malacca, 26 nov. 1616, c. spir. (Lus. 20, 84). M. Goa, 1622. Distinct d'un P. de ce nom N. à Lisbonne, lui aussi, E. 1565, emb. 1598., à Sâo Tomé en 1605, et M. à Bangkok en 1607 (Sommekvogel, à corriger par AHSI 22 (1953), 171-176).
+            ls$dehergne/758/obs="""
+               Sequeira, Bartolomeu de (port.) (I) P. 758
+               N. v. 1569, Lisbonne
+               -E. 1587, Goa (Goa 24, 159v: Siqueira).
+               De 1602 à 1616, Japon, Nagasaki.,
+               nov. 1616, Malacca.
+               En 1618 était « Procurador Gérai das Provincias da China e Japâo »,
+                  économe général, à Goa, et c'est à ce titre que nous le citons
+                  (lettre du P. Joâo Roiz Giram, de « Machao », 12 nov. 1618).
+               V. Malacca, 26 nov. 1616, c. spir. (Lus. 20, 84).
+               M. Goa, 1622.
+               Distinct d'un P. de ce nom N. à Lisbonne, lui aussi, E. 1565, emb. 1598.,
+                  à Sâo Tomé en 1605, et M. à Bangkok en 1607
+                  (Sommekvogel, à corriger par AHSI 22 (1953), 171-176).
+            """
 
             referido$João Rodrigues Girão/id=deh-bartolomeu-de-sequeira-ref1/obs=Dehergne 705
                ls$estadia/Macau# @wikidata:Q14773/16181112
