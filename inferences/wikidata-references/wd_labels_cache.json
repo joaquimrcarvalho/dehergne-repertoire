@@ -982,5 +982,2941 @@
  "Q424": {
   "label": "Cambodia",
   "description": "country in Southeast Asia"
+ },
+ "Q47887": {
+  "label": "Nijmegen",
+  "description": "municipality in Gelderland, Netherlands"
+ },
+ "Q1353": {
+  "label": "Delhi",
+  "description": "megacity and union territory of India"
+ },
+ "Q11739": {
+  "label": "Lahore",
+  "description": "capital of the Punjab province, Pakistan"
+ },
+ "Q130994": {
+  "label": "Colmar",
+  "description": "commune in Haut-Rhin, France"
+ },
+ "Q1337497": {
+  "label": "Shashi District",
+  "description": "district in Hubei Province, China"
+ },
+ "Q494299": {
+  "label": "Landsberg am Lech",
+  "description": "city in Bavaria, Germany"
+ },
+ "Q1197219": {
+  "label": "Xinjiang County",
+  "description": "county in Yuncheng Prefecture, Shanxi Province, China"
+ },
+ "Q473181": {
+  "label": "Malabar Coast",
+  "description": "coastline on the southwestern shore line of the mainland Indian subcontinent"
+ },
+ "Q25797": {
+  "label": "Žilina",
+  "description": "capital of the Žilina region in north-western Slovakia"
+ },
+ "Q39193": {
+  "label": "Bohemia",
+  "description": "historical region in the Czech Republic"
+ },
+ "Q2749": {
+  "label": "Augsburg",
+  "description": "city in Bavaria, Germany"
+ },
+ "Q57006": {
+  "label": "Emmerich am Rhein",
+  "description": "town in Kleve District, North Rhine-Westphalia, Germany"
+ },
+ "Q641": {
+  "label": "Venice",
+  "description": "capital city of Veneto, Italy"
+ },
+ "Q4018": {
+  "label": "Navarre",
+  "description": "chartered community of Spain"
+ },
+ "Q186115": {
+  "label": "Montmartre",
+  "description": "large hill in Paris's northern 18th arrondissement"
+ },
+ "Q34412": {
+  "label": "Foshan",
+  "description": "prefecture-level city in Guangdong, China"
+ },
+ "Q474480": {
+  "label": "Louviers",
+  "description": "commune in Eure, France"
+ },
+ "Q16": {
+  "label": "Canada",
+  "description": "country in North America"
+ },
+ "Q2145": {
+  "label": "Quebec City",
+  "description": "capital city of the province of Quebec, Canada"
+ },
+ "Q56208": {
+  "label": "Piazza Armerina",
+  "description": "Italian comune"
+ },
+ "Q13666": {
+  "label": "Messina",
+  "description": "Italian comune in Sicily"
+ },
+ "Q10282": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1015805": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q571766": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q183515": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1241481": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q820476": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q800122": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q174019": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q15041623": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q989892": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q24033": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q277258": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q246693": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q145002": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q673052": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q927929": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1199713": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1880": {
+  "label": "Concepción",
+  "description": "city in Chile"
+ },
+ "Q4078": {
+  "label": "Cape Horn",
+  "description": "headland of the Tierra del Fuego archipelago located in Chile"
+ },
+ "Q2868": {
+  "label": "Lima",
+  "description": "capital and largest city of Peru"
+ },
+ "Q163108": {
+  "label": "Saint-Malo",
+  "description": "commune in Ille-et-Vilaine, France"
+ },
+ "Q669256": {
+  "label": "Vitry-la-Ville",
+  "description": "commune in Marne, France"
+ },
+ "Q552580": {
+  "label": "Cuba",
+  "description": "municipality in Beja District, Portugal"
+ },
+ "Q771546": {
+  "label": "Ourém",
+  "description": "municipality in Santarém District, Portugal"
+ },
+ "Q1891": {
+  "label": "Bologna",
+  "description": "city and commune in Emilia-Romagna, Italy"
+ },
+ "Q1566702": {
+  "label": "Torrozelo",
+  "description": "former civil parish in the municipality of Seia, Portugal"
+ },
+ "Q13917": {
+  "label": "Île-de-France",
+  "description": "administrative region of France"
+ },
+ "Q41876": {
+  "label": "Reims",
+  "description": "city in Marne, France"
+ },
+ "Q659931": {
+  "label": "Longuyon",
+  "description": "commune in Meurthe-et-Moselle, France"
+ },
+ "Q844384": {
+  "label": "Hemuševec",
+  "description": "settlement in the Town of Prelog, Međimurje County, Croatia"
+ },
+ "Q695591": {
+  "label": "Chandannagar",
+  "description": "City in West Bengal, India"
+ },
+ "Q954076": {
+  "label": "Poitou",
+  "description": "historical province of France"
+ },
+ "Q745809": {
+  "label": "Blavet",
+  "description": "river in France"
+ },
+ "Q80338": {
+  "label": "Bengal",
+  "description": "historical and geographical region in the east region of the Indian subcontinent"
+ },
+ "Q595753": {
+  "label": "Arzila",
+  "description": "former civil parish in the municipality of Coimbra, Portugal"
+ },
+ "Q639421": {
+  "label": "Pondicherry",
+  "description": "city in the Union Territory of Puducherry, India"
+ },
+ "Q947102": {
+  "label": "Marthon",
+  "description": "commune in Charente, France"
+ },
+ "Q18": {
+  "label": "South America",
+  "description": "continent located mainly in the southwestern quadrant of the Earth"
+ },
+ "Q1188864": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q14583988": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q197394": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q42651": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q58178": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q11055382": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q373475": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q502379": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q699141": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q216": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2280": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q12193": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q42664": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q706228": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q625570": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q81137": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q14960": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1799": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q12501": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q58675": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q203370": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1164132": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q6616": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q541": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1022249": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q216786": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q917319": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q8717": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2018422": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q3827": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q8818": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q193925": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q13670": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q14091289": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q3812": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q639112": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q11133083": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q7808213": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1069968": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1338218": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2887": {
+  "label": "Santiago",
+  "description": "capital city of Chile"
+ },
+ "Q366189": {
+  "label": "Roman Catholic Archdiocese of Vienne",
+  "description": "suppressed French archdiocese"
+ },
+ "Q1003112": {
+  "label": "Niemodlin",
+  "description": "city of Poland"
+ },
+ "Q7999955": {
+  "label": "Wikłów",
+  "description": "village in Silesian, Poland"
+ },
+ "Q215755": {
+  "label": "Xiangtan",
+  "description": "prefecture-level city in Hunan, China"
+ },
+ "Q569929": {
+  "label": "Ansião",
+  "description": "municipality in Leiria District, Portugal"
+ },
+ "Q399": {
+  "label": "Armenia",
+  "description": "sovereign state in the South Caucasus region of Eurasia"
+ },
+ "Q41183": {
+  "label": "Aleppo",
+  "description": "city in Aleppo Governorate, Syria"
+ },
+ "Q545": {
+  "label": "Baltic Sea",
+  "description": "inland sea of the Atlantic Ocean basin"
+ },
+ "Q213349": {
+  "label": "Loches",
+  "description": "French commune in Indre-et-Loire, Centre-Val de Loire"
+ },
+ "Q11108336": {
+  "label": "Baiquan Subdistrict",
+  "description": null
+ },
+ "Q6582": {
+  "label": "Carcassonne",
+  "description": "French commune in Aude, Occitania"
+ },
+ "Q1046685": {
+  "label": "Gan River",
+  "description": "river in Jiangxi, China"
+ },
+ "Q174800": {
+  "label": "Mora",
+  "description": "municipality in Évora District, Portugal"
+ },
+ "Q490302": {
+  "label": "Arcos de Valdevez",
+  "description": "municipality in Viana do Castelo District, Portugal"
+ },
+ "Q10362954": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2202401": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1024960": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q167600": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q190827": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q270": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q858": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q273702": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q12892": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1168209": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q132801": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q157856": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1289": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q26849": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q12191": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q194932": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q324551": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q189633": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q174091": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q42053": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q178373": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q204430": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q27275": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q4629": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q202562": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q122803": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q872632": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q15121": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q134698": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q13369": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q7003": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q575020": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q6602": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q71247": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q167141": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q548518": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q166997": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1953": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q360149": {
+  "label": "Roman Catholic Archdiocese of Avignon",
+  "description": "non-metropolitan Roman Catholic Archdiocese in France"
+ },
+ "Q157286": {
+  "label": "Nicobar Islands",
+  "description": "island group in the Indian Ocean"
+ },
+ "Q1152": {
+  "label": "Auvergne",
+  "description": "cultural and historical region of France"
+ },
+ "Q1461842": {
+  "label": "Remicourt",
+  "description": "commune in Vosges, France"
+ },
+ "Q1476": {
+  "label": "Le Mans",
+  "description": "commune in Sarthe, France"
+ },
+ "Q833363": {
+  "label": "Conlie",
+  "description": "commune in Sarthe, France"
+ },
+ "Q31487": {
+  "label": "Kraków",
+  "description": "capital city of Lesser Poland Voivodeship in southern Poland"
+ },
+ "Q36036": {
+  "label": "Lviv",
+  "description": "capital city of Lviv Oblast in western Ukraine"
+ },
+ "Q881": {
+  "label": "Vietnam",
+  "description": "country in Southeast Asia"
+ },
+ "Q7078": {
+  "label": "Rottenburg am Neckar",
+  "description": "city in Baden-Württemberg, Germany"
+ },
+ "Q2656": {
+  "label": "Palermo",
+  "description": "capital of Sicily, Italy"
+ },
+ "Q1190": {
+  "label": "Limousin",
+  "description": "geographic region and former administrative region in France"
+ },
+ "Q298": {
+  "label": "Chile",
+  "description": "country in South America"
+ },
+ "Q414": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q733": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1509703": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q218861": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q207521": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1018241": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q406": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q168954": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q85": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2259460": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q203381": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q958603": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q40104": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1064185": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q478457": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q720252": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1413666": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1363262": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1196398": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q262669": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q12130": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q3992": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2311927": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q42666": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1572516": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q252772": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q18482908": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q667738": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1152302": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q46422": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q816": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q99": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q158274": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q179608": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q83324": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q7619622": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q437": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q95096": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q623134": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q181725": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q388224": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q10086": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q257622": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1339040": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q368619": {
+  "label": "Peggau",
+  "description": "municipality in Graz-Umgebung District, Styria, Austria"
+ },
+ "Q14634": {
+  "label": "Makassar",
+  "description": "city in South Sulawesi Province, Indonesia"
+ },
+ "Q12995": {
+  "label": "Kortrijk",
+  "description": "municipality in West Flanders, Belgium"
+ },
+ "Q727": {
+  "label": "Amsterdam",
+  "description": "capital and most populous city of the Netherlands"
+ },
+ "Q71500": {
+  "label": "Josselin",
+  "description": "commune in Morbihan, France"
+ },
+ "Q1023903": {
+  "label": "Xinhui District",
+  "description": "district in China"
+ },
+ "Q148780": {
+  "label": "Reiningue",
+  "description": "commune in Haut-Rhin, France"
+ },
+ "Q43194": {
+  "label": "Yunnan",
+  "description": "province of China"
+ },
+ "Q2833": {
+  "label": "Freiburg im Breisgau",
+  "description": "large city in Baden-Württemberg, Germany"
+ },
+ "Q22502": {
+  "label": "Taiwan Island",
+  "description": "island in East Asia; main land of the Republic of China (Taiwan)"
+ },
+ "Q1334665": {
+  "label": "Wuhe County",
+  "description": "county"
+ },
+ "Q36167": {
+  "label": "Huế",
+  "description": "former provincial city of Thừa Thiên Huế province, Vietnam"
+ },
+ "Q387396": {
+  "label": "Świdnica",
+  "description": "city and urban gmina of Poland"
+ },
+ "Q11284628": {
+  "label": "Hakata",
+  "description": "City in Fukuoka, Japan"
+ },
+ "Q550963": {
+  "label": "Serpa",
+  "description": "municipality in Beja District, Portugal"
+ },
+ "Q125293": {
+  "label": "Puebla",
+  "description": "capital of the State of Puebla, Mexico"
+ },
+ "Q8356": {
+  "label": "Valladolid",
+  "description": "municipality of the Province of Valladolid in Spain"
+ },
+ "Q144663": {
+  "label": "Hengyang",
+  "description": "prefecture-level city in Hunan, China"
+ },
+ "Q138830": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1997904": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q17269": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q27": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q6122": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q343613": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q12155": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q153732": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q907241": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1640132": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q13362": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q22697": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q154748": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1016717": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q19279": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q103840": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q34600": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q132404": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q8660": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q503945": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1302254": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q868527": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q532560": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q161750": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q565290": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q857618": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q551662": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q44212": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q726910": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q154190": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q491888": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q572041": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1078679": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1023910": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q6247": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q42788": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1031649": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q372840": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q599317": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q621": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q16333": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1777952": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q186037": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q859837": {
+  "label": "Boucagnères",
+  "description": "commune in Gers, France"
+ },
+ "Q100782": {
+  "label": "Colorno",
+  "description": "Italian comune"
+ },
+ "Q30": {
+  "label": "United States",
+  "description": "country located primarily in North America"
+ },
+ "Q101566": {
+  "label": "Schilpario",
+  "description": "Italian comune"
+ },
+ "Q1468648": {
+  "label": "Georgetown",
+  "description": "neighborhood and historic district in Washington, D.C., United States"
+ },
+ "Q13680": {
+  "label": "Caltanissetta",
+  "description": "Italian comune"
+ },
+ "Q635709": {
+  "label": "Aubeterre-sur-Dronne",
+  "description": "commune in Charente, France"
+ },
+ "Q1356667": {
+  "label": "Xinfeng County",
+  "description": "county in Ganzhou, China"
+ },
+ "Q215277": {
+  "label": "Jaffna",
+  "description": "capital city of the Northern Province of Sri Lanka"
+ },
+ "Q184": {
+  "label": "Belarus",
+  "description": "country in Eastern Europe"
+ },
+ "Q656": {
+  "label": "Saint Petersburg",
+  "description": "federal city and former capital of Russia"
+ },
+ "Q837": {
+  "label": "Nepal",
+  "description": "country in South Asia"
+ },
+ "Q640587": {
+  "label": "Sankt Florian",
+  "description": "municipality in Linz-Land District, Upper Austria, Austria"
+ },
+ "Q69060": {
+  "label": "Xining",
+  "description": "capital city of Qinghai province, China"
+ },
+ "Q5869": {
+  "label": "Lhasa",
+  "description": "prefecture-level city and capital of Tibet"
+ },
+ "Q495": {
+  "label": "Turin",
+  "description": "city and commune in Italy"
+ },
+ "Q39473": {
+  "label": "Transylvania",
+  "description": "historical and geographical region in the central and western part of Romania"
+ },
+ "Q2478280": {
+  "label": "Ormus",
+  "description": "kingdom in Persian Gulf, established by Arab princes in 10th c., later under suzerainty of Persia and a client state of the Portuguese Empire"
+ },
+ "Q668318": {
+  "label": "Sárospatak",
+  "description": "town in Borsod-Abaúj-Zemplén county, northern Hungary"
+ },
+ "Q39321": {
+  "label": "Ponte in Valtellina",
+  "description": "Italian comune"
+ },
+ "Q693977": {
+  "label": "Wenns",
+  "description": "municipality in Imst District, Tyrol, Austria"
+ },
+ "Q203309": {
+  "label": "Vesoul",
+  "description": "commune in Haute-Saône, France"
+ },
+ "Q207610": {
+  "label": "Embrun",
+  "description": "commune in Hautes-Alpes, France"
+ },
+ "Q170903": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q515573": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q289852": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q91108": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q772622": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1486": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q780655": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q45761": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q455645": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q877384": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q873021": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q176180": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q871606": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q163795": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q57970": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q187136": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1154509": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1179": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q49831": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q71284": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q6548": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q572755": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q175100": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q211436": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q83104": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q68579": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q34102": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q52101": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q36874": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q866941": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q217681": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q383472": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q659992": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q41185": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q3932": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q41": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q849324": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q815721": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q570829": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q33661928": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q478258": {
+  "label": "Caltagirone",
+  "description": "Italian comune"
+ },
+ "Q979492": {
+  "label": "Taveiro",
+  "description": "former civil parish in the municipality of Coimbra, Portugal"
+ },
+ "Q841304": {
+  "label": "Cartaxo",
+  "description": "municipality in Santarém District, Portugal"
+ },
+ "Q127041": {
+  "label": "Mangaluru",
+  "description": "coastal city in Karnataka state, India"
+ },
+ "Q1003172": {
+  "label": "Proença-a-Nova",
+  "description": "municipality in Castelo Branco District, Portugal"
+ },
+ "Q992645": {
+  "label": "Sabugal",
+  "description": "municipality in Guarda District, Portugal"
+ },
+ "Q1549243": {
+  "label": "Vila Chã",
+  "description": "civil parish in Vila do Conde"
+ },
+ "Q331191": {
+  "label": "Abrantes",
+  "description": "municipality in Santarém District, Portugal"
+ },
+ "Q16896": {
+  "label": "Seurre",
+  "description": "commune in Côte-d'Or, France"
+ },
+ "Q20494": {
+  "label": "Norcia",
+  "description": "Italian commune"
+ },
+ "Q4358404": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q678701": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q116656": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q523596": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q185221": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q35381": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1023424": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1268277": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q207749": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q64774": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q888363": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q36160": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2751": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q54747": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q6624": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q4921805": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q173699": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1012710": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q14118": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q190134": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q13145": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q370187": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2296675": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q3558780": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q249906": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1837211": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1406408": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q736": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q191085": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q213224": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q207095": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q449526": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q9527": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q188780": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q875304": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q174234": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q246257": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q68965": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q160927": {
+  "label": "Blois",
+  "description": "French commune and city in Loir-et-Cher, Centre-Val de Loire"
+ },
+ "Q37776": {
+  "label": "Besançon",
+  "description": "commune in Doubs, France"
+ },
+ "Q820042": {
+  "label": "Salins-les-Bains",
+  "description": "commune in Jura, France"
+ },
+ "Q363391": {
+  "label": "Fuzhou",
+  "description": "prefecture-level city in Jiangxi, People's Republic of China"
+ },
+ "Q2352322": {
+  "label": "Khorasan",
+  "description": "historical region in Asia consisting of western/northern Afghanistan, northeastern Iran, eastern Turkmenistan and Uzbekistan, western Tajikistan, and parts of Kyrgyzstan and Kazakhstan"
+ },
+ "Q43": {
+  "label": "Turkey",
+  "description": "country in West Asia and Southeast Europe"
+ },
+ "Q184883": {
+  "label": "Moulins",
+  "description": "commune in Allier, France"
+ },
+ "Q6381": {
+  "label": "Sarlat-la-Canéda",
+  "description": "French commune in Dordogne, New Aquitaine"
+ },
+ "Q238366": {
+  "label": "Annonay",
+  "description": "commune in Ardèche, France"
+ },
+ "Q1308": {
+  "label": "Como",
+  "description": "Italian city"
+ },
+ "Q2865": {
+  "label": "Kassel",
+  "description": "city in Hesse, Germany"
+ },
+ "Q2766547": {
+  "label": "'s-Hertogenbosch",
+  "description": "capital city of North Brabant, the Netherlands"
+ },
+ "Q491404": {
+  "label": "Caltavuturo",
+  "description": "Italian comune"
+ },
+ "Q470686": {
+  "label": "Massiac",
+  "description": "commune in Cantal, France"
+ },
+ "Q13373": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1216951": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1019173": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q6381698": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q9505": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q22640": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q191126": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q213497": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q134346": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1506615": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q210772": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1068374": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q13134": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q318306": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q986017": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1155278": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q52153": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q793641": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1342537": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q13329": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q54575": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q7673071": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2119651": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q15684": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q150058": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q332310": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q5818": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q16394": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q42392": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q360374": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q20454": {
+  "label": "Saluzzo",
+  "description": "Italian comune"
+ },
+ "Q481879": {
+  "label": "Salemi",
+  "description": "Italian comune"
+ },
+ "Q269823": {
+  "label": "Taggia",
+  "description": "Italian comune"
+ },
+ "Q328601": {
+  "label": "Hirado",
+  "description": "city in Nagasaki Prefecture, Japan"
+ },
+ "Q2634480": {
+  "label": "Farfa Abbey",
+  "description": "church in Fara in Sabina, Italy"
+ },
+ "Q1364185": {
+  "label": "Roman Catholic Archdiocese of Bordeaux",
+  "description": "Catholic archdiocese in France"
+ },
+ "Q212420": {
+  "label": "Sens",
+  "description": "commune in Yonne, France"
+ },
+ "Q229792": {
+  "label": "Montmédy",
+  "description": "commune in Meuse, France"
+ },
+ "Q2527695": {
+  "label": "Vipava",
+  "description": "town in western Slovenia"
+ },
+ "Q1158197": {
+  "label": "Daman district",
+  "description": "district of Dadra and Nagar Haveli and Daman and Diu"
+ },
+ "Q1318478": {
+  "label": "Hötting",
+  "description": "human settlement in Austria"
+ },
+ "Q22690": {
+  "label": "Metz",
+  "description": "city in Grand Est, France"
+ },
+ "Q240": {
+  "label": "Brussels-Capital Region",
+  "description": "federal region of Belgium including the City of Brussels"
+ },
+ "Q1012419": {
+  "label": "Chamdo",
+  "description": "prefecture-level city in Tibet Autonomous Region of China"
+ },
+ "Q79980": {
+  "label": "Varanasi",
+  "description": "city on the banks of the Ganges in the Uttar Pradesh state of India"
+ },
+ "Q170115": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1024471": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q128456": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2199759": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q836": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q20099772": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q10080": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q71455": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q83067": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q206368": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q133069": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q47097": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q32684": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q454875": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q33296": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q867722": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q326806": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q83407": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1005121": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q625157": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q43467": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q20": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q3376": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q26793": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1022611": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q18469187": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q38380": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1643658": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q452622": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q14325": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q551672": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1047664": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q117676": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q40497": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q209834": {
+  "label": "Pamiers",
+  "description": "commune in Ariège, France"
+ },
+ "Q769265": {
+  "label": "Santo André",
+  "description": "civil parish in the municipality of Santiago do Cacém, Portugal"
+ },
+ "Q45797": {
+  "label": "Dunkirk",
+  "description": "commune in Nord, France"
+ },
+ "Q48": {
+  "label": "Asia",
+  "description": "part of terrestrial continent, mainly in the northeastern quadrant"
+ },
+ "Q328015": {
+  "label": "Almada",
+  "description": "municipality in Setúbal District, Portugal"
+ },
+ "Q74308": {
+  "label": "Montdidier",
+  "description": "commune in Somme, France"
+ },
+ "Q1006385": {
+  "label": "Mesão Frio",
+  "description": "municipality in Vila Real District, Portugal"
+ },
+ "Q810664": {
+  "label": "Basto",
+  "description": "civil parish in the municipality of Cabeceiras de Basto, Portugal"
+ },
+ "Q6596": {
+  "label": "Gorizia",
+  "description": "Italian comune"
+ },
+ "Q3545567": {
+  "label": "Santa Cruz",
+  "description": "district of Manila, Philippines"
+ },
+ "Q1250": {
+  "label": "Friuli Venezia Giulia",
+  "description": "autonomous region of Italy"
+ },
+ "Q3711": {
+  "label": "Belgrade",
+  "description": "capital and largest city of Serbia"
+ },
+ "Q273114": {
+  "label": "Požega",
+  "description": "city and settlement in Požega-Slavonia County, Croatia"
+ },
+ "Q269473": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q4191": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q204827": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q230368": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q190963": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q660183": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q958741": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q183": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q687243": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q11725": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q11124318": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q321475": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q995297": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q243849": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2759": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1356725": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1044891": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q171219": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q10296111": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q6625": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q3630": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q34217": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1910956": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q576924": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2258588": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1800786": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q551689": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q849026": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q3319473": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q13142": {
+  "label": "Fano",
+  "description": "town and comune of the province of Pesaro and Urbino in the Marches region of Italy"
+ },
+ "Q44160": {
+  "label": "Toulon",
+  "description": "commune of France"
+ },
+ "Q33962": {
+  "label": "Sanremo",
+  "description": "Italian city and comune"
+ },
+ "Q15878": {
+  "label": "Normandy",
+  "description": "geographical and cultural region which extends over a part of France and the British Channel Islands"
+ },
+ "Q2790": {
+  "label": "Udine",
+  "description": "Italian comune"
+ },
+ "Q1005138": {
+  "label": "Crato",
+  "description": "municipality in Portalegre District, Portugal"
+ },
+ "Q605051": {
+  "label": "Touraine",
+  "description": "historical province of France"
+ },
+ "Q31926034": {
+  "label": "Zaragoza",
+  "description": "capital city of Zaragoza Municipality, Spain"
+ },
+ "Q639412": {
+  "label": "Tarazona",
+  "description": "municipality of Spain"
+ },
+ "Q575809": {
+  "label": "Benasque",
+  "description": "municipality of Spain"
+ },
+ "Q11959": {
+  "label": "Alicante",
+  "description": "city in Valencian Community, Spain"
+ },
+ "Q202560": {
+  "label": "Carpentras",
+  "description": "commune in Vaucluse, France"
+ },
+ "Q3927": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q626": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q36": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q208158": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q4578286": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1421494": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q471321": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q986093": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q637612": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q30188": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2066907": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q605706": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1055349": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q3757": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q53896": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q13629": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q219608": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q46539546": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q134544809": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q941967": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q3125460": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q136470217": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q93455": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q966825": {
+  "label": "Pombal",
+  "description": "municipality in Leiria District, Portugal"
+ },
+ "Q1000052": {
+  "label": "Coruche",
+  "description": "municipality in Santarém District, Portugal"
+ },
+ "Q36378": {
+  "label": "Fribourg",
+  "description": "capital of the canton of Fribourg, Switzerland"
+ },
+ "Q136840240": {
+  "label": "Vila Cova de Alva",
+  "description": "historic town and civil parish seat in the municipality of Arganil, Portugal"
+ },
+ "Q1784994": {
+  "label": "Roman Catholic Archdiocese of Braga",
+  "description": "Roman Catholic archdiocese in Portugal"
+ },
+ "Q1774076": {
+  "label": "Zhoushan Island",
+  "description": "island in People's Republic of China"
+ },
+ "Q239908": {
+  "label": "Saint-Pol-de-Léon",
+  "description": "commune in Finistère, France"
+ },
+ "Q107426": {
+  "label": "Anjou",
+  "description": "province in the lower Loire Valley in France"
+ },
+ "Q2032749": {
+  "label": "Church of the Saviour",
+  "description": "church in Beijing"
+ },
+ "Q1173": {
+  "label": "Burgundy",
+  "description": "former administrative region of France"
+ },
+ "Q1081204": {
+  "label": "Hainan Island",
+  "description": "island in China which makes up the majority of the province of the same name"
+ },
+ "Q1365421": {
+  "label": "Roman Catholic Archdiocese of Reims",
+  "description": "Catholic archdiocese in France"
+ },
+ "Q204979": {
+  "label": "Vézelay",
+  "description": "commune in Yonne, France"
+ },
+ "Q603125": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q393836": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q19770": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q41329": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q622819": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q19944": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q840373": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q929997": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q13360": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q837507": {
+  "label": "Le Russey",
+  "description": "commune in Doubs, France"
+ },
+ "Q23047": {
+  "label": "Cahors",
+  "description": "commune in Lot, France"
+ },
+ "Q1020836": {
+  "label": "Rio Tinto",
+  "description": "civil parish in Gondomar"
+ },
+ "Q997608": {
+  "label": "Redondo",
+  "description": "municipality in Évora District, Portugal"
+ },
+ "Q81997": {
+  "label": "Bolonha-sobre-o-Mar",
+  "description": "French commune in Pas-de-Calais, Hauts-de-France"
+ },
+ "Q172593": {
+  "label": "Montauban",
+  "description": "commune in Tarn-et-Garonne, France"
+ },
+ "Q757101": {
+  "label": "Dagda",
+  "description": "city in Krāslava Municipality, Latvia"
+ },
+ "Q285879": {
+  "label": "Bingen am Rhein",
+  "description": "German town on the Rhine, home of the Mäuseturm"
+ },
+ "Q5582862": {
+  "label": "Cusco",
+  "description": "historic city of Peru, capital of the Department of Cusco"
+ },
+ "Q426953": {
+  "label": "Arganil",
+  "description": "municipality in Coimbra District, Portugal"
+ },
+ "Q791134": {
+  "label": "Avis",
+  "description": "municipality in Portalegre District, Portugal"
+ },
+ "Q917535": {
+  "label": "Loures",
+  "description": "municipality in Lisboa District, Portugal"
+ },
+ "Q333483": {
+  "label": "Ternate Island",
+  "description": "island in Ternate City, North Maluku Province, Indonesia"
+ },
+ "Q250615": {
+  "label": "Galafura",
+  "description": "former civil parish in the municipality of Peso da Régua, Portugal"
+ },
+ "Q64355": {
+  "label": "Nespereira",
+  "description": "civil parish in the municipality of Cinfães, Portugal"
+ },
+ "Q1484005": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1137": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1858": {
+  "label": "Hanoi",
+  "description": "capital of Vietnam"
+ },
+ "Q52842": {
+  "label": "Kalisz",
+  "description": "city with powiat rights of Poland"
+ },
+ "Q211371": {
+  "label": "Greater Poland",
+  "description": "historical region of Poland"
+ },
+ "Q6454": {
+  "label": "Calais",
+  "description": "commune in Pas-de-Calais, France"
+ },
+ "Q21008210": {
+  "label": "Cherbourg-en-Cotentin",
+  "description": "commune in Manche, France"
+ },
+ "Q1196389": {
+  "label": "Wen'an County",
+  "description": "county in Hebei, China"
+ },
+ "Q34820": {
+  "label": "Santo Domingo",
+  "description": "capital of the Dominican Republic"
+ },
+ "Q1012522": {
+  "label": "Golegã",
+  "description": "municipality in Santarém District, Portugal"
+ },
+ "Q47465": {
+  "label": "Aix-en-Provence",
+  "description": "French commune in Bouches-du-Rhône, Provence-Alpes-Côte d'Azur"
+ },
+ "Q6526": {
+  "label": "Bolzano",
+  "description": "capital of South Tyrol, Italy"
+ },
+ "Q745074": {
+  "label": "Sieradz",
+  "description": "town on the Warta river in central Poland"
+ },
+ "Q268": {
+  "label": "Poznań",
+  "description": "capital of the Greater Poland Voivodeship in west-central Poland"
+ },
+ "Q765518": {
+  "label": "Saveh",
+  "description": "city in Markazi Province, Iran"
+ },
+ "Q62776": {
+  "label": null,
+  "description": "municipality of the Philippines in the province of Cavite"
+ },
+ "Q1201532": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q10325": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q56197": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q5823": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1028": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q83362": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q326879": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1296": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q3299137": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q385026": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q12996": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1309": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1024623": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q463252": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q206933": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q854468": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q42362": {
+  "label": "Maranhão",
+  "description": "state in the Northeast Region of Brazil"
+ },
+ "Q2258947": {
+  "label": "Avelãs de Caminho",
+  "description": "civil parish in the municipality of Anadia, Portugal"
+ },
+ "Q1492": {
+  "label": "Barcelona",
+  "description": "city in Catalonia, Spain"
+ },
+ "Q151999": {
+  "label": "Dauphiné",
+  "description": "historical province of France"
+ },
+ "Q651724": {
+  "label": "Pittem",
+  "description": "municipality in West Flanders, Belgium"
+ },
+ "Q36485": {
+  "label": "Hưng Yên",
+  "description": "provincial city of Vietnam"
+ },
+ "Q49363786": {
+  "label": "Rio de Mouro",
+  "description": "town seat of the Parish of Rio de Mouro, Sintra"
+ },
+ "Q1006": {
+  "label": "Guinea",
+  "description": "sovereign state in West Africa"
+ },
+ "Q988863": {
+  "label": "Marvão",
+  "description": "municipality in Portalegre District, Portugal"
+ },
+ "Q703854": {
+  "label": "Arruda dos Vinhos",
+  "description": "municipality in Lisboa District, Portugal"
+ },
+ "Q1156": {
+  "label": "Mumbai",
+  "description": "capital city in Maharashtra, India"
+ },
+ "Q31": {
+  "label": "Belgium",
+  "description": "country in western Europe"
+ },
+ "Q52981": {
+  "label": "Faenza",
+  "description": "town and comune in Italy"
+ },
+ "Q185721": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q125278": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1012362": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q47135": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q181285": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q5484": {
+  "label": "Caspian Sea",
+  "description": "largest landlocked salt lake, located between Europe and Asia"
+ },
+ "Q203759": {
+  "label": "Istres",
+  "description": "commune in Bouches-du-Rhône, France"
+ },
+ "Q1364921": {
+  "label": "Roman Catholic Archdiocese of Lyon",
+  "description": "Roman Catholic Metropolitan archdiocese in Lyon, France"
+ },
+ "Q22052": {
+  "label": "Arona",
+  "description": "Italian comune"
+ },
+ "Q6259": {
+  "label": "Pavia",
+  "description": "Italian comune"
+ },
+ "Q2220344": {
+  "label": "Torrados",
+  "description": "former civil parish in the municipality of Felgueiras, Portugal"
+ },
+ "Q241767": {
+  "label": "Plasencia",
+  "description": "Spanish city"
+ },
+ "Q12303": {
+  "label": "Jerez de la Frontera",
+  "description": "municipality and city in the Province of Cádiz, Spain"
+ },
+ "Q986572": {
+  "label": "Simancas",
+  "description": "municipality of Spain"
+ },
+ "Q752137": {
+  "label": "Tàrrega",
+  "description": "municipality of Catalonia, Spain"
+ },
+ "Q284027": {
+  "label": "Dzungaria",
+  "description": "geographical region in northwest China corresponding to the northern half of Xinjiang"
+ },
+ "Q338033": {
+  "label": "Jinchuan County",
+  "description": "county in Ngawa, Sichuan, China"
+ },
+ "Q861592": {
+  "label": "Mortágua",
+  "description": "municipality in Viseu District, Portugal"
+ },
+ "Q1022585": {
+  "label": "Fão",
+  "description": "civil parish in the municipality of Esposende, Portugal"
+ },
+ "Q769062": {
+  "label": "Monforte",
+  "description": "municipality in Portalegre District, Portugal"
+ },
+ "Q35765": {
+  "label": "Osaka",
+  "description": "designated city in Osaka Prefecture, Japan"
+ },
+ "Q1003140": {
+  "label": "Sernancelhe",
+  "description": "municipality in Viseu District, Portugal"
+ },
+ "Q7565244": {
+  "label": "Sousel",
+  "description": "municipality in Portalegre District, Portugal"
+ },
+ "Q1012714": {
+  "label": "Vouzela",
+  "description": "municipality in Viseu District, Portugal"
+ },
+ "Q999446": {
+  "label": "Idanha-a-Nova",
+  "description": "municipality in Castelo Branco District, Portugal"
+ },
+ "Q543542": {
+  "label": "Portimão",
+  "description": "municipality in Faro District, Portugal"
+ },
+ "Q10916242": {
+  "label": "Youwei Town",
+  "description": null
+ },
+ "Q10417": {
+  "label": "Dillingen on the Danube District",
+  "description": "district in Swabia, Bavaria, Germany"
+ },
+ "Q16963": {
+  "label": "Jiangsu",
+  "description": "province of China"
+ },
+ "Q11077646": {
+  "label": null,
+  "description": "town in Shayang County, Hubei province, China"
+ },
+ "Q10310": {
+  "label": "Strambino",
+  "description": "Italian comune"
+ },
+ "Q37": {
+  "label": "Lithuania",
+  "description": "country in northeastern Europe"
+ },
+ "Q23253": {
+  "label": "Spinazzola",
+  "description": "town in Italy"
+ },
+ "Q1083": {
+  "label": "Salerno",
+  "description": "Italian city and commune of Campania"
+ },
+ "Q58477": {
+  "label": "Capua",
+  "description": "Italian comune"
+ },
+ "Q131329": {
+  "label": "Arras",
+  "description": "commune in Pas-de-Calais, France"
+ },
+ "Q845662": {
+  "label": "Machilipatnam",
+  "description": "city in Krishna district, Andhra Pradesh, India"
+ },
+ "Q1387075": {
+  "label": "Talavera la Real",
+  "description": "municipality of Spain"
+ },
+ "Q170688": {
+  "label": "Santa Cruz de la Sierra",
+  "description": "city in eastern Bolivia"
+ },
+ "Q13619": {
+  "label": "Cosenza",
+  "description": "Italian comune in the province of Cosenza, Calabria"
+ },
+ "Q5836": {
+  "label": "Toledo",
+  "description": "municipality in central Spain"
+ },
+ "Q946761": {
+  "label": "Mondéjar",
+  "description": "municipality of Spain"
+ },
+ "Q385591": {
+  "label": "Ōmura-shi",
+  "description": "city in Nagasaki Prefecture, Japan"
+ },
+ "Q2900": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1897": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q16635": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1015480": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q165015": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q566315": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q6397066": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q53742": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q31213639": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1750966": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q471422": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q81398": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q15098": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q21": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q812": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1563": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q183557": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q288": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q182481": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1861": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q5705": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q367354": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q663893": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2742": {
+  "label": "Münster",
+  "description": "city in North Rhine-Westphalia, Germany"
+ },
+ "Q1339298": {
+  "label": "Schloß Neuhaus",
+  "description": "quarter of Paderborn, Germany"
+ },
+ "Q1006772": {
+  "label": "Ogrodzieniec",
+  "description": "city in the Lesser Poland part of the Silesian Voivodeship, Poland"
+ },
+ "Q183111": {
+  "label": "Jihlava",
+  "description": "statutory city in Jihlava District, Vysočina Region, the Czech Republic"
+ },
+ "Q622817": {
+  "label": "Tomar",
+  "description": "municipality in Santarém District, Portugal"
+ },
+ "Q1469348": {
+  "label": "Vinha da Rainha",
+  "description": "civil parish in the municipality of Soure, Portugal"
+ },
+ "Q2258397": {
+  "label": "Sosa",
+  "description": "civil parish in the municipality of Vagos, Portugal"
+ },
+ "Q48344": {
+  "label": "Recife",
+  "description": "municipality of Pernambuco state, Brazil"
+ },
+ "Q25263": {
+  "label": "Azores",
+  "description": "Atlantic Ocean archipelago and autonomous region of Portugal"
+ },
+ "Q893339": {
+  "label": "Borba",
+  "description": "municipality in Évora District, Portugal"
+ },
+ "Q4810289": {
+  "label": "Assolna",
+  "description": "human settlement in India"
+ },
+ "Q1024791": {
+  "label": "Rio de Galinhas",
+  "description": "former civil parish in the municipality of Marco de Canaveses, Portugal"
+ },
+ "Q10290492": {
+  "label": "Gondelim",
+  "description": "human settlement in Portugal"
+ },
+ "Q2844": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q128206": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q643843": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q744167": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q158422": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q639862": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q750594": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q861208": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q137762441": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2383366": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q208793": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q28301": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q791602": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q513049": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q15695": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q50157": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q68144": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q36947": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q3963": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q2999": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q3936": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
+ },
+ "Q1720": {
+  "label": null,
+  "description": "(fetch error: HTTP Error 429: Too Many Requests)"
  }
 }
