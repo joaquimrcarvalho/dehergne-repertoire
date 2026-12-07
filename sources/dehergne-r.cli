@@ -1,4 +1,6 @@
-kleio$gacto2.str/translations=226
+kleio$gacto2.str/translations=227
+
+   property$multiple-entry-flag/124
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-121
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    link$bdcconline/"https://bdcconline.net/en/stories/$1"/obs=Biographical Dictionary of Chinese Christianity
@@ -788,7 +790,7 @@ kleio$gacto2.str/translations=226
             ls$jesuita-estatuto/Padre
             ls$nome-chines/Fou Tso-Lin
             ls$nome-chines/Li-sseu
-            ls$nascimento/Lisboa# @wikidata:Q597/17160831
+            ls$nascimento/Lisboa# @wikidata:Q597/17130831
             ls$jesuita-entrada/Lisboa%?# @wikidata:Q597 Catálogo dos Sojeitos… 1711-1758 (1909-1911)/17280501
             ls$embarque/[Para a China]/17350413#não padre
             ls$wicky/1824/17350413
