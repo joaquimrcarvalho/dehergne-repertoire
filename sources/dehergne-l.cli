@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=209
+kleio$gacto2.str/translations=210
 
    property$multiple-entry-flag/124
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-130
@@ -1116,7 +1116,7 @@ kleio$gacto2.str/translations=209
             referido$Philippe-Stanislas K'ang/id=deh-jean-regis-lieou-ref2
                ls$embarque/Villeflix/17491219
 
-            referido$Jean-Baptiste Lieou/id=deh-deh-jean-regis-lieou-ref3
+            referido$Jean-Baptiste Lieou/id=deh-jean-regis-lieou-ref3
                ls$jesuita-ordenacao-padre/?/1753
 
          n$Paul Lieou/xmesmo_que=deh-pierre-martial-cibot/id=deh-paul-lieou

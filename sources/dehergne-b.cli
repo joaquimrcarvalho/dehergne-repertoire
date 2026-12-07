@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=247
+kleio$gacto2.str/translations=248
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-182
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
 
@@ -500,7 +500,7 @@ kleio$gacto2.str/translations=247
                ls$morte/Autun# @wikidata:Q190827/17281211
                ls$dehergne/84-ref1/obs=Nous connaissons un P. Jacques de Bart (Debart), N. « Aeduus », « Augustodun. », à Autun, 10 déc. 1664, E. 25 sept. 1683 {Camp. 13, 20), qui fera ses V. le 2 févr. 1699 « Altissiodori », à Auxerre, pr. (Gai. 14, 535)., M. à Autun, 11 déc. 1728. Pas question de départ en Chine, à notre connaissance.
 
-            referido$Jakob Bartche/id=deh-deh-jacques-bart-ref2
+            referido$Jakob Bartche/id=deh-jacques-bart-ref2
                ls$nacionalidade/Alemanha
                ls$jesuita-estatuto/Padre
                ls$jesuita-tarefa/enviado à China/16970000#não chega a ir à China
@@ -508,7 +508,7 @@ kleio$gacto2.str/translations=247
                ls$jesuita-votos-local/Varsóvia# @wikidata:Q270/17020202
                ls$dehergne/84-ref2/obs= Mais il y a aussi un P. Jakob Bartche, allemand, que le catal. de France 1697 ex., Franc. 24, 388v, marque parmi ceux qui doivent s'embarquer incessamment pour la Chine « navem propé diem conscensuri ad Sinas profecturi ». Il fera ses V. « Varsaviae », à Varsovie, 2 févr. 1702, pr. et il signe P. Jacobus Bartsch (Germ. 30, 386). Il n'est pas venu en Chine.
 
-            referido$Jean Barse/id=deh-deh-jacques-bart-ref3
+            referido$Jean Barse/id=deh-jacques-bart-ref3
                ls$jesuita-estatuto/Padre
                ls$estadia/Síria# @wikidata:Q858/17060000
                ls$morte/Síria# @wikidata:Q858/17151005

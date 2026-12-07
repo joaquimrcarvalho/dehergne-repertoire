@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=268
+kleio$gacto2.str/translations=269
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-175
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-a/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs="""
@@ -1111,7 +1111,7 @@ kleio$gacto2.str/translations=268
                ls$estadia/Lorient# @wikidata:Q71724/17491229#até
                ls$embarque/Villeflix/17491229
 
-            referido$Luís XIV/id=deh-deh-jean-joseph-marie-amiot-ref3
+            referido$Luís XIV/id=deh-jean-joseph-marie-amiot-ref3
                ls$tarefa/Assina o brevete de Amiot como superior das missões francesas na China em caso de impedimento do P. Bourgeois/17791118
 
             referido$François Bourgeois/id=deh-jean-joseph-marie-amiot-ref4

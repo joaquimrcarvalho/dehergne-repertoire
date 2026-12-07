@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=130
+kleio$gacto2.str/translations=131
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin2-62
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-t/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs="""
@@ -840,13 +840,13 @@ kleio$gacto2.str/translations=130
             referido$Joachim Bouvet/id=deh-antoine-thomas-ref5/obs=Dehergne 106
                ls$tarefa/Faz um plano da região de Pequim/17050000
 
-            referido$Jean-Baptiste Régis/id=deh-deh-antoine-thomas-ref6/obs=Dehergne 672
+            referido$Jean-Baptiste Régis/id=deh-antoine-thomas-ref6/obs=Dehergne 672
                ls$tarefa/Faz um plano da região de Pequim/17050000
 
-            referido$Dominique Parrenin/id=deh-deh-antoine-thomas-ref7/obs=Dehergne 611
+            referido$Dominique Parrenin/id=deh-antoine-thomas-ref7/obs=Dehergne 611
                ls$tarefa/Faz um plano da região de Pequim/17050000
 
-            referido$Duquesa de Aveiro/id=deh-deh-antoine-thomas-ref8
+            referido$Duquesa de Aveiro/id=deh-antoine-thomas-ref8
                rel$sociabilidade/Corresponde-se com/Antoine Thomas/deh-antoine-thomas
 
          n$Joseph François Tissanier/id=deh-joseph-francois-tissanier
