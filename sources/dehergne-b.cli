@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=248
+kleio$gacto2.str/translations=249
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-182
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
 
@@ -674,8 +674,8 @@ kleio$gacto2.str/translations=248
             ls$wicky/1319/16920000
             ls$wicky-viagem/115/16920000
             ls$estadia/Macau# @wikidata:Q14773/16940711
-            ls$partida/Pequim# @wikidata:Q956/1694
-            ls$estadia/Pequim# @wikidata:Q956
+            ls$partida/Pequim# @wikidata:Q956/>1694-07-11
+            ls$estadia/Pequim# @wikidata:Q956/>1694-07-11:<1699#inferred by ZCode
             ls$profissao/Médico
             ls$profissao/Boticário
             ls$tarefa/Acompanha K'ang Hi como médico na sua viagem ao sul da China/16990000
@@ -738,7 +738,7 @@ kleio$gacto2.str/translations=248
             ls$estadia/Wuchang (Wou-tch'ang)# @wikidata:Q1014420/16950500
             ls$estadia/Changsha# @wikidata:Q174091/17000000
             ls$estadia/Siangtan# @wikidata:Q215755/17010000
-            ls$estadia/Kweilin (Kouei-lin) fou, Kwangsi# @wikidata:Q189633
+            ls$estadia/Kweilin (Kouei-lin) fou, Kwangsi# @wikidata:Q189633/>1701:<1708#inferred by ZCode
             ls$estadia/Wuchang (Wou-tch'ang)# @wikidata:Q1014420/17080000
             ls$estadia/Wuchang (Wou-tch'ang)# @wikidata:Q1014420/17130000
             ls$profissao/Historiador#figurista/17230000
@@ -756,7 +756,7 @@ kleio$gacto2.str/translations=248
             ls$nome-chines/Pa Sin Meou-Sieuou
             ls$nascimento/região d'Avranches#mas não Avranches @wikidata:Q204430/17120824
             ls$jesuita-entrada/Paris# @wikidata:Q90/17310105
-            ls$estadia/Pérsia# @wikidata:Q83311
+            ls$estadia/Pérsia# @wikidata:Q83311/>1731-01-05:<1741#inferred by ZCode
             ls$profissao/Médico
             ls$cargo/Primeiro médico de Nadir Shah/17410000
             ls$cargo/Primeiro médico de Nadir Shah/17470000
@@ -826,7 +826,7 @@ kleio$gacto2.str/translations=248
             ls$estadia/Cantão# @wikidata:Q16572/17670000
             ls$partida/Ilê-de-France# @wikidata:Q13917/17670000
             ls$estadia/Cantão# @wikidata:Q16572/17680000
-            ls$partida/Ilê-de-France#de vez, não pode estar no Cantão nem entrar nas províncias @wikidata:Q13917
+            ls$partida/Île-de-France#de vez, não pode estar em Cantão nem entrar nas províncias @wikidata:Q13917/>1768#inferred by ZCode
             ls$jesuita-ordenacao-padre/Trier%Trèves# @wikidata:Q3138/17640923
             ls$dehergne/94/obs=Béguin, Jean Claude (franç.) P. 94 N. 18 mai 1732, Marcy, d. de Laon -E. 21 janv. 1753 (Camp. 17, 28v). A. 1767, Canton, repart île de France., 1768, Canton., repart pour de bon, puisqu'il ne peut ni séjourner à Canton, ni entrer dans les provinces. P. 23 sept. 1764, à Trêves, ordonné par l'évêque de Miriophit. suffragant de Trêves (Camp. 17, 286v). Fils de Jean Béguin et de Marie-Anne Duchesne, né et baptisé le même jour, paroisse St Médard de Marcy-sous-Marle (communication de M. G. Dumas, Directeur des Archives de l'Aisne). Pf. 925.
 
@@ -897,7 +897,7 @@ kleio$gacto2.str/translations=248
             ls$wicky-viagem/113/16900408
             rel$sociabilidade/Companheiro/Alessandro Cicero/deh-pietro-balemonte-ref1/data=16900408
             ls$estadia/Macau# @wikidata:Q14773/16920000
-            ls$estadia/Cochinchina# @wikidata:Q505503[centrada na atual Da Nang wikidata:Q25282]/obs=marqué pourtant, en 1700, comme étant de la vice-province de Chine (JS 134, 387v) nous n'avons pas retrouvé sa formule de voeux et ignorons s'il a effectivement travaillé en Chine.
+            ls$estadia/Cochinchina# @wikidata:Q505503[centrada na atual Da Nang wikidata:Q25282]/>1692:<1700-05-27#inferred by ZCode/obs=marqué pourtant, en 1700, comme étant de la vice-province de Chine (JS 134, 387v) nous n'avons pas retrouvé sa formule de voeux et ignorons s'il a effectivement travaillé en Chine.
             ls$morte/Cochinchina (prisão)# @wikidata:Q505503[centrada na atual Da Nang wikidata:Q25282]/17000527#ou 17000528
             ls$dehergne/97/obs=Belmonte, Pietro (ital.) P. 97 N. « 10 avril 1654, Ariminensis è prov. Veneta », à Rimini (Ven. 43, 134). E. 4 nov. 1673 (JS 26, 45v) -Emb. 8 avril 1690 (W 1275) avec Cicero., A. Macao 1692., puis Cochinchine., marqué pourtant, en 1700, comme étant de la vice-province de Chine (JS 134, 387v) nous n'avons pas retrouvé sa formule de voeux et ignorons s'il a effectivement travaillé en Chine. M. en prison, en Cochinchine, 27 mai 1700 (HS 49, 225 et 50, 58., Lus. 58 II, 533)., le 28 mai dit Streit VI, 1467 (NLE VIII (1823). Pf. 467.
 
@@ -915,7 +915,7 @@ kleio$gacto2.str/translations=248
             ls$estadia/Lorient# @wikidata:Q71724/17430000
             ls$embarque/?/17430000
             ls$estadia/Macau# @wikidata:Q14773/17440712
-            ls$estadia/Pequim# @wikidata:Q956
+            ls$estadia/Pequim# @wikidata:Q956/>1744-07-12:<1750-08-15#inferred by ZCode
             ls$profissao/Matemático
             ls$profissao/Construtor
             ls$profissao/Cartógrafo
@@ -988,14 +988,14 @@ kleio$gacto2.str/translations=248
             ls$embarque/Le Gaillard/16870301/obs=informação na entrada do seu Companheiro de viagem Marcel Leblanc, Dehergne 454
             ls$estadia/Sião# @wikidata:Q869/16871000
             ls$estadia/Goa# @wikidata:Q1171/16890000#preso
-            ls$estadia/Malaca#interceptado pelos holandeses e reconduzido à Europa @wikidata:Q61089
+            ls$estadia/Malaca#interceptado pelos holandeses e reconduzido à Europa @wikidata:Q61089/>1689:<1691#inferred by ZCode
             ls$estadia/Paris# @wikidata:Q90/16910000
             ls$partida/China# @wikidata:Q148/16910000#outono, por terra
             ls$estadia/Esmirna, Pérsia# @wikidata:Q35997/16911100
             ls$estadia/Yerevan%Erivan# @wikidata:Q1953/16920500
             ls$estadia/Surat# @wikidata:Q4629/16930100
             ls$estadia/Goa# @wikidata:Q1171/16930200
-            ls$estadia/Chandannagar%Chandernagor# @wikidata:Q695591
+            ls$estadia/Chandannagar%Chandernagor# @wikidata:Q695591/>1693-02#inferred by ZCode
             ls$profissao/Astrónomo
             ls$profissao/Botânico
             ls$jesuita-ordenacao-padre/?/16860000
@@ -1028,9 +1028,9 @@ kleio$gacto2.str/translations=248
             ls$jesuita-entrada/?/16991107#ou 16991031
             ls$embarque/?/000000/obs=Emb. avec le P. François Drion, franciscain., intercepté par les Hollandais à Batavia et conduit prisonnier en Hollande. Le catal. Toulouse le dit arr. en Chine en 1706., celui de 1707-08 avoue « redux Parisios ex captivitate »., mais les catal. 1708-09 à 1710-11 continuent de le marquer en Chine. En fait, il passe au Mexique, puis revient en France.
             rel$sociabilidade/Companheiro/François Drion/deh-gilbert-bordes-ref1
-            ls$estadia/Batávia#feito prisioneiro @wikidata:Q1199713
-            ls$estadia/Holanda#prisioneiro @wikidata:Q55
-            ls$estadia/México#? @wikidata:Q96
+            ls$estadia/Batávia#feito prisioneiro @wikidata:Q1199713/>1699-11-07:<1707-08#inferred by ZCode
+            ls$estadia/Holanda#prisioneiro @wikidata:Q55/>1699-11-07:<1707-08#inferred by ZCode
+            ls$estadia/México#? @wikidata:Q96/>1699-11-07#inferred by ZCode
             ls$jesuita-votos/Coadjutor temporal/17080202
             ls$morte/?/17120000#cerca de
             ls$dehergne/102/obs=Bordes (Borde), Gilbert (franç.) fr. coadj. 102 Bourdon (WB n° 152, p. 10). N. « Boius », 1671 -E. 7 nov. 1699 (Tolos. 13, 369) ou N. « Arvernus », en Auvergne, 25 févr. 1674 -E. 31 oct. 1699 (Tolos. 13, 264v). Emb. avec le P. François Drion, franciscain., intercepté par les Hollandais à Batavia et conduit prisonnier en Hollande. Le catal. Toulouse le dit arr. en Chine en 1706., celui de 1707-08 avoue « redux Parisios ex captivitate »., mais les catal. 1708-09 à 1710-11 continuent de le marquer en Chine. En fait, il passe au Mexique, puis revient en France. V. 2 févr. 1708, coadj. temp. (Tolos. 14, 48v). M. vers 1712. Pf. 981., WB 152 p. 10 semble le confondre avec les fr. Rodes et Brocard.
@@ -1044,8 +1044,8 @@ kleio$gacto2.str/translations=248
             ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$nome/João de Borja Kouo
             ls$nome-chines/Kouo
-            ls$estadia/Hainan#passa sete anos lá @wikidata:Q42200
-            ls$estadia/Fatshan, Kwangtung# @wikidata:Q34412
+            ls$estadia/Hainan#passa sete anos lá @wikidata:Q42200/<1703#inferred by ZCode
+            ls$estadia/Fatshan, Kwangtung# @wikidata:Q34412/<1703#inferred by ZCode
             ls$estadia/Macau# @wikidata:Q14773/17030000
             ls$estadia/Sião# @wikidata:Q869/17080000
             ls$morte/Macau# @wikidata:Q14773/17221213
@@ -1137,7 +1137,7 @@ kleio$gacto2.str/translations=248
             ls$nome-chines/Pei Tsin Ming-Yuan
             ls$nascimento/Mans ou Conlie (Sarthe)# @wikidata:Q1476 ou wikidata:Q833363/16560718
             ls$jesuita-entrada/?/16731009
-            ls$estadia/Brest# @wikidata:Q12193/1685030
+            ls$estadia/Brest# @wikidata:Q12193/16850300
             ls$embarque/?/16850303#um dos seis jesuítas matemáticos de Luís XIV
             ls$profissao/Matemático
             ls$estadia/Ningpo# @wikidata:Q42780/16870723
@@ -1148,9 +1148,9 @@ kleio$gacto2.str/translations=248
             ls$estadia/La Rochelle# @wikidata:Q82185/16980307
             ls$embarque/Amphitrite/16980307
             ls$estadia/China# @wikidata:Q148/16990300
-            ls$partida/França# @wikidata:Q142/17060102#puor les rites chinois
-            ls$estadia/Cantão#chamado de volta a Pequim @wikidata:Q16572
-            ls$estadia/Pequim# @wikidata:Q956
+            ls$partida/França# @wikidata:Q142/17060102#pour les rites chinois
+            ls$estadia/Cantão#chamado de volta a Pequim @wikidata:Q16572/>1706-01-02:<1708#inferred by ZCode
+            ls$estadia/Pequim# @wikidata:Q956/>1708#inferred by ZCode
             ls$profissao/Cartógrafo/17080000
             ls$tarefa/Trabalhos de cartografia/17080000
             ls$jesuita-ordenacao-padre/?/16850114#antes de, início de 1685, fez a primeira missa nesta data
@@ -1198,18 +1198,18 @@ kleio$gacto2.str/translations=248
             ls$partida/Goa# @wikidata:Q1171/16510101#a caminho de Roma
             ls$jesuita-cargo/Procurador da Vice-província da China/16510000
             ls$chegada/Goa# @wikidata:Q1171/16510500#a caminho de Roma
-            ls$estadia/Pérsia# @wikidata:Q83311
-            ls$estadia/Esmirna, Pérsia# @wikidata:Q35997
+            ls$estadia/Pérsia# @wikidata:Q83311/>1651-05:<1652-12-16#inferred by ZCode
+            ls$estadia/Esmirna, Pérsia# @wikidata:Q35997/>1651-05:<1652-12-16#inferred by ZCode
             ls$estadia/Veneza# @wikidata:Q641/16521216
             ls$tarefa/Encontra-se com o Doge/16521216
-            ls$estadia/Roma#três anos sem ser recebido pelo papa @wikidata:Q220
-            ls$estadia/Lisboa# @wikidata:Q597/16560530#antes de, partida
+            ls$estadia/Roma#três anos sem ser recebido pelo papa @wikidata:Q220/>1652-12-16:<1656-03-30#inferred by ZCode
+            ls$estadia/Lisboa# @wikidata:Q597/16560330#antes de, partida
             ls$embarque/Bom Jesus do Carmo#segundo Wicky/16560530
-            ls$wicky/1006a/16560530
+            ls$wicky/1006a/16560330
             ls$wicky-viagem/88/16560330
             ls$estadia/Sião# @wikidata:Q869/16580000
-            ls$estadia/Tonquim# @wikidata:Q622778
-            ls$estadia/[A caminho de Kwangsi]
+            ls$estadia/Tonquim# @wikidata:Q622778/>1658:<1659-08-22#inferred by ZCode
+            ls$estadia/[A caminho de Kwangsi]/>1658:<1659-08-22#inferred by ZCode
             ls$jesuita-ordenacao-padre/?/16410000#cerca de
             ls$jesuita-votos/4V/16490815
             ls$jesuita-votos-local/Macau# @wikidata:Q14773/16490815
@@ -1353,7 +1353,7 @@ kleio$gacto2.str/translations=248
             ls$jesuita-tarefa/Destinado à China/16900000/obs=na verdade irá para o Paraguai
             ls$profissao/Escultor
             ls$profissao/Mosaísta
-            ls$estadia/Paraguai# @wikidata:Q733
+            ls$estadia/Paraguai# @wikidata:Q733/>1690:<1728-08-17#inferred by ZCode
             ls$profissao/Escultor
             ls$profissao/Arquitecto
             ls$profissao/Médico
@@ -1368,7 +1368,7 @@ kleio$gacto2.str/translations=248
             ls$jesuita-estatuto/Padre
             ls$nascimento/Xanto, Saintonge# @wikidata:Q1509703/17190623
             ls$grau-academico/Mestre em Artes#Bordeaux
-            ls$estadia/Bordeaux# @wikidata:Q1479
+            ls$estadia/Bordeaux# @wikidata:Q1479/<1743-12-20#inferred by ZCode
             ls$jesuita-entrada/?/17431220
             ls$estadia/Hukwang#@wikidata:Q2235155/17630000
             ls$estadia/Hukwang#@wikidata:Q2235155/17680000
@@ -1419,9 +1419,9 @@ kleio$gacto2.str/translations=248
             ls$wicky-viagem/122/16990000
             ls$estadia/China# @wikidata:Q148/17010000
             ls$estadia/China# @wikidata:Q148/17270000
-            ls$estadia/Cantão# @wikidata:Q16572
-            ls$estadia/Fatshan# @wikidata:Q34412
-            ls$estadia/Kwangsi# @wikidata:Q15176
+            ls$estadia/Cantão# @wikidata:Q16572/>1701:<1707#inferred by ZCode
+            ls$estadia/Fatshan# @wikidata:Q34412/>1701:<1712#inferred by ZCode
+            ls$estadia/Kwangsi# @wikidata:Q15176/>1701:<1707#inferred by ZCode
             ls$cargo/Vigário forâneo do Cantão e do Kwangsi/17070000
             ls$jesuita-cargo/Superior da residência de Cantão/17080000
             ls$estadia/Fatshan# @wikidata:Q34412/17120000
@@ -1455,7 +1455,7 @@ kleio$gacto2.str/translations=248
             ls$jesuita-entrada/?/16950325
             ls$embarque/Amphitrite/17010000#? Dehergne não indica a data, é esta vide Louis Brouet 119a
             ls$chegada/?/17010909
-            ls$estadia/Pequim# @wikidata:Q956
+            ls$estadia/Pequim# @wikidata:Q956/>1701-09-09:<1718-10-07#inferred by ZCode
             ls$profissao/Construtor
             ls$profissao/Mecânico
             ls$morte/Pequim# @wikidata:Q956/17181007
@@ -1490,7 +1490,7 @@ kleio$gacto2.str/translations=248
             ls$chegada/Cantão# @wikidata:Q16572/16981104
             ls$estadia/Jaochow, Kiangis# @wikidata:Q1356313/17000000
             ls$estadia/Ningpo, Tchö-kiang# @wikidata:Q42780/17010700
-            ls$estadia/Pequim (corte)#? @wikidata:Q956/obs=mandé à la cour de Pékin
+            ls$estadia/Pequim (corte)#? @wikidata:Q956/>1701-07:<1704-09-18#inferred by ZCode/obs=mandé à la cour de Pékin
             ls$jesuita-ordenacao-padre/?/16900000#entre 16900000 e 16930000
             ls$jesuita-ordenacao-padre/?/16930000#entre 16900000 e 16930000
             ls$jesuita-votos/4V/16970815
@@ -1514,7 +1514,7 @@ kleio$gacto2.str/translations=248
             ls$nascimento/Perche, diocese de Chartres# @wikidata:Q958603/17030610
             ls$jesuita-entrada/?/17381005
             ls$chegada/?/17401010
-            ls$estadia/Pequim# @wikidata:Q956
+            ls$estadia/Pequim# @wikidata:Q956/>1740-10-10#inferred by ZCode
             ls$profissao/Relojoeiro
             ls$profissao/Vidreiro
             ls$jesuita-votos/Coadjutor Temporal/17490202
