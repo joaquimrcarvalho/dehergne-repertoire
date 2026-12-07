@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=225
+kleio$gacto2.str/translations=226
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-121
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    link$bdcconline/"https://bdcconline.net/en/stories/$1"/obs=Biographical Dictionary of Chinese Christianity
@@ -2168,7 +2168,7 @@ kleio$gacto2.str/translations=225
                D'Elia II p. 32 hors-texte.
             """
 
-            referida$Almeida/id=deh-michele-ruggiere-ref1/obs=não consegui perceber qual dos Almeidas é
+            referido$Almeida/id=deh-michele-ruggiere-ref1/xmesmo_que=deh-antonio-de-almeida
                ls$estadia/Chao-hing# @wikidata:Q42666/1585#fim do ano
                ls$jesuita-tarefa/Funda a missão de Tchö-kiang/1585#fim do ano
 
