@@ -120,26 +120,27 @@ these files.
 
 ## 3. Preflight: the worktree/branch situation
 
-This is the part that needs care. As of 2026-12-06 there are four worktrees:
+This is the part that needs care. As of 2026-12-07 there are four worktrees:
 
 | Worktree | Branch | State |
 |---|---|---|
 | `/Users/jrc/develop/dehergne-repertoire` | `main` | clean |
 | `/Users/jrc/develop/dehergne-repertoire-anchor-policy` | `iloc-anchor-policy` | dirty: `sources/dehergne-a.cli`, `sources/dehergne-locations-1644.cli`, `sources/dehergne-locations-1701.cli` |
-| `/Users/jrc/develop/dehergne-repertoire-mbook-air` | `entry-statistics` | dirty: many notebooks/inferences; no source `.cli` changes |
+| `/Users/jrc/develop/dehergne-repertoire-mbook-air` | `entry-statistics` | dirty: `sources/dehergne-r.cli` (plus generated `.err`/`.rpt`/`.xml`); many notebooks/inferences |
 | `/Users/jrc/develop/dehergne-repertoire-missing-dates` | `missing-dates` | dirty: `sources/dehergne-b.cli` |
 
-The `iloc-anchor-policy` and `missing-dates` diffs explicitly touch lines with
-`ls$wicky` / `ls$wicky-viagem` / `segundo Wicky`. A rename started from `main`
-will therefore collide with those uncommitted edits if they are not resolved
-first. `entry-statistics` is ahead of `main`; `iloc-anchor-policy` is based on an
-older commit, and `missing-dates` has diverged from `main`.
+The `entry-statistics`, `iloc-anchor-policy` and `missing-dates` diffs touch
+lines with `ls$wicky` / `ls$wicky-viagem` / `segundo Wicky`. A rename started
+from `main` will therefore collide with those uncommitted edits if they are not
+resolved first. `entry-statistics` is ahead of `main`; `iloc-anchor-policy` is
+based on an older commit, and `missing-dates` has diverged from `main`.
 
 **Preconditions before creating the fix worktree:**
 
 1. Announce a short freeze on `sources/*.cli` edits in all worktrees.
-2. Commit or stash the dirty source edits in `iloc-anchor-policy` and
-   `missing-dates`, recording the commit hashes. Do not lose this work.
+2. Commit or stash the dirty source edits in `entry-statistics`,
+   `iloc-anchor-policy` and `missing-dates`, recording the commit hashes. Do not
+   lose this work.
 3. Decide the integration base:
    - **Recommended:** `main` after the in-flight source work has been
      integrated or rebased onto it.
@@ -167,7 +168,9 @@ committed `entry-statistics` ref. Record the base commit:
 git rev-parse HEAD > /tmp/wicky-fix-base.txt
 ```
 
-Do not run the rename in the dirty `mbook-air` worktree.
+Do not run the rename in the dirty `mbook-air` worktree. If the chosen base is
+`entry-statistics`, commit `sources/dehergne-r.cli` on that branch first and use
+the committed ref, not the working tree.
 
 ### Database setup for the fix worktree
 

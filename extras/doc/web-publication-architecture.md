@@ -634,6 +634,13 @@ output is portable to any Markdown viewer or static-site generator.
 Translation is the largest scholarly-content task. Treat it as a first-class
 dataset, not as a rendering afterthought.
 
+An alternative — translating the `.cli` sources themselves into English — is
+explored in
+[english-source-edition-options.md](english-source-edition-options.md). The
+recommendation there is to keep the canonical source in its original language
+and translate at the publication layer (C1, or an English snapshot C2), unless
+a generated English source edition (B) is explicitly required.
+
 ### 8.1 Four translation domains
 
 | Domain | Source | Size | Method |
