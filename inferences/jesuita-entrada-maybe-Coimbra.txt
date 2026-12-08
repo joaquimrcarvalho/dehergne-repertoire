@@ -8,13 +8,36 @@ n$Inácio Lobo/m/id=deh-inacio-lobo
   ls$jesuita-tarefa/Sai da Companhia/
   ls$morte@wikidata/"https://www.wikidata.org/wiki/Q668"%Índia/
   ls$morte/Índia#@wikidata:Q668%aux Indes/
-  ls$dehergne/479//obs=Lobo, Inacio (port.) P. 479 Lou Na-tsio Llang-Kouei (Pf.). N. Coïmbre, 1603 -E. 1624, sorti., puis E. en 1635 pour la seconde fois (JS 134, 312v). Emb., non prêtre, 18 avril 1630 (W 804). Arr. Chine, 1633 (JS 134, 312v)., v. 1631 (?), Foochow, selon JS 134, 309., 1634, Nanchang., 1635, Fukien., v. 1638, Shanghai., Canton. P. en 1631 ou 1632 (JS 134, 312v). M. aux Indes, étant sorti de la Compagnie (Arch. S.J., Tolède, ms 042 n° 14). Pf. 208.
+  ls$dehergne/479//obs="""
+            Lobo, Inacio (port.) P. 479
+            Lou Na-tsio Llang-Kouei (Pf.).
+            N. Coïmbre, 1603 - E. 1624, sorti., puis E. en 1635 pour la seconde fois (JS 134, 312v).
+            Emb., non prêtre, 18 avril 1630 (W 804).
+            Arr. Chine, 1633 (JS 134, 312v)., v. 1631 (?), Foochow, selon JS 134, 309.,
+            1634, Nanchang., 1635, Fukien., v. 1638, Shanghai., Canton.
+            P. en 1631 ou 1632 (JS 134, 312v).
+            M. aux Indes, étant sorti de la Compagnie (Arch. S.J., Tolède, ms 042 n° 14).
+            Pf. 208."""
   ls$nascimento/Coimbra#@wikidata:Q45412/1603
   ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q45412"%Coimbra/1603
-  ls$jesuita-entrada/?/1624
+  ls$jesuita-entrada/?/1624/obs="""
+            Probably the "Inácio Simões", born in Coimbra, aged 24
+            in 1625, with 3 years of Companhia (entry 1622), 
+            "entrou com 2 annos de direito, agora he mestre
+            da seg[un]da classe de Bragança" (Lus. 44 II, p.27, n.508);
+            in 1628 a "P[padre] Inácio Simões" born in Coimbra,
+            appears in "Casa de Provação de Lisboa", age 26, 5 years of Companhia
+            (entry 1623), "estudou casos e leo grammat[ic]a hum anno", 
+            "ajuda o procurador".
+            An "Inácio Simões" born in Coimbra studied Canon Law
+            in the Coimbra University, 1620-1622 
+            https://pesquisa.auc.uc.pt/descriptions/231240
+            Dehergne says "Emb. non prêtre" but Wicki does not
+            qualify the name with either "P." or "Ir.".
+            """
   ls$embarque/?/1630-04-18#não padre
-  ls$wicky/804/1630-04-18
-  ls$wicky-viagem/68/1630-04-18
+  ls$wicki/804/1630-04-18
+  ls$wicki-viagem/68/1630-04-18
   ls$estadia/Foochow, Fukien#@wikidata:Q68481/1631#cerca de ?
   ls$jesuita-ordenacao-padre/?/1631#ou 1632
   ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q68481"%Foochow, Fukien/1631
@@ -27,33 +50,6 @@ n$Inácio Lobo/m/id=deh-inacio-lobo
   ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q41705"%Fukien/1635
   ls$estadia/Shanghai#@wikidata:Q8686/1638#cerca de
   ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q8686"%Shanghai/1638
-
-n$José Estêvão de Almeida/m/id=deh-jose-estevao-de-almeida
-  ls$nacionalidade/Portugal/
-  ls$jesuita-estatuto/Padre/
-  ls$nome/José Estêvão de Almeyda/
-  ls$nome/Joseph Dalmeida/
-  ls$nome/Stephanus Almeida Fan/
-  ls$nome-chines/Fan/
-  ls$nome-chines/Mei Kao Yun-Tiao/
-  ls$nome-chines/Yue-Ts'ing/
-  ls$nome-chines/Mei/
-  ls$nome-chines/Miu#Mieou/
-  ls$nome-chines/Moui Cao/
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q956"%Pequim/
-  ls$estadia/Pequim#@wikidata:Q956/
-  ls$dehergne/24//obs=Almeida (Almeyda), José Estevâo de (port.) (V) P. 24 Joseph Dalmeida (JS 134, 320)., Stephanus Almeida Fan (JS 187, 3v, 5: appelé Fan comme le José de A. (II) ci-dessus). Mei Kao Yun-ïïao (Pf.) Yue-Ts'ing. On trouve Mei transcrit Miu--Mieou (M. 443, 671). Borg. Lat. 523 f 58: Moui Cao. N. 1612, Esgueira (JS 134, 320) -E. 1628. Emb. étant novice, sur le Sacramento, 3 avril 1629 (W 773: José de A.)., 1640 ou 1641, Sian (Si-ngan fou), Shensi., 1645, Puchow, Shansi., puis Pékin (Margiotti, p. 139). M. 1647 (HS 47, 68v: Joseph de A.). Pf. dit: 1644, massacré près de Nanchang (Nan-tch'ang fou) durant la guerre civile. Pf. 248.
-  ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q2258588"%Esgueira, diocese de Coimbra/1612
-  ls$nascimento/Esgueira, diocese de Coimbra#@wikidata:Q2258588/1612
-  ls$jesuita-entrada/?/1628
-  ls$embarque/Sacramento/1629-04-03#era noviço
-  ls$wicky/773/1629-04-03
-  ls$wicky-viagem/67/1629-04-03
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q5826"%Sian (Si-ngan fou), Shensi/1640
-  ls$estadia/Sian (Si-ngan fou), Shensi#@wikidata:Q5826 X'ian no Shaanxi/1640#ou 16410000
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q14105968"%Puchow, Shansi/1645
-  ls$estadia/Puchow, Shansi#@wikidata:Q14105968/1645
-  ls$morte/?/1647#Pf. dit: 1644, massacré près de Nanchang (Nan-tch'ang fou) durant la guerre civile.
 
 n$António Lopes, sénior/m/id=deh-antonio-lopes-senior
   ls$nacionalidade/Portugal/
@@ -78,7 +74,7 @@ n$António Lopes, sénior/m/id=deh-antonio-lopes-senior
                E. 1625, que Lus. 45, 22v dit N. 1605."""
   ls$nascimento/Taveiro, diocese de Coimbra#@wikidata:Q979492/1618
   ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q979492"%Taveiro, diocese de Coimbra/1618
-  ls$jesuita-entrada/?/1631
+  ls$jesuita-entrada/?#não determinado 2026-11-26/1631
   ls$jesuita-votos/coadjutor espiritual/1657-02-05/obs=mas a entrada diz que é Padre
   ls$jesuita-votos-local@wikidata/"https://www.wikidata.org/wiki/Q14773"%Macau/1657-02-05
   ls$jesuita-votos-local/Macau#@wikidata:Q14773%«Amacai», Macau/1657-02-05
@@ -111,198 +107,40 @@ n$Luís Pinheiro/m/id=deh-luis-pinheiro
   ls$dehergne/639//obs=Pinheiro (Pinheyro), Lus (port.) P. 639 N. Esgueira, d. de Coïmbre, 1623 -E. 1637 (Lus. 44 II, 612v)., sorti et E. de nouveau, 1645 (JS 25, 161): Aloysius Pinerius. Ait. au Tonkin en 1640 (Schutte, 406). M. (il n'est plus au catal. de 1659, JS 25, 169, donc M. avant). Il signe à Macao, 2 déc. 1654, l'annuelle de la vice-province de Chine de 1654 (Arch. d. Jap. les. lég. 22bis, f° 431-478, Madrid) et c'est à ce titre que nous le citons.
   ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q2258588"%Esgueira, diocese de Coimbra/1623
   ls$nascimento/Esgueira, diocese de Coimbra#@wikidata:Q2258588/1623
-  ls$jesuita-entrada/?/1637
+  ls$jesuita-entrada@wikidata/"https://www.wikidata.org/wiki/Q45412"%Coimbra/1637
+  ls$jesuita-entrada/Coimbra#@wikidata:Q45412%?/1637/obs="""
+            Noviço em Coimbra: no «Catalogo 1 da Provincia de Portugal feito na
+            Congregação de 1639» (ARSI Lus. 44 II, f. 581, n.º 327) está na secção
+            «Noviços» que fecha a série do Colégio de Coimbra, imediatamente antes do
+            Colégio de Évora: «Fr. Luiz Pinheiro de Esqueira, Bispado de Coimbra, idade 15
+            annos, forças mediocres.» Dehergne dava «E. 1637 (Lus. 44 II, 612v)» sem
+            lugar. Segunda entrada (1645): Dehergne regista que «sorti et E. de nouveau,
+            1645 (JS 25, 161): Aloysius Pinerius». O MHJ confirma a re-entrada mas não dá
+            o lugar: no catálogo de 1650 (Schütte, MHJ, p. 1126) é «P. Aloysius Pignero…
+            Fuit in Societate annos 5 a 2.º ingressu» e no de 1654 (pp. 1108 e 1156) «P.
+            Aloysius Pinheiro… Iterum admissus» / «Fuit in Societate annos 9 a secundo
+            ingressu» — 1645. Em 1640 estava no Tonquim (Schütte, p. 406, citado por
+            Dehergne) e em 1654 assina a anual em Macau; a re-entrada foi provavelmente em
+            Macau, mas não há documento que o diga. A primeira entrada (1637), essa, é
+            Coimbra (Lus. 44 II, f. 581, n.º 327). Confirmação da data no catálogo de
+            1642: ARSI, Lus. 44 II, f. 612v (o fólio citado por Dehergne) regista
+            «societatis 5» — 5 anos de Companhia em 1642 → entrada em 1637, exactamente a
+            data que Dehergne dá e que a lista de noviços de 1639 confirma (f. 581, n.º
+            327: 15 anos de idade). O catálogo de 1642 não dá a casa; a casa (Coimbra) vem
+            da secção «Noviços» do catálogo de 1639. Sem registo de embarque no Wicki: a
+            Liste der Jesuiten- Indienfahrer 1541‑1758 regista outros Pinheiros — Lourenço
+            Pinheiro (24.º envio, 1577, n.º 187) e Manuel Pinheiro (34.º envio, 1591, n.º
+            314) — mas não Luís Pinheiro / Aloysius Pinerius; Dehergne também não lhe dá
+            número de Wicki. O único dado de viagem é a chegada ao Tonquim em 1640
+            (Schütte, p. 406, citado por Dehergne). Não há, portanto, notícia de embarque
+            no Wicki."""
   ls$chegada@wikidata/"https://www.wikidata.org/wiki/Q622778"%Tonquim/1640
   ls$chegada/Tonquim#@wikidata:Q622778/1640
-  ls$jesuita-entrada/?/1645
+  ls$jesuita-entrada/?/1645#"re-entrada; lugar não indicado"
   ls$jesuita-tarefa/Assina a carta anual da vice-província da China de 1654/1654-12-01
   ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q14773"%Macau/1654-12-02
   ls$estadia/Macau#@wikidata:Q14773/1654-12-02#Il signe à Macao, 2 déc. 1654, l'annuelle de la vice-province de Chine de 1654
   ls$morte/?/1659#antes de
-
-n$João Couceiro/m/id=deh-joao-couceiro
-  ls$nacionalidade/Portugal/
-  ls$jesuita-estatuto/Padre/
-  ls$dehergne/220//obs=Couceiro, João (port.) P. 220 N. Tancugal, 1633 -E. 1649 (Lus. 45, 180). Emb. 4 avr. 1657 sur le Bom Jésus (W 1041)., en 1660, était à Goa, mais sujet de la vice-province de Chine (JS 134, 344). M. v. 1660, à Goa (pas dans HS 48). Pf. 329., Gabiani cité par Pf.
-  ls$nascimento/Tentúgal, diocese de Coimbra#? Tancugal @wikidata:Q2119651/1633
-  ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q2119651"%Tentúgal, diocese de Coimbra/1633
-  ls$jesuita-entrada/?/1649
-  ls$embarque/Bom Jesus da Vidigueira/1657-04-04
-  ls$wicky/1041/1657-04-04
-  ls$wicky-viagem/89/1657-04-04
-  ls$estadia/Goa#@wikidata:Q1171/1660
-  ls$morte/Goa#@wikidata:Q1171/1660#cerca de
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q1171"%Goa/1660
-  ls$morte@wikidata/"https://www.wikidata.org/wiki/Q1171"%Goa/1660
-
-n$José Soares/m/id=deh-jose-soares
-  ls$nacionalidade/Portugal/
-  ls$jesuita-estatuto/Padre/
-  ls$nome/José Suarez/
-  ls$nome-chines/Sou Lin P'ei-Ts'ang/
-  ls$nome-chines/Sou Lin Oei-Tschang/
-  ls$jesuita-tarefa/Converte os príncipes Sourniama/
-  ls$dehergne/796//obs=Soares, (Suarez), José (port.) P. 796 Sou Lin P'el-Ts'ang (Pf.)., Courant 7413: Sou Lin Oei-Tschang. N. Santa Comba Dâo, dioc. de Coïmbre, 15 févr. 1656 (JS 134, 397v). E. en mars 1673 (le 15, JS 26, 55., le 23., le 25, JS 134, 380). Emb. sur le S. Antônio le 4 avril 1680 (W 1197)., arr. Macao 1680 (SF V, 126)., Shanghai, 2 oct. 1684 (JS 134, 405)., 1685, Yangchow., 1688, Pékin, où recteur du collège, 1692-1697., famine de 1704, distribue secours., conversion des princes Sourniama., vice-provincial de Chine, 1707-1711., 1716, à la Grande Muraille. V. 15 août 1690, au collège de Pékin entre les mains du P. Domin. «Guabiani», pr. (Lus. 11, 176: Jos. Suarez). M. 14 sept. 1736, Pékin (HS 52, 155 et 53a, 16v., Planchet, p. 182: 52 ans en Chine, dont 48 à Pékin, dit la pierre tombale).
-  ls$dehergne/796//obs=Il signe habituellement Josephus Suarez (JS 199 I, 67, 323 etc). Adresse « Su lao-ye, Pe kim, Xun chi muen nui, Tien chu tam », 1709 (SOCP, Inform. lib. 166 pro missione Sinensi vol. 11, f° 390). -E. (nous ne le trouvons pas aux catal. de Lus. ni de Goa). Pf. 399.
-  ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q861208"%Santa Comba Dão, diocese de Coimbra/1656-02-15
-  ls$nascimento/Santa Comba Dão, diocese de Coimbra#@wikidata:Q861208/1656-02-15
-  ls$jesuita-entrada/?/1673-03#a 15, 23 ou 25
-  ls$chegada/Macau#@wikidata:Q14773/1680
-  ls$chegada@wikidata/"https://www.wikidata.org/wiki/Q14773"%Macau/1680
-  ls$embarque/Sto. António/1680-04-04
-  ls$wicky/1197/1680-04-04
-  ls$wicky-viagem/103/1680-04-04
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q8686"%Shanghai/1684-10-02
-  ls$estadia/Shanghai#@wikidata:Q8686/1684-10-02
-  ls$estadia/Yangchow#@wikidata:Q57906/1685
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q57906"%Yangchow/1685
-  ls$estadia/Pequim#@wikidata:Q956/1688
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q956"%Pequim/1688
-  <rel$institucional/Recebe votos/Guabiani/deh-jose-soares-ref1/1690-08-15
-  ls$jesuita-votos/4V/1690-08-15
-  ls$jesuita-votos-local@wikidata/"https://www.wikidata.org/wiki/Q956"%Pequim (colégio)/1690-08-15
-  ls$jesuita-votos-local/Pequim (colégio)#@wikidata:Q956/1690-08-15
-  ls$jesuita-cargo/Reitor do colégio de Pequim/1692
-  ls$jesuita-cargo/Reitor do colégio de Pequim/1697
-  ls$jesuita-tarefa/Distribui socorro durante a fome/1704
-  ls$jesuita-cargo/Vice-provincial da China/1707
-  ls$residencia/«Su lao-ye, Pe kim, Xun chi muen nui, Tien chu tam»/1709#adresse
-  ls$jesuita-cargo/Vice-provincial da China/1711
-  ls$estadia/Grande Muralha da China#@wikidata:Q12501/1716
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q12501"%Grande Muralha da China/1716
-  ls$jesuita-cargo/Vice-provincial da China/1717#substitui Manuel Mendes, vide Dehergne p. 318
-  ls$morte@wikidata/"https://www.wikidata.org/wiki/Q956"%Pequim/1736-09-14
-  ls$morte/Pequim#@wikidata:Q956/1736-09-14#56 anos na China, 48 em Pequim, segundo a pedra tumular
-  referido$Guabiani/m/id=deh-jose-soares-ref1/obs=P. Domin. «Guabiani», não tenho a certeza se Domin. é diminutivo do nome?
-    ls$jesuita-estatuto/Padre/
-    rel$institucional/Recebe votos/José Soares/deh-jose-soares-ref1/1690-08-15
-    ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q956"%Pequim/1690-08-15
-    ls$estadia/Pequim#@wikidata:Q956/1690-08-15
-
-n$António Simões/m/id=deh-antonio-simoes-i
-  ls$nacionalidade/Portugal/
-  ls$jesuita-estatuto/Padre/
-  ls$dehergne/782//obs=Simões, António (port.) [de] (I) P. 782 N. « Ex oppido Rio de Galinhas », d. de Coïmbre, 1661 -E. 1678 (Lus. 46, 73). Emb. non prêtre sur le Santiago, 29 mars 1682 (W 1221). Arr. 1682 ou 1683., Chengting (Tcheng-ting fou, Hopei) avant 1696., Nanchang (Nan-tch'ang fou, Kiangsi), 1710, Pékin, 1748 (Krahl, 85 n.., WB 83 p. 17). Cette notice, qui a exigé de longues recherches, pose plus d'un problème. La venue n'est accréditée que par LEP III, 7.,., Pf. 397., et Krahl, 85 n. Nous ne le trouvons ni dans JS 173 (Epistolae 1709-1710), ni aux catal. de Chine 1688, 1692, 1697, 1703... 1741, 1751., ni au Japon 1691, 1698...., ni à Goa 1709, 1713...
-  ls$nascimento/Rio de Galinhas, diocese de Coimbra#@wikidata:Q1024791/1661
-  ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q1024791"%Rio de Galinhas, diocese de Coimbra/1661
-  ls$jesuita-entrada/?/1678
-  ls$chegada/?/1682#ou 1683
-  ls$embarque/Santiago/1682-03-29#não padre
-  ls$wicky/1221/1682-03-29
-  ls$wicky-viagem/105/1682-03-29
-  ls$estadia/Chengting (Tcheng-ting fou, Hopei)#@wikidata:Q197678/1696#antes de
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q197678"%Chengting (Tcheng-ting fou, Hopei)/1696
-  ls$estadia/Nanchang#@wikidata:Q171943%(Nan-tch'ang fou, Kiangsi)/1710
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q171943"%Nanchang/1710
-  ls$estadia/Pequim#@wikidata:Q956/1748
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q956"%Pequim/1748
-
-n$Francisco Moreira/m/id=deh-francisco-moreira
-  ls$nacionalidade/Portugal/
-  ls$jesuita-estatuto/Padre/
-  ls$nome/Francisco Moreyra/
-  ls$dehergne/569//obs=Moreira (Moreyra), Francisco (port.) P. 569 N. Coïmbre 27 déc. 1689 -E. 1 janv. 1704 (Lus. 47, 125). Destiné à la Chine., Emb. sur le S. Ana direct pour Macao, le 14 mars 1716 (W 1602)., arr. Macao, 31 août 1716., écarté à cause des rites., part missionnaire en Cochinchine, 1720. M. 25 avril 1739, « in missione », province du Japon (HS 53a, 28). Pf. 643 note.
-  ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q45412"%Coimbra/1689-12-27
-  ls$nascimento/Coimbra#@wikidata:Q45412/1689-12-27
-  ls$jesuita-entrada/?/1704-01-01
-  ls$embarque/Sta. Ana/1716-03-14
-  ls$wicky/1602/1716-03-14
-  ls$wicky-viagem/139/1716-03-14
-  ls$chegada@wikidata/"https://www.wikidata.org/wiki/Q14773"%Macau/1716-08-31
-  ls$chegada/Macau#@wikidata:Q14773/1716-08-31#«écarté à cause des rites»
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q505503"%Cochinchina/1720
-  ls$estadia/Cochinchina#@wikidata:Q505503[centrada na atual Da Nang @Wikidata:Q25282]/1720
-  ls$morte@wikidata/"https://www.wikidata.org/wiki/Q17"%Japão/1739-04-25
-  ls$morte/Japão#@wikidata:Q17/1739-04-25
-
-n$Policarpo de Sousa/m/id=deh-policarpo-de-sousa
-  ls$nacionalidade/Portugal/
-  ls$jesuita-estatuto/Padre/
-  ls$titulo/Monsenhor/
-  ls$nome-chines/So Tch-Neng Jouei-Kong/
-  ls$nome-chines/Sou/
-  ls$nome-chines/Souo/
-  ls$dehergne/811//obs=Sousa, Policarpo de (port.) Mgr. 811 So Tche-Neng Jouei-Kong (Pf.: Sou., puis Souo). N. Coïmbre, 26 janv. 1697 -E. 31 oct. 1712 (JS 134, 435). Emb. pour la Chine en 1725 (W 1689), avec l'ambassade portugaise de don Alexandre Metello., arr. 1725, Nankin., 1726, appelé à Pékin comme procureur (JS 180, 276v., JS 134, 433 écrit à tort 1739).,17 déc. 1740, évêque de Pékin. P.., sacré à Macao, 3 nov. 1743 (M 306, 134) et non en 1741, comme le dit RBS 390 d'après l'inscription tumulaire. V. Pékin, 8 déc. 1732, pr. (Lus. 15, 120): Souza. M. Pékin, 26 mai 1757 (HS 53a, l'ignore., Planchet p. 229). Il a été confirmé à l'évêché de Pékin le 19 déc. 1740. Brefs de Benoit XIV, 21 déc. 1740 et 19 déc. 1744 (Streit VII, 3263 et 3314). — Sur sa Bibliothèque cf Verhaeren, Catalogue de ta Bibliothèque du Pé-t'ang, Pékin, 1949., rééd. Paris, 1969. — Lus. 47, 191v le dit N. 1696, E. 3 oct. 1711. Pf. 701., Krahl, passim.
-  ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q45412"%Coimbra/1697-01-26
-  ls$nascimento/Coimbra#@wikidata:Q45412/1697-01-26
-  ls$jesuita-entrada/?/1712-10-31
-  ls$embarque/[Para a China]/1725#com a embaixada de D. Alexandre Metelo
-  ls$wicky/1689/1725
-  ls$wicky-viagem/146/1725
-  ls$chegada/Nanquim#@wikidata:Q16666/1725
-  ls$chegada@wikidata/"https://www.wikidata.org/wiki/Q16666"%Nanquim/1725
-  ls$estadia/Pequim#@wikidata:Q956/1726
-  ls$jesuita-cargo/Procurador/1726
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q956"%Pequim/1726
-  ls$jesuita-votos/4V/1732-12-08
-  ls$jesuita-votos-local@wikidata/"https://www.wikidata.org/wiki/Q956"%Pequim/1732-12-08
-  ls$jesuita-votos-local/Pequim#@wikidata:Q956/1732-12-08
-  ls$cargo/Bispo de Pequim/1740-12-17#confirmado dois dias depois, sagrado em Macau em 17431103
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q14773"%Macau/1743-11-03
-  ls$estadia/Macau#@wikidata:Q14773/1743-11-03#sagração, a pedra tumular diz, erradamente, 1741
-  ls$morte@wikidata/"https://www.wikidata.org/wiki/Q956"%Pequim/1757-05-26
-  ls$morte/Pequim#@wikidata:Q956/1757-05-26
-  referido$Alexandre Metelo de Sousa e Meneses/m/id=deh-policarpo-de-sousa-ref1
-    ls$cargo/Embaixador de Portugal/
-    ls$embarque/[Para a China]/1725
-    ls$wicky-viagem/146/1725
-
-n$Inácio Francisco/m/id=deh-inacio-francisco
-  ls$nacionalidade/Portugal/
-  ls$jesuita-estatuto/Padre/
-  ls$nome/Inácio Francesco/
-  ls$nome-chines/Tchang Chou Yi-na/
-  ls$nome-chines/Ki-Sien/
-  ls$nome-chines/Chang Chi-Hsien/
-  ls$profissao/Cirurgião/
-  ls$dehergne/334//obs=Francisco (Francesco), Inácio (port.) P. 334 Tchang Chou Yi-na (Pf.). Ki-Sien (LSF, 189: Chang Chi-Hsien). N. Conraria, dioc. Coïmbre, 14 août 1725 (pierre tombale), ou 21 août 1725 -E. pour la mission de Chine, 24 août 1742 (Lus. 49, 59). Emb. pour la Chine, 1752 (W 2021), et arr. la même année avec l'ambassadeur portugais, don Francisco Xav. Assis Pacheco (JS 134, 440, 446), et tous deux à Pékin, 1753. Chirurgièn (LSF, 189). P. v. 1750 (Lus. 49, 79). V. 4 nov. 1767 « in Tum cheu missionis Kim tum », au T'ong-tcheou du Hopei, pensons-nous, non à celui du Kiangsu, c. spir. (Lus. 24, 291): Ign. Franciscus. M. 9 déc. 1792, Pékin (Planchet, p. 198). Pf. 869.
-  ls$jesuita-entrada/?/1724-08-24
-  ls$nascimento/Conraria, diocese de Coimbra#ILOC/1725-08-14#data na lápide, ou 17250821
-  ls$jesuita-ordenacao-padre/?/1750#cerca de
-  ls$embarque/[Para a China]/1752
-  ls$wicky/2021/1752
-  ls$wicky-viagem/171/1752
-  ls$chegada/China#@wikidata:Q148/1752
-  ls$chegada@wikidata/"https://www.wikidata.org/wiki/Q148"%China/1752
-  ls$chegada/Pequim#@wikidata:Q956/1753
-  ls$chegada@wikidata/"https://www.wikidata.org/wiki/Q956"%Pequim/1753
-  ls$jesuita-votos/coadjutor espiritual/1767-11-04/obs=no entanto, a entrada diz que é padre
-  ls$jesuita-votos-local/«in Tum cheu missionis Kim tum», au T'ong-tcheou du Hopei, pensons-nous, non à celui du Kiangsu/1767-11-04
-  ls$morte@wikidata/"https://www.wikidata.org/wiki/Q956"%Pequim/1792-12-09
-  ls$morte/Pequim#@wikidata:Q956/1792-12-09
-  referido$Francisco Xavier Assis Pacheco/m/id=deh-francisco-xavier-assis-pacheco-ref1
-    ls$titulo/Dom/
-    ls$cargo/Embaixador de Portugal/1752
-    ls$chegada/China#@wikidata:Q148/1752
-    ls$chegada@wikidata/"https://www.wikidata.org/wiki/Q148"%China/1752
-    ls$chegada/Pequim#@wikidata:Q956/1753
-    ls$chegada@wikidata/"https://www.wikidata.org/wiki/Q956"%Pequim/1753
-
-n$Bento Monteiro/m/id=deh-bento-monteiro
-  ls$nacionalidade/Portugal/
-  ls$jesuita-estatuto/Padre/
-  ls$nome/Bento Monteyro/
-  ls$dehergne/561//obs="""
-               Monteiro (Monteyro), Bento (port.) P. 561
-               N. 1 juin 1718, Coïmbre -
-               E. 27 juin 1732 (Lus. 48, 90., JS 25, 286).
-               Emb., non prêtre, pour le Japon, 13 avril 1735 (W 1827).
-               P. (après 1742, JS 25, 286) -
-               V. il oublie de dire où, 2 févr. 1751 (Lus. 17, 15., JS 25, 287): B. Monteyro, pr.
-               Le catal. 1751 dit: «Fuit Goae procurator Vice-provinciae Sinensis » —
-                  et c'est à ce titre que nous le citons — « nunc est procurator provinciae Japon. » (JS 25, 287).
-                  Le catal. 1753 (JS 25, 290) ne le nommant plus, il serait M. avant cette date."""
-  ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q45412"%Coimbra/1718-06-01
-  ls$nascimento/Coimbra#@wikidata:Q45412/1718-06-01
-  ls$jesuita-entrada/?/1732-06-27
-  ls$embarque/[Para o Japão]/1735-04-13#não padre
-  ls$wicky/1827/1735-04-13
-  ls$wicky-viagem/154/1735-04-13
-  ls$jesuita-ordenacao-padre/?/1742#depois de
-  ls$jesuita-cargo/Procurador de Goa da Vice-Província da China%fuit Goae procurator Vice-provinciae Sinensis/1751#antes de
-  ls$jesuita-cargo/Procurador da Província do Japão%nunc est procurator provinciae Japon/1751
-  ls$jesuita-votos/4V/1751-02-02
-  ls$morte/?/1753%Le catal. 1753 (JS 25, 290) ne le nommant plus, il serait M. avant cette date.
 
 n$João Simões/m/id=deh-joao-simoes
   ls$nacionalidade/Portugal/
@@ -313,10 +151,10 @@ n$João Simões/m/id=deh-joao-simoes
   ls$dehergne/786//obs=Simões (Simõens), João (port.) P. 786 P'ang (M 443, 678: Pam). Chen Jo-wang (Pf. 809 n.) peut-être. N. Penela, dioc. de Coïmbre, 8 sept. 1713 (Lus. 41, 98) -E. 17 mai 1734. Emb. 1741 (W 1888), arr. 1743 (JS 134, 438)., prisonnier 10 avril 1746., expulsé à Macao, il y arr. le 2 juill. 1747 avec ordre de regagner l'Europe par le prochain bateau (B. Casanatense, ms J577 f° 241)., Pékin, 1748 (WB n° 694, p. 122)(?)., Macao, procureur de la viceprovince, 1752 (JS 134, 440)., en 1758, passe à la province du Brésil (JS 98, 51): exil en Italie en 1766 (Lus. 41, 98). V. Pékin, 15 août 1751, pr. (Lus. 17, 42). M. après 1773. Sommervogel dit: déporté en Italie, il vivait encore à Sezze dans le Latium en 1773. Pf. 809.
   ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q576924"%Penela, diocese de Coimbra/1713-09-08
   ls$nascimento/Penela, diocese de Coimbra#@wikidata:Q576924/1713-09-08
-  ls$jesuita-entrada/?/1734-05-17
+  ls$jesuita-entrada/?#não determinado 2026-11-26/1734-05-17
   ls$embarque/?/1741
-  ls$wicky/1888/1741
-  ls$wicky-viagem/160/1741
+  ls$wicki/1888/1741
+  ls$wicki-viagem/160/1741
   ls$chegada/?#Goa? @wikidata:Q1171/1743
   ls$chegada@wikidata/"https://www.wikidata.org/wiki/Q1171"%?/1743
   ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q1171"%?/1746-04-10
@@ -339,47 +177,6 @@ n$João Simões/m/id=deh-joao-simoes
   ls$morte/Itália#? @wikidata:Q38/1773#depois de
   ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q128206"%Sezze, Itália/1773
   ls$morte@wikidata/"https://www.wikidata.org/wiki/Q38"%Itália/1773
-
-n$Xavier Duarte/m/id=deh-xavier-duarte
-  ls$nacionalidade/Portugal/
-  ls$jesuita-estatuto/Frade coadjutor/
-  ls$nome/Xavier Eduardus/
-  ls$jesuita-cargo/Procurador da Vice-província da China#responsável pela gestão das finanças da vice-província em Goa, vide Dehergne p. 315, foi de 1751 a 1755/
-  ls$dehergne/269//obs=Duarte (Eduardus), Xavier (port.) fr. coadj. 269 N. 11 nov. 1714, Coïmbre -E. 3 ou 4 nov. 1736 (JS 134, 439v., Lus. 41, 98). Emb. 1742 (W 1896)., arr. 1744., en 1751, sous-procureur de la viceprovince de Chine à Goa (JS 134, 439v)., puis procureur., en 1759, à la résidence chinoise «Veremiensi» (inconnue de Hamy, Domiciles), où on le laisse encore en liberté., mais, emprisonné le 17 oct. 1760, il est conduit au fort St Julien, Lisbonne., déporté le 6 sept. 1767 pour l'Italie (Lus. 41, 100)., en 1775 il se trouvait à Rufinella, Italie. Pf. 829 le nomme Edouard-Xavier Duarte. On trouve ailleurs Xavier Duarte (S 134, 439). Verem, près de Nova Goa, terrains appartenant alors à la mission de Chine.
-  ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q45412"%Coimbra/1714-11-11
-  ls$nascimento/Coimbra#@wikidata:Q45412/1714-11-11
-  ls$jesuita-entrada/?/1736-11-03#ou 17361104
-  ls$embarque/?#será S. Pedro e S. Paulo, indicado na entrada de José Montanha? Seria Xavier Duarte um dos três jesuítas aí mencionados?/1742
-  ls$wicky/1896/1742
-  ls$wicky-viagem/161/1742
-  ls$chegada/?/1744
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q1171"%Goa/1751
-  ls$estadia/Goa#@wikidata:Q1171/1751
-  ls$jesuita-cargo/Vice-Procurador da Vice-província da China/1751
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q668"%Índia (Residência de Verem)/1759
-  ls$estadia/Índia (Residência de Verem)#@wikidata:Q668%na residência chinesa «Veremiensi»/1759/obs=nota de Dehergne - encontra-se uma zona Verem, perto de Nova Goa, terrenos pertencendo à missão da China
-  ls$partida@wikidata/"https://www.wikidata.org/wiki/Q597"%Lisboa (Forte de S. Julião)/1760-10-17
-  ls$partida/Lisboa (Forte de S. Julião)#@wikidata:Q597/1760-10-17#preso e levado para lá
-  ls$partida@wikidata/"https://www.wikidata.org/wiki/Q38"%Itália/1767-09-06
-  ls$partida/Itália#@wikidata:Q38/1767-09-06#deportado
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q3558780"%Rufinella, Itália/1775
-  ls$estadia/Rufinella, Itália#@wikidata:Q3558780/1775
-
-n$Paulo de Campos/m/id=deh-paulo-de-campos
-  ls$nacionalidade/Portugal/
-  ls$jesuita-estatuto/Padre/
-  ls$nome/Paulo de Campoz/
-  ls$dehergne/133//obs=Campos (Campoz), Paulo de (port.) P. 133 N. Babadella, d. de Coïmbre, 7 juill. 1721. E. 2 mai 1737 (Lus. 48, 264). Emb., mais pour le Japon, 1746 (W 1917). V. Ké Diet, au Tonkin, 15 août 1754, pr. (Lus. 17, 177): de Campoz. M. au Tonkin, 1 nov. 1769, il est marqué de la vice-prov. de Chine (HS 53a, 160). Par erreur, pensons-nous.
-  ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q888363"%Bobadela, diocese de Coimbra/1721-07-07
-  ls$nascimento/Bobadela, diocese de Coimbra#em Oliveira do Hospital @wikidata:Q888363/1721-07-07
-  ls$jesuita-entrada/?/1737-05-02
-  ls$embarque/[Para o Japão]/1746
-  ls$wicky/1917/1746
-  ls$wicky-viagem/165/1746
-  ls$jesuita-votos/4V/1754-08-15
-  ls$jesuita-votos-local/Ké Diet, Tonquim/1754-08-15
-  ls$morte@wikidata/"https://www.wikidata.org/wiki/Q622778"%Tonquim/1769-11-01
-  ls$morte/Tonquim#@wikidata:Q622778/1769-11-01
 
 n$Gregório Seco/m/id=deh-gregorio-seco
   ls$nacionalidade/Portugal/
@@ -404,11 +201,11 @@ n$Gregório Seco/m/id=deh-gregorio-seco
             """
   ls$nascimento/Miranda do Corvo, diocese de Coimbra#@wikidata:Q370187/1723
   ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q370187"%Miranda do Corvo, diocese de Coimbra/1723
-  ls$jesuita-entrada/?/1740
+  ls$jesuita-entrada/?#não determinado 2026-11-26/1740
   ls$jesuita-tarefa/Pede para ir para a China/1743
   ls$embarque/[Para Goa]#depois para o Japão/1749#não padre
-  ls$wicky/1943/1749
-  ls$wicky-viagem/168/1749
+  ls$wicki/1943/1749
+  ls$wicki-viagem/168/1749
   ls$estadia/Damão#@wikidata:Q463252/1752#chamado para a China, mas fica na Índia
   ls$estadia/Mysore#@wikidata:Q10086/1752
   ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q463252"%Damão/1752
@@ -445,10 +242,10 @@ n$José da Silva/m/id=deh-jose-da-silva
             Batizado na base de dados de Soure: b1725.11"""
   ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q543993"%Soure, diocese de Coimbra/1725-02-10
   ls$nascimento/Soure, diocese de Coimbra#@wikidata:Q543993/1725-02-10
-  ls$jesuita-entrada/?/1740-02-25/obs=MMHM:p.375
+  ls$jesuita-entrada/?#não determinado 2026-11-26/1740-02-25/obs=MMHM:p.375
   ls$embarque/[Para a China]/1749#não padre
-  ls$wicky/1955/1749
-  ls$wicky-viagem/168/1749
+  ls$wicki/1955/1749
+  ls$wicki-viagem/168/1749
   ls$chegada/China#@wikidata:Q148/1753
   ls$chegada@wikidata/"https://www.wikidata.org/wiki/Q148"%China/1753
   ls$partida@wikidata/"https://www.wikidata.org/wiki/Q14773"%Macau/1754-05
@@ -469,7 +266,9 @@ n$José da Silva/m/id=deh-jose-da-silva
 
 n$Mateus de Figueiredo/m/id=deh-mateus-de-figueiredo
   ls$nacionalidade/Portugal/
-  ls$dehergne/311//obs=Figueiredo, Mateus de (port.) 311 N. S. Joaninho, d. de Coïmbre, 26 févr. 1726. E. 4 avril 1744 pour la Chine (Lus. 49, 58). N'est plus au catal. de 1754 (Lus. 49, 129).
+  ls$dehergne/311//obs="""
+            Figueiredo, Mateus de (port.) 311 N. S. Joaninho, d. de Coïmbre, 26 févr. 1726. E. 4 avril 1744 pour la Chine (Lus. 49, 58). N'est plus au catal. de 1754 (Lus. 49, 129).
+            """
   ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q93455"%S. Joaninho, diocese de Coimbra/1726-02-26
   ls$nascimento/S. Joaninho, diocese de Coimbra#@wikidata:Q93455/1726-02-26
   ls$jesuita-entrada/?/1744-04-04#para a China
@@ -492,10 +291,10 @@ n$Francisco da Silva/m/id=deh-francisco-da-silva-iii
             [JRC: Não, deve ser Vinha da Rainha, dioc. Coimbra)"""
   ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q1469348"%Vinha da Rainha, diocese de Coimbra/1727-11-15
   ls$nascimento/Vinha da Rainha, diocese de Coimbra#@wikidata:Q1469348/1727-11-15
-  ls$jesuita-entrada/?/1745-11-03
+  ls$jesuita-entrada/?#não determinado 2026-11-26/1745-11-03
   ls$embarque/[Para a China]/1754
-  ls$wicky/2070/1754
-  ls$wicky-viagem/173/1754
+  ls$wicki/2070/1754
+  ls$wicki-viagem/173/1754
   ls$jesuita-ordenacao-padre/?/1754#cerca de
   ls$chegada/China#@wikidata:Q148/1755
   ls$chegada@wikidata/"https://www.wikidata.org/wiki/Q148"%China/1755
@@ -520,10 +319,10 @@ n$Luís Duarte/m/id=deh-luis-duarte
   ls$dehergne/267//obs=Duarte (Eduardus), Luis (port.) P. 267 N. 26 janv. 1729, Riodevide, d. de Coïmbre. E. 19 mai 1746 (Lus. 49, 58v: Ludov. Eduardus « miss. Sinens. »., écrit Lud. Duarte, Lus. 49, 78v). Emb. non prêtre 1753 pour le Japon (W 2044)., serment à Macao 16 mars 1758 (SOCP t. 51, 1757, P 678)., au Tonkin, en 1762.
   ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q1024471"%Rio de Vide, diocese de Coimbra/1729-01-26
   ls$nascimento/Rio de Vide, diocese de Coimbra#freguesia de Miranda do Corvo @wikidata:Q1024471/1729-01-26
-  ls$jesuita-entrada/?/1746-05-19
+  ls$jesuita-entrada/?#não determinado 2026-11-26/1746-05-19
   ls$embarque/[Para o Japão]/1753#não padre
-  ls$wicky/2044/1753
-  ls$wicky-viagem/172/1753
+  ls$wicki/2044/1753
+  ls$wicki-viagem/172/1753
   ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q14773"%Macau/1758-03-16
   ls$estadia/Macau#@wikidata:Q14773/1758-03-16
   ls$jesuita-tarefa/Presta juramento/1758-03-16
@@ -541,7 +340,7 @@ n$Joaquim de Azevedo/m/id=deh-joaquim-de-azevedo
             - Il n'est plus au catalogue de 1754."""
   ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q45412"%Coimbra/1730-09-22
   ls$nascimento/Coimbra#@wikidata:Q45412/1730-09-22
-  ls$jesuita-entrada/?/1746-06-15
+  ls$jesuita-entrada/?#não determinado 2026-11-26/1746-06-15
   ls$jesuita-tarefa/Destinado à China/1747
 
 n$António Simões/m/id=deh-antonio-simoes-iii
@@ -553,15 +352,15 @@ n$António Simões/m/id=deh-antonio-simoes-iii
   ls$dehergne/784//obs=V. le 8 sept. 1747 «in oppido B. Mariae de Victoria praefecturae SpiritusSancti in Brasilia », pr. (Lus. 16, 258 : Ant. SiMOêz). Pf. 986, qui suit De Murs et Carayon, fait erreur en disant N. en 1689 le missionnaire de Macao. HS 53a, 134 fait mourir un P. de ce nom à Bahia, Brésil, 16 mai 1764., et De Murr, Carayon et Pf. le disent M. à la même date à San-Salvador., ils devraient dire Sâo Salvador (actuel Salvador), qui est l'ancien Bahia., tandis que San-Salvador est la capitale de la république du Salvador. Pf. 986. Y aurait-il confusion avec le n° 783 ci-dessus?
   ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q576924"%Penela, diocese de Coimbra/1729-09-18
   ls$nascimento/Penela, diocese de Coimbra#@wikidata:Q576924/1729-09-18
-  ls$jesuita-entrada/?/1746-06-15
+  ls$jesuita-entrada/?#não determinado 2026-11-26/1746-06-15
   ls$tarefa/Estuda Teologia - 2º ano/1754
   ls$jesuita-ordenacao-padre/?/1754
-  ls$embarque/[Para a China]#segundo Wicky/1755#entre 1755 e 1758, não padre
-  ls$wicky-viagem/?/1756-12-31#entre 1755 e 1758 (dia intermedio)
-  ls$embarque/[Para a China]#segundo Wicky/1758#entre 1755 e 1758, não padre
+  ls$embarque/[Para a China]#segundo Wicki/1755#entre 1755 e 1758, não padre
+  ls$wicki-viagem/?/1756-12-31#entre 1755 e 1758 (dia intermedio)
+  ls$embarque/[Para a China]#segundo Wicki/1758#entre 1755 e 1758, não padre
   ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q14773"%Macau (colégio de S. José)/1762-07-05
   ls$estadia/Macau (colégio de S. José)#@wikidata:Q14773/1762-07-05#preso
-  ls$wicky/2108/>1755:<1758#entre 1755 e 1758
+  ls$wicki/2108/>1755:<1758#entre 1755 e 1758
   referido$António Simões/m/id=deh-antonio-simoes-iii-ref1
     ls$nacionalidade/Portugal/
     ls$jesuita-estatuto/Padre/
@@ -578,20 +377,6 @@ n$António Simões/m/id=deh-antonio-simoes-iii
     ls$dehergne/784-ref2//obs=HS 53a, 134 fait mourir un P. de ce nom à Bahia, Brésil, 16 mai 1764., et De Murr, Carayon et Pf. le disent M. à la même date à San-Salvador., ils devraient dire Sâo Salvador (actuel Salvador), qui est l'ancien Bahia., tandis que San-Salvador est la capitale de la république du Salvador.
     ls$morte@wikidata/"https://www.wikidata.org/wiki/Q40430"%Baía, Brasil/1764-05-16
     ls$morte/Baía, Brasil#ou Salvador? @wikidata:Q40430/1764-05-16
-
-n$Tomé da Silva/m/id=deh-tome-da-silva
-  ls$nacionalidade/Portugal/
-  ls$jesuita-estatuto/Padre/
-  ls$dehergne/779//obs=Silva, Tomé da (port.) P. 779 N. Sousa, d. de Coïmbre, 22 mars 1730 -E. pour la Chine, 19 juill. 1746 (Lus. 49, 58v., W p. 419)., en 1748, plutôt (Lus. 48, 364., W p. 425). Emb. non prêtre, en 1753, pour le Japon (W 2043)., en 1762, était ministre au collège St Paul de Macao, province du Japon., arrêté le 5 juill. 1762., sorti du fort St Julien, Portugal, le 6 sept. 1767 (Lus. 41, 92 et 49, 58v n° 826). Pf. 699 et 871 n.
-  ls$nascimento/Sousa, diocese de Coimbra#ILOC/1730-03-22
-  ls$jesuita-entrada/?/1746-07-19#ou 1748
-  ls$embarque/[Para o Japão]/1753#não padre
-  ls$wicky/2043/1753
-  ls$wicky-viagem/172/1753
-  ls$estadia/Macau (colégio de S. Paulo)#@wikidata:Q14773/1762#preso a 17620705
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q14773"%Macau (colégio de S. Paulo)/1762
-  ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q597"%Lisboa (Forte de S. Julião)/1767-09-06
-  ls$estadia/Lisboa (Forte de S. Julião)#@wikidata:Q597/1767-09-06#data de saída
 
 n$Manuel de Carvalho/m/id=deh-manuel-de-carvalho-ii
   ls$nacionalidade/Portugal/
@@ -614,20 +399,32 @@ n$Manuel de Carvalho/m/id=deh-manuel-de-carvalho-ii
     ls$nacionalidade/Portugal/
     ls$jesuita-estatuto/Noviço/
     ls$dehergne/150a-ref3//obs=un novice N. à Louredo, d. de Coïmbre, en 1737. Le catal. de Chine de 1751 (JS 134, 439v) ne le nomme pas.
-    ls$nascimento/Louredo, diocese de Coimbra#ILOC/1737
+    ls$nascimento/Louredo, diocese de Coimbra#@wikidata:Q1406408 (Fermentelos?)/1737
+    ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q1406408"%Louredo, diocese de Coimbra/1737
 
 n$João da Fonseca/m/id=deh-joao-da-fonseca-ii
   ls$nacionalidade/Portugal/
-  ls$dehergne/323//obs="Fonseca, João da (port.) (II). 323 N. 12 sept. 1731, Villacova de Suevo, d. de Coïmbre. E. 18 mai 1748: Jo. de Affonseca (= Fonseca) (Lus. 49, 55). Emb. non prêtre pour la Chine en 1753 (W 2042., Lus. 49, 206v). Ce serait le Joâo da Fonseca Campos ex-jésuite en 1760, lors de la suppression de la Compagnie par le roi., devenu ensuite magistrat (à Macao?) et suspendu le 20 sept. 1775 pour avoir été jésuite (Arquivos de Macau 16 (Macao, 1971), 163 et 166. Pf. 882 le met en Chine."
-  ls$nascimento/Villacova de Suevo, diocese de Coimbra#ILOC/1731-09-12
+  ls$dehergne/323//obs="""
+            Fonseca, João da (port.) (II). 323 N. 12 sept. 1731, Villacova de Suevo, d. de Coïmbre. E. 18 mai 1748: Jo. de Affonseca (= Fonseca) (Lus. 49, 55). Emb. non prêtre pour la Chine en 1753 (W 2042., Lus. 49, 206v). Ce serait le Joâo da Fonseca Campos ex-jésuite en 1760, lors de la suppression de la Compagnie par le roi., devenu ensuite magistrat (à Macao?) et suspendu le 20 sept. 1775 pour avoir été jésuite (Arquivos de Macau 16 (Macao, 1971), 163 et 166. Pf. 882 le met en Chine.
+            """
+  ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q136840240"%Villacova de Suevo, diocese de Coimbra/1731-09-12
+  ls$nascimento/Villacova de Suevo, diocese de Coimbra#"""Vila Cova de Sub-Avô, today Vila Cova de Alva (Arganil, Coimbra) — Dehergne's "Suevo" is the old form @wikidata:Q136840240 @issue:22"""/1731-09-12
   ls$jesuita-entrada/?/1748-05-18
   ls$embarque/[Para a China]/1753#não padre
-  ls$wicky/2042/1753
-  ls$wicky-viagem/172/1753
-  referido$João da Fonseca Campos/m/id=deh-joao-da-fonseca-ii-ref1/obs=Dehergne não sabe se é o mesmo
-    ls$dehergne/323-ref//obs=Ce serait le João da Fonseca Campos ex-jésuite en 1760, lors de la suppression de la Compagnie par le roi., devenu ensuite magistrat (à Macao?) et suspendu le 20 sept. 1775 pour avoir été jésuite (Arquivos de Macau 16 (Macao, 1971), 163 et 166.
-    ls$jesuita-estatuto/Ex-jesuíta/1760/obs=depois da supressão da Companhia pelo rei
-    ls$cargo/Magistrado#em Macau?/1775-09-20#até/obs=data de suspensão, foi suspenso por ter sido jesuíta
+  ls$wicki/2042/1753
+  ls$wicki-viagem/172/1753
+  referido$João da Fonseca Campos/m/id=deh-joao-da-fonseca-ii-ref1/obs="""
+            Dehergne não sabe se é o mesmo
+            """
+    ls$dehergne/323-ref//obs="""
+               Ce serait le João da Fonseca Campos ex-jésuite en 1760, lors de la suppression de la Compagnie par le roi., devenu ensuite magistrat (à Macao?) et suspendu le 20 sept. 1775 pour avoir été jésuite (Arquivos de Macau 16 (Macao, 1971), 163 et 166.
+               """
+    ls$jesuita-estatuto/Ex-jesuíta/1760/obs="""
+               depois da supressão da Companhia pelo rei
+               """
+    ls$cargo/Magistrado#em Macau?/1775-09-20#até/obs="""
+               data de suspensão, foi suspenso por ter sido jesuíta
+               """
 
 n$Manuel da Costa/m/id=deh-manuel-da-costa
   ls$nacionalidade/Portugal/
@@ -638,7 +435,7 @@ n$Manuel da Costa/m/id=deh-manuel-da-costa
             E. au noviciat pour la Chine, 9 déc. 1748 (W, p. 426)., « miss, sinensis » (Lus. 49, 55v) en 1749. Peut être le P. Manuel da Costa M. le 9 mars 1792 en exil à Urbania, Italie?"""
   ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q1342537"%Figueiró, diocese de Coimbra/1733-11-16
   ls$nascimento/Figueiró, diocese de Coimbra#@wikidata:Q1342537/1733-11-16
-  ls$jesuita-entrada/?/1748-12-09#estava já no noviciado
+  ls$jesuita-entrada/?#não determinado 2026-11-26/1748-12-09#estava já no noviciado, provavlemente em Arroios, mas não tivémos prova documental.
   ls$estadia/China#@wikidata:Q148/1749#?«miss sinensis» em 1749
   ls$estadia@wikidata/"https://www.wikidata.org/wiki/Q148"%China/1749
   referido$Manuel da Costa/m/id=deh-manuel-da-costa-ref1
@@ -652,7 +449,7 @@ n$Luís de Carvalho/m/id=deh-luis-de-carvalho-ii
   ls$dehergne/147//obs=Carvalho, Luis de (port.) 146-147 Nous connaissons deux novices de ce nom, tous deux entrés pour la Chine., 'un N. 20 juill. 1730 à Guimaraes et E. 27 août 1744., marqué destiné à la Chine en 1749 (W p. 426)., l'autre, N. 11 août 1733 à Miranda de Corvo, d. de Coïmbre, E. 27 mars 1749, novice entré pour la Chine (Lus. 49, 55v). L'un des deux serait don Luigi de Carvaglio qui, en 1775, se trouvait relégué avec les ex-jésuites à Urbania en Italie, là il meurt le 10 janv. 1804 (Lus. 40, 83). L'un d'eux fait ses V. au collège de Fabriani, Italie, 15 août 1763 (Lus. 17a, 104), pr.
   ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q370187"%Miranda do Corvo, diocese de Coimbra/1733-08-11
   ls$nascimento/Miranda do Corvo, diocese de Coimbra#@wikidata:Q370187/1733-08-11
-  ls$jesuita-entrada/?/1749-03-27
+  ls$jesuita-entrada/?#não determinado 2026-11-26/1749-03-27
   referido$Luigi de Carvaglio/m/id=deh-luis-de-carvalho-ii-ref1/obs=será o 146 ou 147
     ls$titulo/Dom/
     ls$jesuita-estatuto/Padre/
@@ -675,7 +472,7 @@ n$José de Almeida/m/id=deh-jose-de-almeida-iii
   ls$dehergne/22//obs=Almeida (Almeyda), José de (port.) (III) P. 22 N. 29 déc. 1728, Arcos, d. de Coïmbre (si c'est bien lui). E. vers 1750 pour la mission de Chine (Lus. 49, 87 et 103). W p. 427 cite un Joseph de Almeida, novice de seconde année destiné à la Chine en 1753. Nous ignorons s'il est arrivé en Chine et ce qu'il y a fait. V. d'un P. J. de Almeida
   ls$nascimento@wikidata/"https://www.wikidata.org/wiki/Q1910956"%Arcos, diocese de Coimbra/1728-12-29
   ls$nascimento/Arcos, diocese de Coimbra#@wikidata:Q1910956/1728-12-29
-  ls$jesuita-entrada/?/1750#cerca de
+  ls$jesuita-entrada/?#não determinado 2026-11-26/1750#cerca de
   ls$jesuita-votos/4V/1763-02-02
   ls$jesuita-votos-local@wikidata/"https://www.wikidata.org/wiki/Q220"%Roma (in sacristia collegii Anglicani)/1763-02-02
   ls$jesuita-votos-local/Roma (in sacristia collegii Anglicani)#@wikidata:Q220/1763-02-02
