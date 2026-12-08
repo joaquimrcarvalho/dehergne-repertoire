@@ -64,7 +64,7 @@ templates/markdown/base/
    - **type summary pages** (e.g. `estadia.md`) — all distinct values for a type with entity counts, linking to value pages
    - **wikidata/QID pages** (e.g. `Q45412.md`) — all romanization variants of a modern place unified, with variant list, single chronological table, co-presence section, Mermaid Gantt chart
    - Readable filenames (accents preserved, only `/` `:` stripped)
-   - Type-based exclusion (`nome`, `nacionalidade`, `wicky` excluded from value pages)
+   - Type-based exclusion (`nome`, `nacionalidade`, `wicki` excluded from value pages)
 
 7. **Co-presence analysis** (on QID pages + standalone network export)
    - Interval estimation from stay events (with embarque/partida as terminators)
