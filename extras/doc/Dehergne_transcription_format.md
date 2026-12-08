@@ -209,10 +209,10 @@ Quando a entrada contém também o local dos votos acrescenta-se o grupo `ls$jes
 
 #### Emb. ####
 
-Embarque para a China, nome do navio e data de embarque. O autor recolhe esta informação da obra de Josef Wicky, _Liste der Jesuiten-Indienfahrer 1541-1758,_ que lista todas as armadas que partiram para a Índia com missionários Jesuítas.
-Wicky atribui um número sequencial a cada armada e outro número, sequencial, a cada missionário.
+Embarque para a China, nome do navio e data de embarque. O autor recolhe esta informação da obra de Josef Wicki, _Liste der Jesuiten-Indienfahrer 1541-1758,_ que lista todas as armadas que partiram para a Índia com missionários Jesuítas.
+Wicki atribui um número sequencial a cada armada e outro número, sequencial, a cada missionário.
 
-![Extract de Wicky](./wicky-exemplo.png)
+![Extract de Wicki](./wicki-exemplo.png)
 
 Dehergne regista apenas o número atribuído ao missionário, o que impede de reconstruir quem viajou com quem.
 
@@ -222,37 +222,37 @@ da Costa (37)__.
 
 Para não perder essa informação a informação
 fornecida por Dehergne foi completada com a consulta
-da obra de Wicky, para acrescentar o número da
+da obra de Wicki, para acrescentar o número da
 armada.
 
 Assim, a informação original de Dehergne é registada
- na forma `ls$embarque/NAVIO/DATA` seguido de `ls$wicky/NUMERO`.
+ na forma `ls$embarque/NAVIO/DATA` seguido de `ls$wicki/NUMERO`.
 
  A informação complementar do número da armada, é
- adicionada na forma `ls$wicky-viagem/ARMADA/DATA`
+ adicionada na forma `ls$wicki-viagem/ARMADA/DATA`
 
  Exemplo:
 
          n$Belchior Nunes Barreto/id=deh-belchior-nunes-barreto
             ...
             ls$embarque/Esfera/15510310
-            ls$wicky/31/15510310
-            ls$wicky-viagem/5/15510310
+            ls$wicki/31/15510310
+            ls$wicki-viagem/5/15510310
 
         n$Cristóvão da Costa/id=deh-cristovao-da-costa
             ls$embarque/?/15510310
-            ls$wicky/37/15510310
-            ls$wicky-viagem/5/15510310
+            ls$wicki/37/15510310
+            ls$wicki-viagem/5/15510310
 
         n$Manuel Teixeira/id=deh-manuel-teixeira
             ...
             ls$embarque/Esfera/15510310#não padre
-            ls$wicky/34/15510310
-            ls$wicky-viagem/5/15510310
+            ls$wicki/34/15510310
+            ls$wicki-viagem/5/15510310
 
 __Nota__:
 
->11/05/2021 Devo corrigir Dehergne quando ele se engana na informação? Não tem acontecido muito, principalmente tenho acrescentado, além do número da viagem, o nome dos navios, que Dehergne, por alguma razão, nem sempre colocou nalguns casos em que Wicky os menciona. Não me pareceu que isso fosse muito problemático porque são casos em que até se deduziria dos dados dados por Dehergne (por exemplo, com Prospero Intorcetta, Dehergne não colocou o número da sua viagem de regresso da Europa, mas consegue-se deduzir que era aquela, mesmo sem ver Wicky, porque ele aparece como companheiro de uma série de outros jesuítas que embarcaram ao mesmo tempo). Mas há um ou outro caso em que uma data não bate certo ou o nome do navio (no caso uma Santa Maria que segundo Wicky é Santa Marta)...
+>11/05/2021 Devo corrigir Dehergne quando ele se engana na informação? Não tem acontecido muito, principalmente tenho acrescentado, além do número da viagem, o nome dos navios, que Dehergne, por alguma razão, nem sempre colocou nalguns casos em que Wicki os menciona. Não me pareceu que isso fosse muito problemático porque são casos em que até se deduziria dos dados dados por Dehergne (por exemplo, com Prospero Intorcetta, Dehergne não colocou o número da sua viagem de regresso da Europa, mas consegue-se deduzir que era aquela, mesmo sem ver Wicki, porque ele aparece como companheiro de uma série de outros jesuítas que embarcaram ao mesmo tempo). Mas há um ou outro caso em que uma data não bate certo ou o nome do navio (no caso uma Santa Maria que segundo Wicki é Santa Marta)...
 
 Resposta:
 >É importante ser muito claro no que toca à origem de informação, porque fazemos isto dentro da ideologia da "Ciência Aberta”.
@@ -265,7 +265,7 @@ Resposta:
 
 >Assim pode fazer por exemplo
 
-	ls$embarque/Santa Marta% Dehergne tem "Santa Maria”, corrigido a partir de Wicky
+	ls$embarque/Santa Marta% Dehergne tem "Santa Maria”, corrigido a partir de Wicki
 
 
 #### A. ou arr. ####
@@ -299,7 +299,7 @@ Exemplos:
     n$Lodovico António Adorno/id=deh-ludovico-antonio-adorno
         ...
         ls$embarque/... para a China/16900408
-        ls$wicky/1283/16900408
+        ls$wicki/1283/16900408
         ls$estadia/Kanchow%Kan-tcheou (o de Kiangsi)
         ls$chegada/Macau#doente/16940000
         ls$chegada/Goa/16950000
@@ -308,7 +308,7 @@ Nem sempre é fácil reconstruir as datas do texto sintético da entrada. Exempl
 
 #### Viagens sucessivas entre Europa e o Oriente ####
 
-Pergunta: "Quando um jesuíta regressa à Europa por um tempo e volta a embarcar, como acontece com Miguel do Amaral (33), repetem-se os campos de embarque e Wicky (quando mencionado) sem mais nada? Ou deve haver alguma especificação, uma vez que se trata de um segundo embarque?"
+Pergunta: "Quando um jesuíta regressa à Europa por um tempo e volta a embarcar, como acontece com Miguel do Amaral (33), repetem-se os campos de embarque e Wicki (quando mencionado) sem mais nada? Ou deve haver alguma especificação, uma vez que se trata de um segundo embarque?"
 
 Resposta: "Repetem-se os registos. Nesses casos deve haver uma entrada do tipo "estadia" ou entradas de "partida" e "chegada" relativas à ida à Europa que ajudarão a entender a sequência. Assim não é necessário uma observação."
 
@@ -457,7 +457,7 @@ Assim na primeira entrada, de António de Abreu ficaria:
             ls$jesuita-estatuto/Padre
             ls$jesuita-entrada/Goa/15791200
             ls$embarcado/S. Valentim/16020325
-            ls$wicky/486/16020325
+            ls$wicki/486/16020325
             ls$jesuita-votos/Negaptattinam%Negapatami (Négapatam)/16040106
             ls$morte/Changchow#no rio, a caminho do Japão/16110000/obs=Talvez 漳州 (Zhangzhou) Fujian
             ls$dehergne/1/obs="""E. Goa, déc. 1579 (DI XII, 612 n. 54).

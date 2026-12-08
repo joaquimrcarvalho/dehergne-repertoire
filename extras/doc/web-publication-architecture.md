@@ -721,11 +721,11 @@ attributes:
     en: Dehergne entry
     temporal_role: REFERENCE
     place_bearing: false
-  wicky:
+  wicki:
     pt: Número de Wicki
     en: Wicki number
     temporal_role: REFERENCE
-  wicky-viagem:
+  wicki-viagem:
     pt: Viagem de Wicki
     en: Wicki voyage
     temporal_role: REFERENCE
@@ -1036,7 +1036,7 @@ georeferencing.
 
 - CHGIS historical boundaries (from `chgis-tgaz.ipynb`) as an overlay.
 - A time slider by decade.
-- Voyage maps from `embarque` + `wicky-viagem` (Lisbon → Goa → Macau).
+- Voyage maps from `embarque` + `wicki-viagem` (Lisbon → Goa → Macau).
 - Network graphs of people/places (Cytoscape.js) from the co-presence data.
 
 These are valuable but not required for the first public edition.
