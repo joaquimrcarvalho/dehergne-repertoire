@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=52
+kleio$gacto2.str/translations=53
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin2-33
    fonte$dehergne-w/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs=Dehergne, Joseph, Répertoire des Jésuites de Chine, de 1542 à 1800, 1973. Letra W
 
@@ -50,8 +50,8 @@ kleio$gacto2.str/translations=52
             ls$nascimento/Munique# @wikidata:Q1726/16061119
             ls$jesuita-entrada/Landsberg# @wikidata:Q494299/16230729
             ls$embarque/?/16350413
-            ls$wicky/833/16350413
-            ls$wicky-viagem/72/16350413
+            ls$wicki/833/16350413
+            ls$wicki-viagem/72/16350413
             ls$chegada/Hangchow# @wikidata:Q4970/16380000
             ls$chegada/Nanquim# @wikidata:Q16666/16380000
             ls$estadia/Pequim# @wikidata:Q956
@@ -71,8 +71,8 @@ kleio$gacto2.str/translations=52
             ls$grau-academico/Mestre em Artes#ou Filosofia?
             ls$jesuita-entrada/Boémia# @wikidata:Q39193/17291010#ou 17291009
             ls$embarque/[Para o Malabar]/17380000
-            ls$wicky/1876/17380000
-            ls$wicky-viagem/157/17380000
+            ls$wicki/1876/17380000
+            ls$wicki-viagem/157/17380000
             ls$estadia/Malabar# @wikidata:Q473181/17390000#inscrito na província
             ls$estadia/China# @wikidata:Q148/17400000#inscrito na vice-província
             ls$partida/Pequim# @wikidata:Q956/17420000
@@ -109,8 +109,8 @@ kleio$gacto2.str/translations=52
             ls$jesuita-entrada/?/16630412
             ls$grau-academico/Mestre em Artes
             ls$embarque/Sto. António/16800404
-            ls$wicky/1191/16800404
-            ls$wicky-viagem/103/16800404
+            ls$wicki/1191/16800404
+            ls$wicki-viagem/103/16800404
             ls$jesuita-ordenacao-padre/?/16780000#antes de
             ls$estadia/Coimbra# @wikidata:Q45412/16791218
             ls$morte/[No mar, perto do Brasil]# @wikidata:Q155/16800604
@@ -131,8 +131,8 @@ kleio$gacto2.str/translations=52
             ls$nascimento/Augsburg# @wikidata:Q2749/16760126
             ls$jesuita-entrada/Landsberg# @wikidata:Q494299/16911009
             ls$embarque/[Para a China]/17080000
-            ls$wicky/1531/17080000
-            ls$wicky-viagem/131/17080000
+            ls$wicki/1531/17080000
+            ls$wicki-viagem/131/17080000
             ls$estadia/Brasil# @wikidata:Q155/17080808
             ls$morte/Moçambique# @wikidata:Q1029/17090924#entre esta data e 17091015
             ls$dehergne/901/obs=Wer(c)kmaister, Benedikt (allem.) P. 901 N. « Suevus » (Souabe), Augsbourg, 26 janv. 1676 (Lus. 47, 177v). E. 9 oct. 1691, Landsberg (G. Sup. 30, 64). Emb. pour la Chine en 1708 (Lus. 47, 177v., W 1531): il écrit de Bahia, Brésil, 8 août 1708. M. entre le 24 sept, et le 15 oct. 1709, au Mozambique: P. Ben. Werkmaister (HS 50, 85v). Huonder, p. 196.
@@ -144,7 +144,7 @@ kleio$gacto2.str/translations=52
             ls$nascimento/Emmerich# @wikidata:Q57006/16580000
             ls$jesuita-entrada/Trier%Trèves# @wikidata:Q3138/16770821
             ls$embarque/[Para a China]/16910000
-            ls$wicky/1298/16910000
-            ls$wicky-viagem/114/16910000
+            ls$wicki/1298/16910000
+            ls$wicki-viagem/114/16910000
             ls$morte/[No mar, a caminho da China]/16920000#ou 1693?
             ls$dehergne/902/obs=Wit (Witt), Bernhard de (allem.) P. 902 N. 1658, « Embrica », Emmerich -E. 21 août 1677, Trêves (Rh. Inf. 23, 87v). Emb. pour la Chine, 1691 (JS 134, 378., W 1298). M. in via (SF VI 135., HS 49, 31v: 1692-1693 P. B. «de Witte in itinere ad Jap. vel Sinas ».

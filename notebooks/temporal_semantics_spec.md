@@ -14,7 +14,7 @@ But the same interval-overlap logic applies to many questions:
 - **Place co-presence:** "Who was in Coimbra at the same time?" (current implementation)
 - **Role succession:** "Who held the office of Superior of the China mission, and when did their tenures overlap?" (e.g., `jesuita-cargo`)
 - **Status co-presence:** "Who was a novice at the same time?" (e.g., `jesuita-estatuto`)
-- **Ship co-travel:** "Who was on the same voyage?" (e.g., `embarque` + `wicky-viagem`)
+- **Ship co-travel:** "Who was on the same voyage?" (e.g., `embarque` + `wicki-viagem`)
 
 Each of these requires knowing, for a given attribute type:
 
@@ -35,7 +35,7 @@ Each attribute type is assigned a **temporal role** from this enum:
 | `INTERVAL`       | Implies presence for a duration (start = date, end = next evidence of leaving) | Creates/extends a segment                                     | `estadia` (stay), `estadia-x` (variant stay), `residencia` (residence)                               |
 | `POINT`          | Present on this date only; does not start or end a period                      | Absorbed if within a segment; same-day interval if standalone | `jesuita-votos-local` (vows location), `jesuita-ordenacao-padre` (ordination), `baptizado` (baptism) |
 | `STATUS`         | Ongoing condition, not a temporal event                                        | Not used for interval computation                             | `nacionalidade`, `jesuita-estatuto`, `nome`, `sexo`                                                |
-| `REFERENCE`      | An identifier, not an event                                                    | Not used for interval computation                             | `wicky`, `wicky-viagem`                                                                                |
+| `REFERENCE`      | An identifier, not an event                                                    | Not used for interval computation                             | `wicki`, `wicki-viagem`                                                                                |
 
 ### Notes on the roles
 
@@ -77,8 +77,8 @@ TEMPORAL_ROLES = {
     "jesuita-estatuto":     "STATUS",
     "nome":                 "STATUS",
     "nome-chines":          "STATUS",
-    "wicky":                "REFERENCE",
-    "wicky-viagem":         "REFERENCE",
+    "wicki":                "REFERENCE",
+    "wicki-viagem":         "REFERENCE",
 }
 ```
 
@@ -120,7 +120,7 @@ For the first implementation, exact `(type, value)` matching is sufficient. A no
 
 ## 6. Application: ship/voyage co-travel (new)
 
-- **Grouping key:** `(wicky-viagem value)` — the fleet/voyage number
+- **Grouping key:** `(wicki-viagem value)` — the fleet/voyage number
 - **Interval construction:** `embarque` as `INTERVAL_END` (boarding = leaving port) + `chegada` as `INTERVAL_START` (arriving at destination). The voyage itself is the interval between embarkation and arrival.
 - **Result:** "who was on the same ship/voyage"
 

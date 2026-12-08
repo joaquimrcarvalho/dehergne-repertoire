@@ -191,8 +191,8 @@ class Interval:
                  start, end, event_type, is_point=False):
         self.person_id = person_id
         self.person_name = person_name
-        self.group_key = group_key        # e.g. "Q45412" or ("jesuita-cargo", "Superior...")
-        self.group_label = group_label    # human-readable label for the group
+        self.group_key = group_key     # e.g. "Q45412" or ("jesuita-cargo", "Superior...")
+        self.group_label = group_label  # human-readable label for the group
         self.start = start
         self.end = end
         self.start_str = _date_to_iso(start)

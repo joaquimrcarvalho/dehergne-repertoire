@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=48
+kleio$gacto2.str/translations=49
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin3-26
    fonte$dehergne-q/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs=Dehergne, Joseph, Répertoire des Jésuites de Chine, de 1542 à 1800, 1973. Letra Q
 
@@ -11,9 +11,9 @@ kleio$gacto2.str/translations=48
             ls$nome/Tibúrcio Coadros
             ls$nascimento/Santarém# @wikidata:Q273877/15280000#cerca de
             ls$jesuita-entrada/Coimbra# @wikidata:Q45412/15440418
-            ls$embarque/Sta. Marta%Dehergne chama-lhe Santa Maria, corrigido a partir de Wicky/15550401
-            ls$wicky/43/15550401
-            ls$wicky-viagem/8/15550401
+            ls$embarque/Sta. Marta%Dehergne chama-lhe Santa Maria, corrigido a partir de Wicki/15550401
+            ls$wicki/43/15550401
+            ls$wicki-viagem/8/15550401
             ls$jesuita-cargo/Provincial da Etiópia/15550401
             ls$jesuita-cargo/Vice-provincial das Índias Orientais/15560101
             ls$jesuita-cargo/Vice-provincial das Índias Orientais/15560906
@@ -103,7 +103,7 @@ kleio$gacto2.str/translations=48
             ls$jesuita-estatuto/Escolástico
             ls$jesuita-entrada/?#não determinado 2026-11-26
             ls$embarque/[Para a China]/16950000#não padre
-            ls$wicky/1352/16950000
-            ls$wicky-viagem/118/16950000
+            ls$wicki/1352/16950000
+            ls$wicki-viagem/118/16950000
             ls$morte/[No mar, a caminho da China]/16950828
             ls$dehergne/668/obs=Quental, Antônio (port.) scolastique 668 Emb., non prêtre, pour la Chine en 1695 (JS 134, 378v., W 1352). M. en mer, 28 août 1695. HS 49, 21 le dit Père, de la province de Chine, et le fait mourir le 28 août 1694., il marque, cinq noms plus loin, ce même P. Ant. Quental mort en mer « incerti mensis » 1694, et le met de la province de Goa. Nous ne le trouvons pas aux catal. de Portugal de 1693 ni de 1696., ni à celui de Goa.

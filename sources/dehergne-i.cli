@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=54
+kleio$gacto2.str/translations=55
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin3-24
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-i/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs=Dehergne, Joseph, Répertoire des Jésuites de Chine, de 1542 à 1800, 1973. Letra I
@@ -124,8 +124,8 @@ kleio$gacto2.str/translations=54
             ls$nascimento/Piazza Armerina, Sicília# @wikidata:Q56208/16250828
             ls$jesuita-entrada/?/16421231
             ls$embarque/Bom Jesus da Vidigueira/16570404
-            ls$wicky/1039/16570404
-            ls$wicky-viagem/89/16570404
+            ls$wicki/1039/16570404
+            ls$wicki-viagem/89/16570404
             ls$chegada/?/16590000
             ls$estadia/Kienchang (Kien-tchang), Kiangsi# @wikidata:Q11065388/16650000#perseguição, supõe-se que aqui? a data e o sítio não aparecem conectados
             ls$estadia/Pequim# @wikidata:Q956/16550628
@@ -134,9 +134,9 @@ kleio$gacto2.str/translations=54
             ls$chegada/Macau# @wikidata:Q14773/16680903
             ls$partida/Roma# @wikidata:Q220/16690121
             ls$estadia/Roma# @wikidata:Q220/16710000
-            ls$embarque/?/16730315#segundo Wicky
-            ls$wicky/1128a/16730315#segundo Wicky
-            ls$wicky-viagem/99/16730315
+            ls$embarque/?/16730315#segundo Wicki
+            ls$wicki/1128a/16730315#segundo Wicki
+            ls$wicki-viagem/99/16730315
             ls$estadia/China# @wikidata:Q148/16740800
             ls$jesuita-cargo/Visitador/16760000
             ls$jesuita-cargo/Visitador/16840000
