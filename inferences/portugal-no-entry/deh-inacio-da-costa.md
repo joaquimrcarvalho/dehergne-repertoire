@@ -62,8 +62,8 @@ Inácio da Costa (ou da Costa; alias Nunes; chinês Kouo Tch'ong-Jen, Kouo Na-ts
 | 1603 | `nascimento (wikidata)` | [Q657187](https://www.wikidata.org/wiki/Q657187) |
 | 1617 | `jesuita-entrada` | ? |
 | 1629-04-03 | `embarque` | ? |
-| 1629-04-03 | `wicky` | 748 |
-| 1629-04-03 | `wicky-viagem` | 67 |
+| 1629-04-03 | `wicki` | 748 |
+| 1629-04-03 | `wicki-viagem` | 67 |
 | 1634 | `estadia` | Foochow |
 | 1634 | `estadia (wikidata)` | [Q68481](https://www.wikidata.org/wiki/Q68481) |
 | 1636 | `idade` | 33 |

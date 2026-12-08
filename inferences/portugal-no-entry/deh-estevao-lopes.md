@@ -74,8 +74,8 @@ Estêvão Lopes nasceu a 21 de Março de 1693 em Santo António da Terrugem, dio
 | 1708-03-21 | `jesuita-entrada` | Coimbra — *obs:* Dehergne ommits place of entry |
 | 1708-03-21 | `jesuita-entrada (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
 | 1714-04-12 | `embarque` | ? |
-| 1714-04-12 | `wicky` | 1586 |
-| 1714-04-12 | `wicky-viagem` | 137 |
+| 1714-04-12 | `wicki` | 1586 |
+| 1714-04-12 | `wicki-viagem` | 137 |
 | 1721 | `estadia` | Cochinchina |
 | 1721 | `estadia (wikidata)` | [Q505503](https://www.wikidata.org/wiki/Q505503) |
 | 1726-06-16 | `jesuita-votos` | 4V |

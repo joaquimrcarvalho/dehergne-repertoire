@@ -59,8 +59,8 @@ Nasceu na Golegã em 1634 («Golegam»). Entrou na Companhia em 1650 (Dehergne; 
 | 1634 | `nascimento (wikidata)` | [Q1012522](https://www.wikidata.org/wiki/Q1012522) |
 | 1650 | `jesuita-entrada` | ? |
 | 1657-04-04 | `embarque` | Bom Jesus da Vidigueira |
-| 1657-04-04 | `wicky` | 1044 |
-| 1657-04-04 | `wicky-viagem` | 89 |
+| 1657-04-04 | `wicki` | 1044 |
+| 1657-04-04 | `wicki-viagem` | 89 |
 | 1658 | `jesuita-ordenacao-padre` | ? |
 | 1660 | `estadia` | Goa |
 | 1660 | `estadia (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |

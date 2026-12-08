@@ -66,8 +66,8 @@ Diogo Pinto nasceu em Quintela, diocese de Miranda, no segundo quartel do sécul
 | 1566 | `jesuita-entrada` | ? |
 | 1576 | `jesuita-ordenacao-padre` | ? |
 | 1576-03-07 | `embarque` | Sta. Catarina |
-| 1576-03-07 | `wicky` | 179 |
-| 1576-03-07 | `wicky-viagem` | 23 |
+| 1576-03-07 | `wicki` | 179 |
+| 1576-03-07 | `wicki-viagem` | 23 |
 | 1596-05-04 | `estadia` | Cantão |
 | 1596-05-04 | `estadia (wikidata)` | [Q16572](https://www.wikidata.org/wiki/Q16572) |
 | 1611-01-24 | `estadia` | Macau |

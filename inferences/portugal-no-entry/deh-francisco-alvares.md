@@ -60,11 +60,11 @@ _a completar com a notícia do Dehergne._
 | — | `nacionalidade` | Portugal |
 | — | `nome` | Francisco Alvres |
 | 1715-04-01 | `embarque` | ? |
-| 1715-04-01 | `wicky` | 1593 |
-| 1715-04-01 | `wicky-viagem` | 138 |
+| 1715-04-01 | `wicki` | 1593 |
+| 1715-04-01 | `wicki-viagem` | 138 |
 | 1716-03-14 | `embarque` | Sta. Ana |
-| 1716-03-14 | `wicky` | 1603 |
-| 1716-03-14 | `wicky-viagem` | 139 |
+| 1716-03-14 | `wicki` | 1603 |
+| 1716-03-14 | `wicki-viagem` | 139 |
 | 1716-08-31 | `estadia` | Macau |
 | 1716-08-31 | `estadia (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 

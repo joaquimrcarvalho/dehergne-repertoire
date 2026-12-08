@@ -59,8 +59,8 @@ Manuel Marques, natural da diocese de Évora (Janeiro de 1674), sacerdote. Entro
 | 1674-01 | `nascimento` | Diocese de Évora |
 | 1693-11-25 | `jesuita-entrada` | ? |
 | 1696 | `embarque` | ? |
-| 1696 | `wicky` | 1364 |
-| 1696 | `wicky-viagem` | 119 |
+| 1696 | `wicki` | 1364 |
+| 1696 | `wicki-viagem` | 119 |
 | 1697 | `estadia` | Macau |
 | 1697 | `estadia (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1698 | `jesuita-ordenacao-padre` | ? |

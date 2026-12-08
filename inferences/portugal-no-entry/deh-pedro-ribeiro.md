@@ -60,8 +60,8 @@ Natural de Portalegre, 1570. Entrou na Companhia em 1587/88 como irmão coadjuto
 | 1570 | `nascimento (wikidata)` | [Q622819](https://www.wikidata.org/wiki/Q622819) |
 | 1588 | `jesuita-entrada` | ? |
 | 1600-04-04 | `embarque` | S. João |
-| 1600-04-04 | `wicky` | 420 |
-| 1600-04-04 | `wicky-viagem` | 42 |
+| 1600-04-04 | `wicki` | 420 |
+| 1600-04-04 | `wicki-viagem` | 42 |
 | 1604 | `chegada` | Macau |
 | 1604 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1604 | `jesuita-ordenacao-padre` | ? |

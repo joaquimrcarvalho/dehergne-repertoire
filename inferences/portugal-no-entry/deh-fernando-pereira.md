@@ -8,7 +8,7 @@ entry_place: Coimbra (Noviciado de Coimbra)
 entry_date: 1721-04-22
 confidence: alta
 source: "[[0 Portugal no entry]]"
-created: 2026-11-12
+created: 2026-12-08
 tags: [dehergne, jesuita-entrada, portugal, china]
 ---
 
@@ -61,8 +61,8 @@ _a completar com a notícia do Dehergne._
 | 1738-10-12 | `jesuita-votos-local` | Faial (colégio) |
 | 1738-10-12 | `jesuita-votos-local (wikidata)` | [Q657187](https://www.wikidata.org/wiki/Q657187) |
 | 1749 | `embarque` | [Para o Japão] |
-| 1749 | `wicky` | 1970 |
-| 1749 | `wicky-viagem` | 168 |
+| 1749 | `wicki` | 1970 |
+| 1749 | `wicki-viagem` | 168 |
 | 1758-10 | `jesuita-cargo` | Vice-provincial do Japão |
 | 1762 | `jesuita-cargo` | Vice-provincial do Japão |
 | 1762-03-24 | `morte` | Tonquim |
@@ -86,7 +86,7 @@ O registo dos entrantes da província (BNP, Pombalina 231; edição impressa no 
 - [[0 Portugal no entry]]
 - [[Portugal no entry - sem lugar na BD]]
 - **doc 208** — Companhia de Jesus. Província de Portugal. Catalogo dos Sojeitos que entraram em a Companhia de Jesus na Provincia de Portugal : 1711-1758 — continuação (n.º 352-940, letras F-J). (Lisboa: Typographia Domus Catholica, 1911). Archivum Romanum Societatis Iesu (ARSI). (agent-drafted-unverified)
-- **doc 65** — Dehergne, Joseph. Répertoire des Jésuites de Chine de 1552 à 1800. vol. 37. (Roma : Paris: Institutum historicum ; Letouzey & Ané, 1973). (fetched-from-zotero-unverified (Zotero item 6SXPRBXS; title read on the book's own title page — « de 1552 à 1800 » — and the edition confirmed against AHSI 43 (1974) n. 353. NOTE: this document's file name says «de 1542 à 1800»; the printed title is 1552))
+- **doc 65** — Dehergne, Joseph. Répertoire des Jésuites de Chine de 1552 à 1800. vol. 37. (Roma : Paris: Institutum historicum ; Letouzey & Ané, 1973). (human-confirmed (owner, 2026-11-29; Zotero item 6SXPRBXS; title read on the book's own title page — « de 1552 à 1800 » — and the edition confirmed against AHSI 43 (1974) n. 353. The PDF file name still says «de 1542 à 1800»; the bibliographic title is 1552))
 
 ---
 

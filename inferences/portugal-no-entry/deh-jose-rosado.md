@@ -8,7 +8,7 @@ entry_place: Évora (Noviciado de Évora)
 entry_date: 1729-10-26
 confidence: alta
 source: "[[0 Portugal no entry]]"
-created: 2026-11-12
+created: 2026-12-08
 tags: [dehergne, jesuita-entrada, portugal, china]
 ---
 
@@ -65,7 +65,7 @@ _a completar com a notícia do Dehergne._
 | 1756 | `estadia` | Lisboa |
 | 1756 | `estadia (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1756 | `jesuita-cargo` | Procurador da Vice-província da China |
-| 1756-12-31 | `wicky-viagem` | ? |
+| 1756-12-31 | `wicki-viagem` | ? |
 | 1759 | `estadia` | Lisboa (Forte de S. Julião) |
 | 1759 | `estadia (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1759 | `jesuita-cargo` | Procurador da Vice-província da China |
@@ -74,7 +74,7 @@ _a completar com a notícia do Dehergne._
 | 1782 | `morte` | Roma |
 | 1782 | `morte (wikidata)` | [Q220](https://www.wikidata.org/wiki/Q220) |
 | >1755:<1758 | `embarque` | [Para a China] |
-| >1755:<1758 | `wicky` | 2118 |
+| >1755:<1758 | `wicki` | 2118 |
 
 ## 4. Verificação no arquivo pha
 
@@ -94,7 +94,7 @@ O registo dos entrantes da província (BNP, Pombalina 231; edição impressa no 
 - [[0 Portugal no entry]]
 - [[Portugal no entry - sem lugar na BD]]
 - **doc 208** — Companhia de Jesus. Província de Portugal. Catalogo dos Sojeitos que entraram em a Companhia de Jesus na Provincia de Portugal : 1711-1758 — continuação (n.º 352-940, letras F-J). (Lisboa: Typographia Domus Catholica, 1911). Archivum Romanum Societatis Iesu (ARSI). (agent-drafted-unverified)
-- **doc 65** — Dehergne, Joseph. Répertoire des Jésuites de Chine de 1552 à 1800. vol. 37. (Roma : Paris: Institutum historicum ; Letouzey & Ané, 1973). (fetched-from-zotero-unverified (Zotero item 6SXPRBXS; title read on the book's own title page — « de 1552 à 1800 » — and the edition confirmed against AHSI 43 (1974) n. 353. NOTE: this document's file name says «de 1542 à 1800»; the printed title is 1552))
+- **doc 65** — Dehergne, Joseph. Répertoire des Jésuites de Chine de 1552 à 1800. vol. 37. (Roma : Paris: Institutum historicum ; Letouzey & Ané, 1973). (human-confirmed (owner, 2026-11-29; Zotero item 6SXPRBXS; title read on the book's own title page — « de 1552 à 1800 » — and the edition confirmed against AHSI 43 (1974) n. 353. The PDF file name still says «de 1542 à 1800»; the bibliographic title is 1552))
 
 ---
 

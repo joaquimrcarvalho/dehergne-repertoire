@@ -63,8 +63,8 @@ N. Pombal, 29 de Abril de 1690. Admitido «in mari» a 13 de Março de 1716 e em
 | 1716-03-14 | `estadia` | Lisboa |
 | 1716-03-14 | `estadia (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1716-03-14 | `jesuita-ordenacao-padre` | ? |
-| 1716-03-14 | `wicky` | 1607 |
-| 1716-03-14 | `wicky-viagem` | 139 |
+| 1716-03-14 | `wicki` | 1607 |
+| 1716-03-14 | `wicki-viagem` | 139 |
 | 1719 | `chegada` | ? |
 | 1726-08-15 | `jesuita-votos` | 4V |
 | 1726-08-15 | `jesuita-votos-local` | Goa (noviciado) |

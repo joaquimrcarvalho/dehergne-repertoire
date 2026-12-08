@@ -64,8 +64,8 @@ Inácio Lopes, português, natural de Braga (21 de Dezembro de 1662). Entrou na 
 | 1694 | `estadia` | China |
 | 1694 | `estadia (wikidata)` | [Q668](https://www.wikidata.org/wiki/Q668) |
 | 1694 | `estadia (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
-| 1694 | `wicky` | 1336 |
-| 1694 | `wicky-viagem` | 117 |
+| 1694 | `wicki` | 1336 |
+| 1694 | `wicki-viagem` | 117 |
 
 ## 4. Verificação no arquivo pha
 

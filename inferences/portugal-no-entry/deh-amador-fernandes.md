@@ -62,8 +62,8 @@ Amador Fernandes nasceu em Miranda (Trás-os-Montes) em 1631 e era irmão coadju
 | 1631 | `nascimento (wikidata)` | [Q373475](https://www.wikidata.org/wiki/Q373475) |
 | 1651 | `jesuita-entrada` | ? |
 | 1657-04-04 | `embarque` | Bom Jesus da Vidigueira |
-| 1657-04-04 | `wicky` | 1046 |
-| 1657-04-04 | `wicky-viagem` | 89 |
+| 1657-04-04 | `wicki` | 1046 |
+| 1657-04-04 | `wicki-viagem` | 89 |
 | 1660 | `estadia` | Goa |
 | 1660 | `estadia (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |
 

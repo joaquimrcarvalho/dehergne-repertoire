@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=76
+kleio$gacto2.str/translations=77
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-46
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-h/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs=Dehergne, Joseph, Répertoire des Jésuites de Chine, de 1542 à 1800, 1973. Letra H
@@ -15,8 +15,8 @@ kleio$gacto2.str/translations=76
             ls$jesuita-entrada/Viena# [Áustria] @wikidata:Q1741/17211027
             ls$grau-academico/Mestre em Artes
             ls$embarque/[Para a China]/17360425
-            ls$wicky/1838/17360425
-            ls$wicky-viagem/155/17360425
+            ls$wicki/1838/17360425
+            ls$wicki-viagem/155/17360425
             ls$estadia/Malaca# @wikidata:Q61089
             ls$chegada/Macau# @wikidata:Q14773/17380904
             ls$estadia/Pequim# @wikidata:Q956/17390301
@@ -55,8 +55,8 @@ kleio$gacto2.str/translations=76
             ls$jesuita-entrada/Tournai# @wikidata:Q173219/16530609
             ls$grau-academico/Mestre em Artes
             ls$embarque/?/16670427
-            ls$wicky/1097/16670427
-            ls$wicky-viagem/95/16670427
+            ls$wicki/1097/16670427
+            ls$wicki-viagem/95/16670427
             ls$estadia/Macau#ficou retido, parece que foram os seus acessos de gota que o retiveram @wikidata:Q14773
             ls$jesuita-ordenacao-padre/Douai#? @wikidata:Q193826/16650000
             ls$jesuita-votos/4V/16670202
@@ -205,8 +205,8 @@ kleio$gacto2.str/translations=76
             ls$grau-academico/Mestre em Artes
             ls$jesuita-tarefa/Pede três vezes para ir para a China/16540000
             ls$embarque/Bom Jesus da Vidigueira/16570404
-            ls$wicky/1033/16570404
-            ls$wicky-viagem/89/16570404
+            ls$wicki/1033/16570404
+            ls$wicki-viagem/89/16570404
             ls$chegada/Makassar# @wikidata:Q14634/16580000
             ls$estadia/Macau# @wikidata:Q14773/16600000#tenta entrar na China
             ls$estadia/Shansi# @wikidata:Q46913/16621000
@@ -246,8 +246,8 @@ kleio$gacto2.str/translations=76
             ls$estadia/Amesterdão# @wikidata:Q727/16541127
             ls$jesuita-tarefa/Escreve ao provincial sobre a sua partida para a China/16541127
             ls$embarque/Bom Jesus do Carmo/16560330
-            ls$wicky/1009/16560330
-            ls$wicky-viagem/88/16560330
+            ls$wicki/1009/16560330
+            ls$wicki-viagem/88/16560330
             ls$chegada/Goa# @wikidata:Q1171/16561106
             ls$jesuita-ordenacao-padre/Bruxelas# @wikidata:Q239/16541125
             ls$morte/Sião#no caminho de Goa a Macau @wikidata:Q869/16541125
@@ -315,8 +315,8 @@ kleio$gacto2.str/translations=76
             ls$jesuita-entrada/Landsberg# @wikidata:Q494299/16880928
             ls$grau-academico/Mestre em Artes
             ls$embarque/[Para a China]/17060000
-            ls$wicky/1489/17060000
-            ls$wicky-viagem/129/17060000
+            ls$wicki/1489/17060000
+            ls$wicki-viagem/129/17060000
             ls$chegada/China#? @wikidata:Q148/17060000
             ls$estadia/Sinhouei, Kwangtung# @wikidata:Q1023903/17080000
             ls$partida/Pequim# @wikidata:Q956/17071202#depois, data do édito que o manda

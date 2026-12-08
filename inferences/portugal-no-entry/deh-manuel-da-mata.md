@@ -85,8 +85,8 @@ Manuel da Mata (Matta), português, natural de Lisboa (10 de Outubro de 1667). E
 | 1682-02-04 | `jesuita-entrada` | ? |
 | 1694 | `embarque` | [Para a China] |
 | 1694 | `jesuita-ordenacao-padre` | ? |
-| 1694 | `wicky` | 1330 |
-| 1694 | `wicky-viagem` | 117 |
+| 1694 | `wicki` | 1330 |
+| 1694 | `wicki-viagem` | 117 |
 | 1697-10 | `chegada` | Macau |
 | 1697-10 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1698 | `estadia` | Shanghai |

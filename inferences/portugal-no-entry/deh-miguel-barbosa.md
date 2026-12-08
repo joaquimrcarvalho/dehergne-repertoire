@@ -59,8 +59,8 @@ Miguel Barbosa nasceu em Braga em 1620. Entrou na Companhia de Jesus em 1635 e f
 | 1620 | `nascimento (wikidata)` | [Q83247](https://www.wikidata.org/wiki/Q83247) |
 | 1635 | `jesuita-entrada` | ? |
 | 1643-03-30 | `embarque` | ? |
-| 1643-03-30 | `wicky` | 917 |
-| 1643-03-30 | `wicky-viagem` | 77 |
+| 1643-03-30 | `wicki` | 917 |
+| 1643-03-30 | `wicki-viagem` | 77 |
 | 1653 | `morte` | Golfo de Hainan — *obs:* não se percebe se morreu |
 | 1653 | `morte (wikidata)` | [Q42200](https://www.wikidata.org/wiki/Q42200) |
 

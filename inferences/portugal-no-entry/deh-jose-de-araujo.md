@@ -60,8 +60,8 @@ _a completar com a notícia do Dehergne._
 | 1721-05-10 | `nascimento (wikidata)` | [Q83247](https://www.wikidata.org/wiki/Q83247) |
 | 1741-03-27 | `jesuita-entrada` | ? |
 | 1749 | `embarque` | ? |
-| 1749 | `wicky` | 1974 |
-| 1749 | `wicky-viagem` | 168 |
+| 1749 | `wicki` | 1974 |
+| 1749 | `wicki-viagem` | 168 |
 | 1751 | `estadia` | Macau |
 | 1751 | `estadia (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1753-12-08 | `estadia` | Kiangnan, Soochow (Sou-tcheou) |

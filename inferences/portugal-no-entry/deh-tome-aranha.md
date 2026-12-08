@@ -57,8 +57,8 @@ _a completar com a notícia do Dehergne._
 | — | `jesuita-estatuto` | Padre |
 | — | `nacionalidade` | Portugal |
 | 1716-03-14 | `embarque` | Sta. Ana |
-| 1716-03-14 | `wicky` | 1605 |
-| 1716-03-14 | `wicky-viagem` | 139 |
+| 1716-03-14 | `wicki` | 1605 |
+| 1716-03-14 | `wicki-viagem` | 139 |
 | 1716-08-31 | `estadia` | Macau |
 | 1716-08-31 | `estadia (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1717-05-07 | `morte` | [No mar, a caminho da Cochinchina] |

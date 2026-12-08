@@ -58,8 +58,8 @@ António de Mursia (Murcea), natural de Rasto, diocese de Braga (n. 1670), entro
 | 1688-06-12 | `jesuita-entrada` | ? |
 | 1692 | `morte` | [No mar, a caminho da China] |
 | 1693 | `embarque` | S. Francisco Borja |
-| 1693 | `wicky` | 1323 |
-| 1693 | `wicky-viagem` | 116 |
+| 1693 | `wicki` | 1323 |
+| 1693 | `wicki-viagem` | 116 |
 
 ## 4. Verificação no arquivo pha
 

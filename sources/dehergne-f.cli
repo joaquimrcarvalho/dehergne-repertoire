@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=223
+kleio$gacto2.str/translations=224
 
    property$multiple-entry-flag/124#ascii for pipe char
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-123
@@ -42,8 +42,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Mourières, perto d'Avignon#será Morières-lès-Avignon? @wikidata:Q471321/15970214
             ls$jesuita-entrada/Avignon# @wikidata:Q6397/16150926
             ls$embarque/?/16290403
-            ls$wicky/752/16290403
-            ls$wicky-viagem/67/16290403
+            ls$wicki/752/16290403
+            ls$wicki-viagem/67/16290403
             ls$estadia/Macau# @wikidata:Q14773/16301000
             ls$estadia/Kiangcchow, Shansi# @wikidata:Q1197219/1632
             ls$estadia/Shensi#@wikidata:Q47974/1635#cerca de
@@ -105,8 +105,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Brescia# @wikidata:Q6221/16631103#ou 16621103
             ls$jesuita-entrada/Génova# @wikidata:Q1449/16830127#ou 16840127
             ls$embarque/?/1692
-            ls$wicky/1312/1692
-            ls$wicky-viagem/115/1692
+            ls$wicki/1312/1692
+            ls$wicki-viagem/115/1692
             ls$chegada/Macau# @wikidata:Q14773/16940711
             ls$estadia/Pequim# @wikidata:Q956/>16940711
             ls$estadia/Cantão# @wikidata:Q16572/1695
@@ -128,8 +128,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Manteigas, Diocese da Guarda%Hantcigas[sic], d. de Guarda# @wikidata:Q986093/17260906
             ls$jesuita-entrada/?/17430710
             ls$embarque/[Para a China]/1752
-            ls$wicky/2022/1752
-            ls$wicky-viagem/171/1752
+            ls$wicki/2022/1752
+            ls$wicki-viagem/171/1752
             ls$chegada/China# @wikidata:Q148/1754#cerca
             ls$estadia/Macau# @wikidata:Q14773/1761
             ls$estadia/Macau (colégio de S. José)# @wikidata:Q14773/17620705#preso
@@ -162,9 +162,9 @@ kleio$gacto2.str/translations=223
             ls$estadia/Turim# @wikidata:Q495
             ls$estadia/Roma# @wikidata:Q220
             ls$jesuita-entrada/Roma# @wikidata:Q220/17091215
-            ls$embarque/[Para a China]#segundo Wicky/1719
-            ls$wicky/1636/1719
-            ls$wicky-viagem/142/1719
+            ls$embarque/[Para a China]#segundo Wicki/1719
+            ls$wicki/1636/1719
+            ls$wicki-viagem/142/1719
             ls$estadia/Macau# @wikidata:Q14773/1720
             ls$estadia/Pequim# @wikidata:Q956/1725
             ls$estadia/Tartária# @wikidata:Q83971/17260400
@@ -206,7 +206,7 @@ kleio$gacto2.str/translations=223
                ls$estadia/Turim# @wikidata:Q495
                ls$estadia/Roma# @wikidata:Q220
                ls$embarque/[Para a China]/1719
-               ls$wicky-viagem/142/1719
+               ls$wicki-viagem/142/1719
 
          n$Luís de Faria/id=deh-luis-de-faria
             ls$nacionalidade/China
@@ -278,9 +278,9 @@ kleio$gacto2.str/translations=223
             ls$jesuita-estatuto/Frade Coadjutor
             ls$nascimento/Miranda#do Douro ou do Corvo? @wikidata:Q373475 ou wikidata:Q370187/1631
             ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412 Lus. 45 f. 176/1651
-            ls$embarque/Bom Jesus da Vidigueira#segundo Wicky/16570404
-            ls$wicky/1046/16570404
-            ls$wicky-viagem/89/16570404
+            ls$embarque/Bom Jesus da Vidigueira#segundo Wicki/16570404
+            ls$wicki/1046/16570404
+            ls$wicki-viagem/89/16570404
             ls$estadia/Goa#mas pertencia à vice-província da China @wikidata:Q1171/1660
             ls$morte/[No mar, a caminho da China]/00
             ls$dehergne/287/obs="""
@@ -293,9 +293,9 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Campo Maior# @wikidata:Q995297/1516
             ls$profissao/Capitão de navio
             ls$jesuita-entrada/Ormuz# @wikidata:Q2478280/00
-            ls$embarque/?/15600407%Dehergne coloca 15580407, corrigido a partir de Wicky#não padre
-            ls$wicky/70/15600407%Dehergne coloca 15580407, corrigido a partir de Wicky
-            ls$wicky-viagem/10/15600407%Dehergne coloca 15580407, corrigido a partir de Wicky
+            ls$embarque/?/15600407%Dehergne coloca 15580407, corrigido a partir de Wicki#não padre
+            ls$wicki/70/15600407%Dehergne coloca 15580407, corrigido a partir de Wicki
+            ls$wicki-viagem/10/15600407%Dehergne coloca 15580407, corrigido a partir de Wicki
             ls$estadia/Macau# @wikidata:Q14773/1564#passa lá alguns anos
             ls$estadia/Índia#missionário das índias @wikidata:Q668/<1568:
             ls$jesuita-ordenacao-padre/?/1560#não obstante ser coadjutor temporal
@@ -367,8 +367,8 @@ kleio$gacto2.str/translations=223
                ls$nacionalidade/Portugal
                ls$jesuita-estatuto/Frade Coadjutor
                ls$embarque/?/16600421
-               ls$wicky/1056/16600421
-               ls$wicky-viagem/91/16600421
+               ls$wicki/1056/16600421
+               ls$wicki-viagem/91/16600421
                rel$sociabilidade/Companheiro/Alessandro Fillippucci/deh-antonio-fernandes-tsai-ref3/data=16600421
                ls$dehergne/290-ref1/obs="""
                W 1056 fait emb. le 21 avril 1660 un frère Antonio Fernandes portugais, avec le P. Filippuccl
@@ -377,7 +377,7 @@ kleio$gacto2.str/translations=223
             referido$Alessandro Fillippucci/id=deh-antonio-fernandes-tsai-ref3
                ls$jesuita-estatuto/Padre
                ls$embarque/?/16600421
-               ls$wicky-viagem/91/16600421
+               ls$wicki-viagem/91/16600421
 
             pai$Nome desconhecido/id=deh-antonio-fernandes-tsai-pai
                ls$nacionalidade/China
@@ -432,8 +432,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Ilha da Madeira# @wikidata:Q30188/1640
             ls$jesuita-entrada/?#não determinado 2026-11-26/1663
             ls$embarque/?/16730315
-            ls$wicky/1153/16730315
-            ls$wicky-viagem/99/16730315
+            ls$wicki/1153/16730315
+            ls$wicki-viagem/99/16730315
             rel$sociabilidade/Companheiro/Prospero Intorcetta/deh-joao-fernandes-fou-ref1/data=16730315
             ls$morte/[No mar, a caminho da China]/16730418#ou 16730501
             ls$dehergne/292/obs="""
@@ -443,7 +443,7 @@ kleio$gacto2.str/translations=223
             referido$Prospero Intorcetta/id=deh-joao-fernandes-fou-ref1
                ls$jesuita-estatuto/Padre
                ls$embarque/?/16730315
-               ls$wicky-viagem/99/16730315
+               ls$wicki-viagem/99/16730315
 
             referido$João Fernandes Fou Senior/id=deh-joao-fernandes-fou-ref2
                ls$jesuita-estatuto/Frade Coadjutor
@@ -485,8 +485,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Besteiros, diocese de Viseu#@wikidata:Q154246/1573
             ls$jesuita-entrada/Coimbra# @wikidata:Q45412/1591
             ls$embarque/S. Martinho/15970405#para as Índias, ainda não é padre, frade coadjutor
-            ls$wicky/380%Dehergne coloca 300, mas está errado, o 300 é Gaspar de Castro, corrigido a partir de Wicky/15970405
-            ls$wicky-viagem/40/15970405
+            ls$wicki/380%Dehergne coloca 300, mas está errado, o 300 é Gaspar de Castro, corrigido a partir de Wicki/15970405
+            ls$wicki-viagem/40/15970405
             ls$jesuita-tarefa/Destinado à China/1603
             ls$morte/Japão#? @wikidata:Q17/16071030#ou 16071231
             ls$dehergne/294/obs="""
@@ -596,9 +596,9 @@ kleio$gacto2.str/translations=223
             ls$jesuita-entrada/Coimbra%?#@wikidata:Q45412 Brockey, cap.6 n.95/1640/obs="""
             [Brockey diz "educated at the College of Coimbra" cap.6 nota 95, citando a carta ânua de 1656, Ajuda, 49-V.14:62v]
             """
-            ls$embarque/Bom Jesus da Vidigueira#segundo Wicky/16570404
-            ls$wicky/1040/16570404
-            ls$wicky-viagem/89/16570404
+            ls$embarque/Bom Jesus da Vidigueira#segundo Wicki/16570404
+            ls$wicki/1040/16570404
+            ls$wicki-viagem/89/16570404
             ls$estadia/Macau# @wikidata:Q14773/16590129
             ls$jesuita-tarefa/Assina a carta anual da vice-província da China de 1656/1656
             ls$estadia/Hwaian (Houaingan fou), Kiang-sou#@wikidata:Q57818/1659
@@ -628,8 +628,8 @@ kleio$gacto2.str/translations=223
             ls$jesuita-entrada/Nápoles# @wikidata:Q2634/15560120
             ls$grau-academico/Mestre em Artes
             ls$embarque/S. Gregório/15750314
-            ls$wicky/174/15750314
-            ls$wicky-viagem/22/15750314
+            ls$wicki/174/15750314
+            ls$wicki-viagem/22/15750314
             ls$estadia/Cochim#chega tarde de mais, suplantado por Ruggieri @wikidata:Q1800
             ls$estadia/Molucas# @wikidata:Q3827
             ls$partida/Java# @wikidata:Q3757/1579#tentativa, a maior parte dos seus companheiros é massacrada
@@ -671,8 +671,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Lisboa# @wikidata:Q597/16711009
             ls$jesuita-entrada/Lisboa# @wikidata:Q597/16930320
             ls$embarque/[Para a China]/1695#não padre
-            ls$wicky/1351/1695
-            ls$wicky-viagem/118/1695
+            ls$wicki/1351/1695
+            ls$wicki-viagem/118/1695
             ls$chegada/China#? @wikidata:Q148/17041117
             ls$estadia/Chinkiang (Tchen-kiang fou)# @wikidata:Q57958/1707
             ls$partida/Cantão# @wikidata:Q16572/17070402#exilado
@@ -721,10 +721,10 @@ kleio$gacto2.str/translations=223
                ls$jesuita-estatuto/Padre
                ls$embarque/?/16320315#entre 16320315 e 16320504
                ls$embarque/?/16320504#entre 16320315 e 16320504
-               ls$wicky/806/16320315#entre 16320315 e 16320504
-               ls$wicky/806/16320504#entre 16320315 e 16320504
-               ls$wicky-viagem/69/16320315#entre 16320315 e 16320504
-               ls$wicky-viagem/69/16320504#entre 16320315 e 16320504
+               ls$wicki/806/16320315#entre 16320315 e 16320504
+               ls$wicki/806/16320504#entre 16320315 e 16320504
+               ls$wicki-viagem/69/16320315#entre 16320315 e 16320504
+               ls$wicki-viagem/69/16320504#entre 16320315 e 16320504
                ls$estadia/Macau (colégio)# @wikidata:Q14773/1665#com destino a Bandora
                ls$dehergne/298-ref1/obs="""
                Distinct d'un P. Antonio F. emb. 15 mars - 4 mai 1632 (W 806)., au collège de Macao en 1665 (JS 26, 32), parti en déc. 1667 de Macao pour Goa où il arr. fin mars 1668 pour Bandora (JS 26, 36v)
@@ -751,8 +751,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Coimbra# @wikidata:Q45412/17210501
             ls$jesuita-entrada/Lisboa#[Arroios Rodrigues, História Da Companhia de Jesus Na Assistência de Portugal v4:167] @wikidata:Q597/17360120
             ls$embarque/[Para o Japão]/1746#não padre
-            ls$wicky/1918/1746
-            ls$wicky-viagem/165/1746
+            ls$wicki/1918/1746
+            ls$wicki-viagem/165/1746
             ls$jesuita-cargo/Superior da missão do Japão/1746
             ls$estadia/Cochinchina# @wikidata:Q505503 [centrada na atual Da Nang wikidata:Q25282]
             ls$estadia/Tonquim%Tonkin# @wikidata:Q622778/1751
@@ -782,8 +782,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Lisboa# @wikidata:Q597/17201009#ou 17201010
             ls$jesuita-entrada/Lisboa%?# @wikidata:Q597 Catálogo dos Sojeitos… 1711-1758 (1909-1911), p. 24/17380205
             ls$embarque/?/1745#?
-            ls$wicky/1908/1745
-            ls$wicky-viagem/164/1745
+            ls$wicki/1908/1745
+            ls$wicki-viagem/164/1745
             ls$chegada/?/1745
             ls$estadia/Ko-li-tsem do Kiating, Kiangnan#@wikidata:Q46539546 (嘉定縣 Jiading County, Qing 太倉直隸州, Ko-li-tsem locality unidentified — may lie in modern 嘉定區 Q662101 or 寶山區, the id is the county, not the village) @issue:33/1745
             ls$estadia/Ko-li-tsem do Kiating, Kiangnan#@wikidata:Q46539546 (嘉定縣 Jiading County, Qing 太倉直隸州, Ko-li-tsem locality unidentified — may lie in modern 嘉定區 Q662101 or 寶山區, the id is the county, not the village) @issue:33/17531208#capturado
@@ -845,8 +845,8 @@ kleio$gacto2.str/translations=223
             referido$Francisco Ferreira/id=deh-francisco-ferreira-fei-ref1
                ls$estadia/Lisboa# @wikidata:Q597/16270406
                ls$embarque/?/16270406
-               ls$wicky/730/16270406
-               ls$wicky-viagem/64/16270406
+               ls$wicki/730/16270406
+               ls$wicki-viagem/64/16270406
                ls$dehergne/302-ref1/obs="""
                W 730 cite un fr. de ce nom emb. (à Lisbonne) le 6 avril 1627.
                """
@@ -863,8 +863,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Fornos de Algodres%Castrofornos, dioc. de Viseu# @wikidata:Q134544809 'vila de Fornos' Schütte, MHJ I, 489 (ARSI, Jap. Sin. 25, f. 81v). Castrofornos only here no trace in other sources/1571
             ls$jesuita-entrada/Coimbra# @wikidata:Q45412/15890300
             ls$embarque/S. Bartolomeu/15930404#não padre
-            ls$wicky/339/15930404
-            ls$wicky-viagem/36/15930404
+            ls$wicki/339/15930404
+            ls$wicki-viagem/36/15930404
             ls$estadia/Macau# @wikidata:Q14773/16040200#sai depois desta data
             ls$partida/Pequim# @wikidata:Q956/16040200
             ls$estadia/Meiling#@wikidata:Q31854717 a caminho de Pequim/16040800
@@ -918,8 +918,8 @@ kleio$gacto2.str/translations=223
             Dehergne omits place of entry; appears as novice in Coimbra college catalogue Jan. 1614 "I. João Ferreyra da Cidade do Funchal Ilha da Madrª 17 años e meyo, boas forças, 19 meses da Copª estudava Rhetorica quãdo entrou" (Lus. 44 II, fol. 315, n. 324).
             """
             ls$embarque/S. Carlos/16180400#meados do mês
-            ls$wicky/663/16180400
-            ls$wicky-viagem/57/16180400#meados do mês
+            ls$wicki/663/16180400
+            ls$wicki-viagem/57/16180400#meados do mês
             ls$dehergne/304/obs="""
             Ferreira (Ferreyra), Joâo (port.) fr. 304 N. Funchal, île Madère, 1597 et E. 1614 (Lus. 44 H, 315). Emb. pour la Chine sur le S. Carlos, milieu d'avril 1618 (W 663). N'est pas au catal. de Chine de 1621 (JS 134, 301).
             """
@@ -937,8 +937,8 @@ kleio$gacto2.str/translations=223
                ls$nacionalidade/Portugal
                ls$jesuita-estatuto/Frade
                ls$embarque/?/1723
-               ls$wicky/1674/1723
-               ls$wicky-viagem/145/1723
+               ls$wicki/1674/1723
+               ls$wicki-viagem/145/1723
                ls$dehergne/305-ref1/obs="""
                Ce n'est donc pas l'un des deux Portugais de ce nom: le fr. José Ferreira Emb. en 1723 (W 1674),
                """
@@ -947,8 +947,8 @@ kleio$gacto2.str/translations=223
                ls$nacionalidade/Portugal
                ls$jesuita-estatuto/Padre
                ls$embarque/?/1741
-               ls$wicky/1887/1741
-               ls$wicky-viagem/160/1741
+               ls$wicki/1887/1741
+               ls$wicki-viagem/160/1741
                ls$morte/[No mar, a caminho da Índia]/17421200%« in navigatione ad Indias, nescitur dies», marcado da província de Goa#ao nascer do dia
                ls$dehergne/305-ref2/obs="""
                le P. de ce nom Emb. en 1741 (W 1887) et M. « in navigatione ad Indias, nescitur dies », en déc. 1742 (HS 53a, 46) : il est marqué de la province de Goa.
@@ -998,8 +998,8 @@ kleio$gacto2.str/translations=223
                ls$jesuita-estatuto/Padre
                ls$nascimento/Lisboa# @wikidata:Q597/1631
                ls$embarque/?/16580419
-               ls$wicky/1048/16580419
-               ls$wicky-viagem/90/16580419
+               ls$wicki/1048/16580419
+               ls$wicki-viagem/90/16580419
                ls$estadia/Tonquim#@wikidata:Q622778/1673
                ls$estadia/Tonquim#@wikidata:Q622778/1681
                ls$jesuita-cargo/Superior da missão do Tonquim
@@ -1010,8 +1010,8 @@ kleio$gacto2.str/translations=223
                ls$jesuita-cargo/Procurador da província do Japão
                ls$partida/Tonquim#@wikidata:Q622778/1694#regressa
                ls$embarque/?/1694
-               ls$wicky/1324a/1694
-               ls$wicky-viagem/117/1694
+               ls$wicki/1324a/1694
+               ls$wicki-viagem/117/1694
                ls$morte/Macau#ou Ké Sat, Tonquim @wikidata:Q14773/16990515#ou 16990525
                ls$dehergne/306-ref1/obs="""
                P. Manuel Ferreïra (JS 19, 125) 
@@ -1048,9 +1048,9 @@ kleio$gacto2.str/translations=223
             ls$nome/Filippo-Maria Ficoqui
             ls$nascimento/Génova# @wikidata:Q1449/16360524#ou 16340520
             ls$jesuita-entrada/Génova# @wikidata:Q1449/16520905
-            ls$embarque/?#Nossa Senhora da Ajuda? vide entrada De Marini/16660415#data segundo Wicky
-            ls$wicky/1086/16660415#data completada segundo Wicky
-            ls$wicky-viagem/94/16660415#data completada segundo Wicky
+            ls$embarque/?#Nossa Senhora da Ajuda? vide entrada De Marini/16660415#data segundo Wicki
+            ls$wicki/1086/16660415#data completada segundo Wicki
+            ls$wicki-viagem/94/16660415#data completada segundo Wicki
             ls$estadia/Goa# @wikidata:Q1171/16660419
             ls$chegada/Goa# @wikidata:Q1171/16681212
             ls$estadia/Tonquim#@wikidata:Q622778/1669#1 ano na missão
@@ -1074,8 +1074,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Viana do Castelo%Viana#@wikidata:Q208158 à época Portugal separado em duas províncias, entrada em Coimbra implica Viana do Castelo e não Viana do Alentejo/1631
             ls$jesuita-entrada/Coimbra%?# @wikidata:Q45412 Lus. 45 f. 180 n.º 112/1650
             ls$embarque/Bom Jesus da Vidigueira/16570404
-            ls$wicky/1042/16570404
-            ls$wicky-viagem/89/16570404
+            ls$wicki/1042/16570404
+            ls$wicki-viagem/89/16570404
             ls$estadia/Goa# @wikidata:Q1171/1660
             ls$estadia/Goa# @wikidata:Q1171/1667#está no catálogo desse ano
             ls$morte/Goa# @wikidata:Q1171/16731128
@@ -1129,8 +1129,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Santo André de Medim%S. André de Medi, diocese do Porto#@wikidata:Q136470217 hoje Sanhoane, "no secular Comarca de Lamego" Costa, Corografia. Pires, 1956: 714/1591
             ls$jesuita-entrada/Évora%?# @wikidata:Q179948 Lus. 39 f. 72/1611
             ls$embarque/Sto. Amaro/16180400#meados do mês
-            ls$wicky/645/16180400
-            ls$wicky-viagem/57/16180400#meados do mês
+            ls$wicki/645/16180400
+            ls$wicki-viagem/57/16180400#meados do mês
             ls$chegada/Macau# @wikidata:Q14773/1622
             ls$estadia/Macau#28 anos @wikidata:Q14773
             ls$profissao/Enfermeiro/1659#cerca de, segundo o catálogo desse ano
@@ -1182,9 +1182,9 @@ kleio$gacto2.str/translations=223
             ls$jesuita-entrada/?%in mari#no mar, pela data de embarque seria em Lisboa?/17160313
             ls$estadia/Lisboa# @wikidata:Q597/17160314
             ls$embarque/Sta. Ana/17160314
-            ls$wicky/1607/17160314
-            ls$wicky-viagem/139/17160314
-            ls$chegada/?#deve ser Macau, porque era para lá que o navio se dirigia segundo Wicky/1719#não pode desembarcar por causa do «piao»
+            ls$wicki/1607/17160314
+            ls$wicki-viagem/139/17160314
+            ls$chegada/?#deve ser Macau, porque era para lá que o navio se dirigia segundo Wicki/1719#não pode desembarcar por causa do «piao»
             ls$jesuita-ordenacao-padre/?/17160314#antes de, já era padre
             ls$jesuita-votos/4V/17260815
             ls$jesuita-votos-local/Goa (noviciado)# @wikidata:Q1171/17260815
@@ -1201,8 +1201,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Coruche, diocese de Évora# @wikidata:Q1000052/1594
             ls$jesuita-entrada/Évora# @wikidata:Q179948/16080217
             ls$embarque/Sto. Amaro/16180400#meados do mês
-            ls$wicky/637/16180400
-            ls$wicky-viagem/57/16180400#meados do mês
+            ls$wicki/637/16180400
+            ls$wicki-viagem/57/16180400#meados do mês
             rel$sociabilidade/Companheiro/Manuel de Figueiredo/deh-rui-figueiredo-ref1/data=16180400
             ls$estadia/Macau# @wikidata:Q14773/16220622
             ls$estadia/Hangchow# @wikidata:Q4970
@@ -1241,8 +1241,8 @@ kleio$gacto2.str/translations=223
             referido$Manuel de Figueiredo/mesmo_que=deh-manuel-de-figueiredo/id=deh-rui-figueiredo-ref1
                ls$jesuita-estatuto/Frade Coadjutor
                ls$embarque/Sto. Amaro/16180400
-               ls$wicky/645/16180400
-               ls$wicky-viagem/57/16180400#meados do mês
+               ls$wicki/645/16180400
+               ls$wicki-viagem/57/16180400#meados do mês
 
             referido$Ruy Mendez de Figueiredo/id=deh-rui-figueiredo-ref2
                ls$jesuita-estatuto/Padre#da província do Japão
@@ -1263,8 +1263,8 @@ kleio$gacto2.str/translations=223
             ls$jesuita-entrada/Roma# @wikidata:Q220/16510126
             ls$estadia/Macerata (colégio)# @wikidata:Q13135/1658
             ls$embarque/?/16600421#16600423
-            ls$wicky/1055/16600421
-            ls$wicky-viagem/91/16600421
+            ls$wicki/1055/16600421
+            ls$wicki-viagem/91/16600421
             ls$chegada/Goa# @wikidata:Q1171/16610613
             ls$estadia/Macau# @wikidata:Q14773/1663
             ls$estadia/Cantão# @wikidata:Q16572/1671
@@ -1299,8 +1299,8 @@ kleio$gacto2.str/translations=223
             ls$jesuita-estatuto/Padre
             ls$nome/Girolamo Phinochiaro
             ls$embarque/[Para a China]/16440412
-            ls$wicky/920/16440412
-            ls$wicky-viagem/78/16440412
+            ls$wicki/920/16440412
+            ls$wicki-viagem/78/16440412
             ls$dehergne/316/obs="""
             Finochiaro (Phlnochlaro), Girolamo (ital.) P. 316 Emb. 12 avril 1644 pour la Chine (W 920., Evora, Biblioteca Publica 115-2-8., Goa 77, anni 1644). Nous ne trouvons pas son nom dans les catalogues d'Italie et il n'est pas marqué aux catalogues de Chine de 1645 ni de 1648 (JS 134, 325 et 352). Pf. 262 n. 4 l'appelle Phinocaro. Le nom est sicilien.
             """
@@ -1314,8 +1314,8 @@ kleio$gacto2.str/translations=223
             ls$jesuita-entrada/Goa# @wikidata:Q1171/1691
             ls$jesuita-entrada/Lisboa# @wikidata:Q597/16921106
             ls$embarque/?/1692#noviço
-            ls$wicky/1321/1692
-            ls$wicky-viagem/115/1692
+            ls$wicki/1321/1692
+            ls$wicki-viagem/115/1692
             ls$chegada/Macau# @wikidata:Q14773/16940721
             ls$estadia/Pequim# @wikidata:Q956/16941000#fim do mês
             ls$estadia/Macau# @wikidata:Q14773/1697
@@ -1334,8 +1334,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Friburgo, Suíça# @wikidata:Q36378/1609
             ls$jesuita-entrada/?/16280320
             ls$embarque/?/16350413
-            ls$wicky/845/16350413
-            ls$wicky-viagem/72/16350413
+            ls$wicki/845/16350413
+            ls$wicki-viagem/72/16350413
             ls$chegada/Nanquim# @wikidata:Q16666/1638
             ls$estadia/Hangchow# @wikidata:Q4970
             ls$jesuita-ordenacao-padre/?/1635#antes de entrar na China, ouviu confissões 2 anos
@@ -1356,8 +1356,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Florença# @wikidata:Q2044/16990209
             ls$jesuita-entrada/?/17180311
             ls$embarque/Nossa Senhora do Cabo/1720
-            ls$wicky/1648/1720
-            ls$wicky-viagem/143/1720
+            ls$wicki/1648/1720
+            ls$wicki-viagem/143/1720
             ls$chegada/Macau# @wikidata:Q14773/17210906
             ls$partida/Pequim# @wikidata:Q956/17210906
             ls$profissao/Engenheiro
@@ -1380,7 +1380,7 @@ kleio$gacto2.str/translations=223
             Dehergne 557
             """
                ls$embarque/Nossa Senhora do Cabo/1720
-               ls$wicky-viagem/143/1720
+               ls$wicki-viagem/143/1720
 
          n$Caetano da Fonseca/id=deh-caetano-da-fonseca
             ls$nacionalidade/China
@@ -1406,8 +1406,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Vila Real, diocese de Braga# @wikidata:Q503856/1618
             ls$jesuita-entrada/Coimbra%?#@wikidata:Q45412 Segundo Schütte, p.1174/1634
             ls$embarque/[Para a Índia]/16430330
-            ls$wicky/911/16430330
-            ls$wicky-viagem/77/16430330
+            ls$wicki/911/16430330
+            ls$wicki-viagem/77/16430330
             ls$estadia/Índia# @wikidata:Q668/1645#cerca de
             ls$jesuita-cargo/Procurador da Vice-província da China/1645#cerca de
             ls$estadia/Macau# @wikidata:Q14773/1657
@@ -1485,8 +1485,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Villacova de Suevo, diocese de Coimbra#Vila Cova de Sub-Avô, today Vila Cova de Alva (Arganil, Coimbra) — Dehergne's "Suevo" is the old form @wikidata:Q136840240 @issue:22/17310912
             ls$jesuita-entrada/?/17480518
             ls$embarque/[Para a China]/1753#não padre
-            ls$wicky/2042/1753
-            ls$wicky-viagem/172/1753
+            ls$wicki/2042/1753
+            ls$wicki-viagem/172/1753
             ls$dehergne/323/obs="""
             Fonseca, João da (port.) (II). 323 N. 12 sept. 1731, Villacova de Suevo, d. de Coïmbre. E. 18 mai 1748: Jo. de Affonseca (= Fonseca) (Lus. 49, 55). Emb. non prêtre pour la Chine en 1753 (W 2042., Lus. 49, 206v). Ce serait le Joâo da Fonseca Campos ex-jésuite en 1760, lors de la suppression de la Compagnie par le roi., devenu ensuite magistrat (à Macao?) et suspendu le 20 sept. 1775 pour avoir été jésuite (Arquivos de Macau 16 (Macao, 1971), 163 et 166. Pf. 882 le met en Chine.
             """
@@ -1510,8 +1510,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Figueiró-do-Campo, diocese de Coimbra# @wikidata:Q1342537/17330516
             ls$jesuita-entrada/Lisboa# @wikidata:Q597/17481206# ou 17481215
             ls$embarque/[Para a China]/>1755:<1758#entre 1755-1758
-            ls$wicky/2102/>1755:<1758#entre 1755 e 1758
-            ls$wicky-viagem/?/17561231#entre 1755 e 1758 (dia intermedio)
+            ls$wicki/2102/>1755:<1758#entre 1755 e 1758
+            ls$wicki-viagem/?/17561231#entre 1755 e 1758 (dia intermedio)
             ls$estadia/Itália# @wikidata:Q38/1767#como antigo missionário da China, exilado
             ls$dehergne/324/obs="""
             Fonseca, Manuel da (port.) P. 324 N. 16 mai 1733 à Figueirô-do-Campo, d. de Coïmbre. E. 6 déc. 1748 (ou le 15 déc.) à Lisbonne, pour la Chine (Lus. 41, 98., 49, 140v., W p. 428). Emb. pour la Chine v. 1755-1758 (W 2102). En 1767 ancien missionnaire de Chine exilé en Italie (Lus. 49, 140v et 41, 98). Distinct du missionnaire brésilien de ce nom N. 1703, d. de Braga, M. à Pesaro, Italie, 1772.
@@ -1536,8 +1536,8 @@ kleio$gacto2.str/translations=223
             rel$sociabilidade/Companheiro/Giovanni Filippo de Marini/deh-nicolau-da-fonseca-ref1
             ls$jesuita-entrada/Lisboa# @wikidata:Q597/1665
             ls$embarque/?#Nossa Senhora da Ajuda? vide entrada De Marini/16660415#não padre
-            ls$wicky/1093/16660415
-            ls$wicky-viagem/94/16660415
+            ls$wicki/1093/16660415
+            ls$wicki-viagem/94/16660415
             ls$estadia/Goa#dois anos @wikidata:Q1171
             ls$estadia/China# @wikidata:Q148/1671
             ls$cargo/Vigário de vara/1689
@@ -1642,9 +1642,9 @@ kleio$gacto2.str/translations=223
             ls$estadia/La Rochelle# @wikidata:Q82185/16550200
             ls$embarque/?/16550200
             ls$estadia/Lisboa# @wikidata:Q597/16550323
-            ls$embarque/S. Francisco#segundo Wicky/16550323
-            ls$wicky/1000/16550323
-            ls$wicky-viagem/87/16550323
+            ls$embarque/S. Francisco#segundo Wicki/16550323
+            ls$wicki/1000/16550323
+            ls$wicki-viagem/87/16550323
             ls$chegada/Macau# @wikidata:Q14773/1656
             ls$estadia/Hainan# @wikidata:Q42200/1657
             ls$jesuita-cargo/Superior da missão de Hainan/1657#o catálogo de 1659 diz que estava há dois anos nesse cargo
@@ -1818,8 +1818,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Lisboa# @wikidata:Q597/16650825
             ls$jesuita-entrada/Lisboa# @wikidata:Q597/16800825
             ls$embarque/[Para a China]/1695
-            ls$wicky/1344/1695
-            ls$wicky-viagem/118/1695
+            ls$wicki/1344/1695
+            ls$wicki-viagem/118/1695
             ls$estadia/Tsinan fou, Shantung#@wikidata:Q170247/16961013#ou 16961113
             ls$jesuita-cargo/Procurador da vice-província/1700
             ls$estadia/Macau# @wikidata:Q14773/1700
@@ -1847,11 +1847,11 @@ kleio$gacto2.str/translations=223
             ls$estadia/Graz# @wikidata:Q13298/16941225
             ls$jesuita-tarefa/Pede para ir para a China%Demande la Chine/16941225
             ls$embarque/?/1699
-            ls$wicky/1416/1699/obs="""
-            Dehergne não dá esta informação, acrescentado segundo Wicky, que coloca este nome entre []
+            ls$wicki/1416/1699/obs="""
+            Dehergne não dá esta informação, acrescentado segundo Wicki, que coloca este nome entre []
             """
-            ls$wicky-viagem/122/1699/obs="""
-            Dehergne não dá esta informação, acrescentado segundo Wicky, que coloca este nome entre []
+            ls$wicki-viagem/122/1699/obs="""
+            Dehergne não dá esta informação, acrescentado segundo Wicki, que coloca este nome entre []
             """
             ls$chegada/?/17010909
             ls$estadia/Cantão# @wikidata:Q16572/17011218#até
@@ -1883,8 +1883,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Conraria%«Conraria, diocese de Coimbra»# @geonames:2740584 (coordinates: 40.17672N, 8.39772W; União das freguesias de Santa Clara e Castelo Viegas, Coimbra)/17250814#data na lápide, ou 17250821
             ls$jesuita-entrada/?#não determinado 2026-11-26/17420824
             ls$embarque/[Para a China]/1752
-            ls$wicky/2021/1752
-            ls$wicky-viagem/171/1752
+            ls$wicki/2021/1752
+            ls$wicki-viagem/171/1752
             ls$chegada/China# @wikidata:Q148/1752
             ls$chegada/Pequim# @wikidata:Q956/1753
             ls$profissao/Cirurgião
@@ -1928,14 +1928,14 @@ kleio$gacto2.str/translations=223
              "1º curso" Lus. 39-7 fol.7v
             """
             ls$embarque/S. Bernardo/15890404#não padre
-            ls$wicky/311/15890404
-            ls$wicky-viagem/33/15890404
+            ls$wicki/311/15890404
+            ls$wicki-viagem/33/15890404
             ls$jesuita-cargo/Procurador das Índias/1608
             ls$estadia/Roma# @wikidata:Q220/1608#cerca de
             ls$estadia/Lisboa# @wikidata:Q597/16110320
             ls$embarque/?/16110320
-            ls$wicky/571a/16110320
-            ls$wicky-viagem/51/16110320
+            ls$wicki/571a/16110320
+            ls$wicki-viagem/51/16110320
             ls$jesuita-cargo/Provincial do Malabar/1611
             ls$jesuita-cargo/Provincial do Malabar/1615
             ls$jesuita-ordenacao-padre/?/1595
@@ -2021,9 +2021,9 @@ kleio$gacto2.str/translations=223
             ls$nome/António Freyre
             ls$nascimento/Braga# @wikidata:Q83247/16701101
             ls$jesuita-entrada/Lisboa%?# @wikidata:Q597 Lus. 39 f. 140/16850702
-            ls$embarque/Sta. Ana#segundo Wicky, directo para Macau/17160314
-            ls$wicky/1597/17160314
-            ls$wicky-viagem/139/17160314
+            ls$embarque/Sta. Ana#segundo Wicki, directo para Macau/17160314
+            ls$wicki/1597/17160314
+            ls$wicki-viagem/139/17160314
             ls$chegada/Macau# @wikidata:Q14773/17160831
             ls$estadia/Cochinchina# @wikidata:Q505503[centrada na atual Da Nang wikidata:Q25282]/1720
             ls$jesuita-cargo/Superior da missão da Cochinchina/1731
@@ -2043,8 +2043,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Linz# @wikidata:Q41329/16730311
             ls$jesuita-entrada/Leoben# @wikidata:Q485294/16881012
             ls$embarque/[Para a China]/1704
-            ls$wicky/1481/1704
-            ls$wicky-viagem/127/1704
+            ls$wicki/1481/1704
+            ls$wicki-viagem/127/1704
             ls$chegada/Macau# @wikidata:Q14773/17050808
             ls$estadia/Chinkiang (Tchen-kiang), Kiangnan# @wikidata:Q57958/17051012#dévolution au Sacré-Coeur?
             ls$estadia/Pequim# @wikidata:Q956/1707#?
@@ -2082,8 +2082,8 @@ kleio$gacto2.str/translations=223
             ls$idade/36/1626
             ls$jesuita-entrada/Évora%?#MMHM:p.155, com 19 anos @wikidata:Q179948/1608
             ls$embarque/S. Carlos/16180400#meio do mês
-            ls$wicky/648/16180400
-            ls$wicky-viagem/57/16180400#meados do mês
+            ls$wicki/648/16180400
+            ls$wicki-viagem/57/16180400#meados do mês
             ls$estadia/Goa# @wikidata:Q1171
             ls$estadia/China# @wikidata:Q148
             ls$jesuita-tarefa/Escreve a carta anual de Macau/16221104
@@ -2113,9 +2113,9 @@ kleio$gacto2.str/translations=223
             ls$jesuita-entrada/Nápoles# @wikidata:Q2634/16381110
             ls$estadia/Vannes# @wikidata:Q6593/16541000
             ls$estadia/Lisboa# @wikidata:Q597/16550323
-            ls$embarque/S. Francisco%Capitaina#corrigido de acordo com Wicky/16550323
-            ls$wicky/998/16550323
-            ls$wicky-viagem/87/16550323
+            ls$embarque/S. Francisco%Capitaina#corrigido de acordo com Wicki/16550323
+            ls$wicki/998/16550323
+            ls$wicki-viagem/87/16550323
             ls$chegada/Índia# @wikidata:Q668/16550800
             ls$estadia/Goa# @wikidata:Q1171/1656
             ls$estadia/Macau# @wikidata:Q14773/1656
@@ -2164,8 +2164,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Ilha do Faial, Açores# @wikidata:Q657187/1589
             ls$jesuita-entrada/Coimbra%?#@wikidata:Q45412 """Franco, Imagem...Coimbra, v.2 p.616; Barbosa Machado, v.3"""/1610
             ls$embarque/S. Carlos/16180400#meio do mês
-            ls$wicky/646/16180400
-            ls$wicky-viagem/57/16180400#meados do mês
+            ls$wicki/646/16180400
+            ls$wicki-viagem/57/16180400#meados do mês
             ls$chegada/Macau# @wikidata:Q14773/16190715
             ls$estadia/Kiating, Kiangnan#@wikidata:Q662101
             ls$estadia/Hangchow# @wikidata:Q4970/1625
@@ -2220,8 +2220,8 @@ kleio$gacto2.str/translations=223
             ls$nascimento/Lamego# @wikidata:Q117591/1674
             ls$jesuita-entrada/Lisboa%?# @wikidata:Q597 Lus. 46 f. 207v/16881128
             ls$embarque/[Para Goa]/1691
-            ls$wicky/1302/1691
-            ls$wicky-viagem/114/1691
+            ls$wicki/1302/1691
+            ls$wicki-viagem/114/1691
             ls$morte/[A caminho do Japão ou da China]/1692
             ls$dehergne/343/obs="""
             Furtado, Silvestre (port.) (scol.) 343 N. Lamego 1674 -E. 28 nov. 1688 (Lus. 46, 207v). Emb. 1691 pour Goa (W 1302). M. 1692, « in itinere ad Jap. vel Sinas » (HS 49, 245 et HS 50, 38).

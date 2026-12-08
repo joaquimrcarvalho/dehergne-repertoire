@@ -60,8 +60,8 @@ Gonçalo de Oliveira, com o nome chinês Lin Kong-sa, nasceu em 1619 (ou em 1623
 | 1619 | `nascimento` | ? |
 | 1637 | `jesuita-entrada` | ? |
 | 1655-03-23 | `embarque` | Capitaina |
-| 1655-03-23 | `wicky` | 988 |
-| 1655-03-23 | `wicky-viagem` | 87 |
+| 1655-03-23 | `wicki` | 988 |
+| 1655-03-23 | `wicki-viagem` | 87 |
 | 1657-06-29 | `chegada` | Nanquim |
 | 1657-06-29 | `chegada (wikidata)` | [Q16666](https://www.wikidata.org/wiki/Q16666) |
 | 1657-07-26 | `morte` | Nanquim |

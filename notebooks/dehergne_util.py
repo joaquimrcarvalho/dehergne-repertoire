@@ -98,8 +98,14 @@ GENERIC_LINKED_PATTERN = r"@{}:\s*([A-Za-z0-9_]+)"  # Template for any provider
 
 
 def _extract_id_from_string(text: str, pattern: str, flags: int = 0) -> str | None:
-    """Core extraction function - single source of truth."""
-    if not text:
+    """Core extraction function - single source of truth.
+
+    Only strings are searched. Dataframe columns routinely contain ``None``,
+    ``NaN`` or ``pd.NA``; those mean "no comment here" and must not reach
+    :func:`re.search` (``NaN`` is truthy, so a bare ``if not text`` is not
+    enough; ``pd.NA`` raises on boolean evaluation).
+    """
+    if not isinstance(text, str) or not text:
         return None
     match = re.search(pattern, text, flags)
     return match.group(1) if match else None
@@ -136,7 +142,7 @@ def get_linked_entity_id(
 
     """
     pattern = GENERIC_LINKED_PATTERN.format(re.escape(linked_data_provider))
-    result = _extract_id_from_string(comment_string, pattern)
+    result = _extract_id_from_string(comment_string, pattern, re.IGNORECASE)
     return result if result is not None else if_missing
 
 
@@ -644,7 +650,7 @@ def _is_linkable_value(value, the_type=None):
 
     Exclusion is primarily by attribute TYPE (see EXCLUDE_ATTRIBUTE_VALUE_INDEX):
     e.g. nome/nome-chines/nacionalidade are excluded because names are unique
-    per person. Numerical values like wicky/wicky-viagem ARE linkable when
+    per person. Numerical values like wicki/wicki-viagem ARE linkable when
     their type is not excluded.
 
     Values are still skipped when they are empty, '?', or too long to be a
@@ -709,9 +715,10 @@ NOTE_TYPES = {"dehergne", "nota", "bibliografia"}
 
 # Attribute types excluded from the value__type index (their values are not
 # useful as aggregating index pages: names are unique per person, nationality
-# is already captured by other facets). NOTE: numerical values like wicky and
-# wicky-viagem ARE relevant, so they are NOT excluded here.
-EXCLUDE_ATTRIBUTE_VALUE_INDEX = {"nome", "nome-chines", "nacionalidade", "wicky"}
+# is already captured by other facets). The per-person missionary number
+# (wicki) is excluded because it is unique per person; the fleet number
+# (wicki-viagem) is relevant and is not excluded.
+EXCLUDE_ATTRIBUTE_VALUE_INDEX = {"nome", "nome-chines", "nacionalidade", "wicki"}
 
 # Attribute types for which a summary page is generated (one page per type,
 # listing all distinct values with their entity counts, each linking to the

@@ -59,9 +59,9 @@ Natural de Frechas, bispado de Viseu (Dehergne dá «Francoso, d. de Vizeu, 1595
 | 1595 | `nascimento (wikidata)` | [Q686868](https://www.wikidata.org/wiki/Q686868) |
 | 1611 | `jesuita-entrada` | Coimbra — *obs:* Dehergne omits place of entry |
 | 1611 | `jesuita-entrada (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
-| 1618-04 | `wicky-viagem` | 57 |
+| 1618-04 | `wicki-viagem` | 57 |
 | 1618-04-16 | `embarque` | S. Carlos |
-| 1618-04-16 | `wicky` | 659 |
+| 1618-04-16 | `wicki` | 659 |
 
 ## 4. Verificação no arquivo pha
 

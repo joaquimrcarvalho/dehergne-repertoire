@@ -78,8 +78,8 @@ N. Coimbra, 26 de Janeiro de 1697 (baptizado a 2-XII-1696). Noviciado de Coimbra
 | 1725 | `chegada` | Nanquim |
 | 1725 | `chegada (wikidata)` | [Q16666](https://www.wikidata.org/wiki/Q16666) |
 | 1725 | `embarque` | [Para a China] |
-| 1725 | `wicky` | 1689 |
-| 1725 | `wicky-viagem` | 146 |
+| 1725 | `wicki` | 1689 |
+| 1725 | `wicki-viagem` | 146 |
 | 1726 | `estadia` | Pequim |
 | 1726 | `estadia (wikidata)` | [Q956](https://www.wikidata.org/wiki/Q956) |
 | 1726 | `jesuita-cargo` | Procurador |

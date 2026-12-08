@@ -62,8 +62,8 @@ Nasceu em 1637 no «Lugar da Cruz». Entrou na Companhia em 1655 (Dehergne; o ca
 | 1637 | `nascimento` | Lugar da Cruz |
 | 1655 | `jesuita-entrada` | ? |
 | 1658-04-19 | `embarque` | ? |
-| 1658-04-19 | `wicky` | 1049 |
-| 1658-04-19 | `wicky-viagem` | 90 |
+| 1658-04-19 | `wicki` | 1049 |
+| 1658-04-19 | `wicki-viagem` | 90 |
 | 1663 | `estadia` | Goa |
 | 1663 | `estadia (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |
 | 1663 | `jesuita-ordenacao-padre` | ? |

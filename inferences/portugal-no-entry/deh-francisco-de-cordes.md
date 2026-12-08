@@ -84,8 +84,8 @@ Francisco de Cordes (Corde, Cordez, Cortes), português de Lisboa (n. 17 de Feve
 | 1689-02-17 | `nascimento (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1704-09-21 | `jesuita-entrada` | ? |
 | 1716-03-14 | `embarque` | Sta. Ana |
-| 1716-03-14 | `wicky` | 1598 |
-| 1716-03-14 | `wicky-viagem` | 139 |
+| 1716-03-14 | `wicki` | 1598 |
+| 1716-03-14 | `wicki-viagem` | 139 |
 | 1716-08-03 | `chegada` | Macau |
 | 1716-08-03 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1717 | `estadia` | Cantão |

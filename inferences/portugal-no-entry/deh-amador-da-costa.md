@@ -79,8 +79,8 @@ Natural da ilha do Faial (Açores), dioc. de Angra, cerca de 1536-1538. Entrou n
 | 1557-08-05 | `jesuita-entrada (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
 | 1569 | `jesuita-tarefa` | Retoma os seus estudos escolásticos e destina-se a padre |
 | 1576-03-07 | `embarque` | Sta. Catarina |
-| 1576-03-07 | `wicky` | 181 |
-| 1576-03-07 | `wicky-viagem` | 23 |
+| 1576-03-07 | `wicki` | 181 |
+| 1576-03-07 | `wicki-viagem` | 23 |
 | 1577 | `morte` | Macau |
 | 1577 | `morte (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1577-11-23 | `estadia` | China |

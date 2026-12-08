@@ -59,8 +59,8 @@ Francisco Barbosa (no catálogo da província: «Fr. Felix Barbosa»), natural d
 | 1671 | `nascimento (wikidata)` | [Q273877](https://www.wikidata.org/wiki/Q273877) |
 | 1686-01-21 | `jesuita-entrada` | ? |
 | 1694 | `embarque` | [Para a China] |
-| 1694 | `wicky` | 1329 |
-| 1694 | `wicky-viagem` | 117 |
+| 1694 | `wicki` | 1329 |
+| 1694 | `wicki-viagem` | 117 |
 
 ## 4. Verificação no arquivo pha
 

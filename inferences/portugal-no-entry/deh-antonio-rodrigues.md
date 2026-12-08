@@ -61,8 +61,8 @@ António Rodrigues nasceu em Montemor-o-Novo, no arcebispado de Évora, por volt
 | 1550 | `nascimento (wikidata)` | [Q538407](https://www.wikidata.org/wiki/Q538407) |
 | 1567 | `jesuita-entrada` | ? |
 | 1581-04-08 | `embarque` | S. Salvador |
-| 1581-04-08 | `wicky` | 223 |
-| 1581-04-08 | `wicky-viagem` | 27 |
+| 1581-04-08 | `wicki` | 223 |
+| 1581-04-08 | `wicki-viagem` | 27 |
 | 1596-01-14 | `jesuita-votos` | 4V |
 | 1596-01-14 | `jesuita-votos-local` | Macau |
 | 1596-01-14 | `jesuita-votos-local (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |

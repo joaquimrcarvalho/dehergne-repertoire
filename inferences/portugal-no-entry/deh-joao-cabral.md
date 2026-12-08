@@ -69,8 +69,8 @@ João Cabral nasceu em 1598 em Celorico da Beira (diocese da Guarda; Dehergne es
 | 1598 | `nascimento (wikidata)` | [Q523596](https://www.wikidata.org/wiki/Q523596) |
 | 1615-06-13 | `jesuita-entrada` | ? |
 | 1624-03-25 | `embarque` | ? |
-| 1624-03-25 | `wicky` | 711 |
-| 1624-03-25 | `wicky-viagem` | 62 |
+| 1624-03-25 | `wicki` | 711 |
+| 1624-03-25 | `wicki-viagem` | 62 |
 | 1626 | `estadia` | Shigatse, Tibete |
 | 1626 | `estadia` | Nepal |
 | 1626 | `estadia (wikidata)` | [Q116656](https://www.wikidata.org/wiki/Q116656) |

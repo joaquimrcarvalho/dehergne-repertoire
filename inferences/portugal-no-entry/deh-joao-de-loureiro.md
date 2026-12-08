@@ -65,8 +65,8 @@ João de Loureiro nasceu em Lisboa a 8 de Setembro de 1717 (Sommervogel diz 1710
 | 1735 | `estadia` | Goa |
 | 1735 | `estadia (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |
 | 1735-04-13 | `embarque` | [Para o Japão] |
-| 1735-04-13 | `wicky` | 1828 |
-| 1735-04-13 | `wicky-viagem` | 154 |
+| 1735-04-13 | `wicki` | 1828 |
+| 1735-04-13 | `wicki-viagem` | 154 |
 | 1738 | `estadia` | Goa |
 | 1738 | `estadia` | Macau |
 | 1738 | `estadia (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |

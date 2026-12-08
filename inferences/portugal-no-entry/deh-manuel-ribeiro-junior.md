@@ -57,8 +57,8 @@ Manuel Ribeiro, júnior (II), português, nome chinês Lo, nasceu a 28 de Fevere
 | 1680-02-28 | `nascimento` | ? |
 | 1700-03-01 | `jesuita-entrada` | ? |
 | 1701 | `embarque` | [Para a China] |
-| 1701 | `wicky` | 1447 |
-| 1701 | `wicky-viagem` | 124 |
+| 1701 | `wicki` | 1447 |
+| 1701 | `wicki-viagem` | 124 |
 | 1712-07-13 | `jesuita-votos` | Coadjutor espiritual |
 | 1717 | `estadia` | Cantão |
 | 1717 | `estadia (wikidata)` | [Q16572](https://www.wikidata.org/wiki/Q16572) |

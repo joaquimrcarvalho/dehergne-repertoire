@@ -57,8 +57,8 @@ N. Gradil (Torres Vedras), diocese de Lisboa, 22 de Janeiro de 1708. Entrou na C
 | 1708-01-22 | `nascimento (wikidata)` | [Q1024960](https://www.wikidata.org/wiki/Q1024960) |
 | 1724-04-02 | `jesuita-entrada` | ? |
 | 1730-04-04 | `embarque` | [Para a China] |
-| 1730-04-04 | `wicky` | 1753 |
-| 1730-04-04 | `wicky-viagem` | 150 |
+| 1730-04-04 | `wicki` | 1753 |
+| 1730-04-04 | `wicki-viagem` | 150 |
 | 1734 | `estadia` | China |
 | 1734 | `estadia (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
 | 1735 | `estadia` | Goa |

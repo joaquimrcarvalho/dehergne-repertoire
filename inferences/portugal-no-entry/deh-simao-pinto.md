@@ -59,8 +59,8 @@ Simão Pinto, português, natural de São Pedro do Sul, diocese de Viseu (1654).
 | 1654 | `nascimento (wikidata)` | [Q1484005](https://www.wikidata.org/wiki/Q1484005) |
 | 1675 | `jesuita-entrada` | ? |
 | 1694 | `embarque` | ? |
-| 1694 | `wicky` | 1327 |
-| 1694 | `wicky-viagem` | 117 |
+| 1694 | `wicki` | 1327 |
+| 1694 | `wicki-viagem` | 117 |
 
 ## 4. Verificação no arquivo pha
 

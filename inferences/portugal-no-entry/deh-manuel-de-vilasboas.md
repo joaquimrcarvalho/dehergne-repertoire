@@ -61,8 +61,8 @@ _a completar com a notícia do Dehergne._
 | — | `nome` | Manuel de Villasboas |
 | 1693 | `embarque` | S. Francisco Borja |
 | 1693 | `morte` | [No mar, a caminho da Índia] |
-| 1693 | `wicky` | 1324 |
-| 1693 | `wicky-viagem` | 116 |
+| 1693 | `wicki` | 1324 |
+| 1693 | `wicki-viagem` | 116 |
 
 ## 4. Verificação no arquivo pha
 

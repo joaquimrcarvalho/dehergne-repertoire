@@ -58,8 +58,8 @@ Nasceu em 1597 em «Verros». Entrou na Companhia em 25 de Novembro de 1614, com
 | 1597 | `nascimento` | Verros |
 | 1614 | `jesuita-entrada` | ? |
 | 1618-04 | `embarque` | S. Carlos |
-| 1618-04 | `wicky` | 664 |
-| 1618-04 | `wicky-viagem` | 57 |
+| 1618-04 | `wicki` | 664 |
+| 1618-04 | `wicki-viagem` | 57 |
 | 1620 | `estadia` | Goa (colégio) |
 | 1620 | `estadia (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |
 

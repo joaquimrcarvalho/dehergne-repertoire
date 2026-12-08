@@ -59,8 +59,8 @@ Gonçalo Dias nasceu em 1591 em Vila Real, diocese de Braga (Dehergne, doc 65, p
 | 1591 | `nascimento (wikidata)` | [Q503856](https://www.wikidata.org/wiki/Q503856) |
 | 1608 | `jesuita-entrada` | ? |
 | 1618-04 | `embarque` | S. Carlos |
-| 1618-04 | `wicky` | 665 |
-| 1618-04 | `wicky-viagem` | 57 |
+| 1618-04 | `wicki` | 665 |
+| 1618-04 | `wicki-viagem` | 57 |
 
 ## 4. Verificação no arquivo pha
 

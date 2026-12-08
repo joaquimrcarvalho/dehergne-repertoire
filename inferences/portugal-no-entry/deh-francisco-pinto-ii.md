@@ -57,14 +57,14 @@ _a completar com a notícia do Dehergne._
 | 1733-09-15 | `nascimento` | Galafura, diocese de Braga |
 | 1733-09-15 | `nascimento (wikidata)` | [Q250615](https://www.wikidata.org/wiki/Q250615) |
 | 1749-01-31 | `jesuita-entrada` | ? |
-| 1756-12-31 | `wicky-viagem` | ? |
+| 1756-12-31 | `wicki-viagem` | ? |
 | 1767-08-15 | `jesuita-votos` | 4V |
 | 1767-08-15 | `jesuita-votos-local` | Castel Gandolfo |
 | 1767-08-15 | `jesuita-votos-local (wikidata)` | [Q242105](https://www.wikidata.org/wiki/Q242105) |
 | 1767-08-31 | `morte` | Castel Gandolfo |
 | 1767-08-31 | `morte (wikidata)` | [Q242105](https://www.wikidata.org/wiki/Q242105) |
 | >1755:<1758 | `embarque` | [Para a China] |
-| >1755:<1758 | `wicky` | 2106 |
+| >1755:<1758 | `wicki` | 2106 |
 
 ## 4. Verificação no arquivo pha
 

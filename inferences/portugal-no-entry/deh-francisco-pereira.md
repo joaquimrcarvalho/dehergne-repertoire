@@ -61,8 +61,8 @@ Francisco Pereira (Perreira; chinês Li Fan-tsi, Jen-Fang) nasceu em Lisboa em 1
 | 1607 | `nascimento (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1622 | `jesuita-entrada` | ? |
 | 1629-04-03 | `embarque` | Sacramento |
-| 1629-04-03 | `wicky` | 762 |
-| 1629-04-03 | `wicky-viagem` | 67 |
+| 1629-04-03 | `wicki` | 762 |
+| 1629-04-03 | `wicki-viagem` | 67 |
 | 1633 | `chegada` | Honan |
 | 1633 | `chegada (wikidata)` | [Q43684](https://www.wikidata.org/wiki/Q43684) |
 | 1633 | `jesuita-ordenacao-padre` | ? |

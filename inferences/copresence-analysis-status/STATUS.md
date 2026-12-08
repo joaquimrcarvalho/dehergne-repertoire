@@ -27,7 +27,7 @@ A package-ready module implementing the classification described in `temporal_se
   - `INTERVAL` — implies presence for a duration (e.g. `estadia`, `jesuita-cargo`)
   - `POINT` — present on this date only (e.g. `jesuita-votos-local`, `jesuita-ordenacao-padre`)
   - `STATUS` — ongoing condition, not temporal (e.g. `nacionalidade`)
-  - `REFERENCE` — an identifier (e.g. `wicky`, `wicky-viagem`)
+  - `REFERENCE` — an identifier (e.g. `wicki`, `wicki-viagem`)
 - `TemporalVocabulary` — maps attribute type names → roles (with `-x` suffix stripping)
 - `Interval` — data class for a stay/tenure interval
 - `DEFAULT_VOCABULARY` — the Dehergne-specific vocabulary table
@@ -99,7 +99,7 @@ Thin wrapper over the temporal-semantics engine with project-specific features:
 
 ### Near-term (using existing engine)
 - [ ] **Role/office succession analysis** — use `role_grouping_fn` to detect overlapping tenures of offices (`jesuita-cargo`, `cargo`). E.g. "who was Superior of the China mission at the same time" → Gantt chart of office holders on the type-summary page
-- [ ] **Ship/voyage co-travel** — group by `wicky-viagem` to find who sailed on the same fleet. Requires a voyage-mode interval logic (embarkation → arrival)
+- [ ] **Ship/voyage co-travel** — group by `wicki-viagem` to find who sailed on the same fleet. Requires a voyage-mode interval logic (embarkation → arrival)
 - [ ] **Performance optimization** — for the full DB (2132 persons), the O(n²) overlap detection at Macau (~900 events) produces ~100K pairs. A sweep-line algorithm would reduce to O(n log n)
 - [ ] **Open-interval handling** — persons with no death date (58.5% of DB) get capped at +15 years. This cap could be configurable or derived from last-known-activity
 - [ ] **Interval quality flags** — surface flagged intervals (>30yr data gaps) in the UI for review

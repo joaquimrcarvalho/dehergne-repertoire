@@ -59,8 +59,8 @@ Silvestre Furtado, natural de Lamego (1674), escolar. Entrou na Companhia a 28 d
 | 1674 | `nascimento (wikidata)` | [Q117591](https://www.wikidata.org/wiki/Q117591) |
 | 1688-11-28 | `jesuita-entrada` | ? |
 | 1691 | `embarque` | [Para Goa] |
-| 1691 | `wicky` | 1302 |
-| 1691 | `wicky-viagem` | 114 |
+| 1691 | `wicki` | 1302 |
+| 1691 | `wicki-viagem` | 114 |
 | 1692 | `morte` | [A caminho do Japão ou da China] |
 
 ## 4. Verificação no arquivo pha

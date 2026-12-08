@@ -63,8 +63,8 @@ Francisco Simões (nos documentos latinos: Franciscus Simois/Simoens), nascido a
 | 1650-09-08 | `nascimento` | ? |
 | 1666-10-28 | `jesuita-entrada` | ? |
 | 1668-04-22 | `embarque` | ? |
-| 1668-04-22 | `wicky` | 1107 |
-| 1668-04-22 | `wicky-viagem` | 96 |
+| 1668-04-22 | `wicki` | 1107 |
+| 1668-04-22 | `wicki-viagem` | 96 |
 | 1681 | `jesuita-ordenacao-padre` | ? |
 | 1685-02-02 | `jesuita-votos` | 4V |
 | 1685-02-02 | `jesuita-votos-local` | Goa (casa professa) |

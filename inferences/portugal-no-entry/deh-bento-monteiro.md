@@ -67,8 +67,8 @@ Bento Monteiro (Monteyro) nasceu em Coimbra a 1 de Junho de 1718. Entrou na Comp
 | 1718-06-01 | `nascimento (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
 | 1732-06-27 | `jesuita-entrada` | ? |
 | 1735-04-13 | `embarque` | [Para o Japão] |
-| 1735-04-13 | `wicky` | 1827 |
-| 1735-04-13 | `wicky-viagem` | 154 |
+| 1735-04-13 | `wicki` | 1827 |
+| 1735-04-13 | `wicki-viagem` | 154 |
 | 1742 | `jesuita-ordenacao-padre` | ? |
 | 1751 | `jesuita-cargo` | Procurador de Goa da Vice-Província da China |
 | 1751 | `jesuita-cargo` | Procurador da Província do Japão |

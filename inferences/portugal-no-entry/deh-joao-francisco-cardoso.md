@@ -61,8 +61,8 @@ João Francisco Cardoso (nos catálogos: «Fr. Franciscus Cardozo»), natural de
 | 1677-06-13 | `nascimento (wikidata)` | [Q1012710](https://www.wikidata.org/wiki/Q1012710) |
 | 1692-12-22 | `jesuita-entrada` | ? |
 | 1708 | `embarque` | [Para o Malabar] |
-| 1708 | `wicky` | 1511 |
-| 1708 | `wicky-viagem` | 131 |
+| 1708 | `wicki` | 1511 |
+| 1708 | `wicki-viagem` | 131 |
 | 1710-03 | `estadia` | Lisboa |
 | 1710-03 | `estadia (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1710-10 | `chegada` | Macau |

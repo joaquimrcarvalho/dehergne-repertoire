@@ -62,8 +62,8 @@ Bartolomeu de Roboredo (Roueredo, Roveredo, Reboredo, Roboreda) nasceu em Alpalh
 | 1607 | `nascimento (wikidata)` | [Q1997074](https://www.wikidata.org/wiki/Q1997074) |
 | 1625 | `jesuita-entrada` | ? |
 | 1630-04-18 | `embarque` | ? |
-| 1630-04-18 | `wicky` | 792 |
-| 1630-04-18 | `wicky-viagem` | 68 |
+| 1630-04-18 | `wicki` | 792 |
+| 1630-04-18 | `wicki-viagem` | 68 |
 | 1635 | `estadia` | Índia |
 | 1635 | `estadia (wikidata)` | [Q668](https://www.wikidata.org/wiki/Q668) |
 | 1636 | `estadia` | Macau |

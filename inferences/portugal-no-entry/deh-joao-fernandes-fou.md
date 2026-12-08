@@ -63,8 +63,8 @@ João Fernandes Fou (junior), irmão coadjutor. A única informação segura é 
 | 1640 | `nascimento (wikidata)` | [Q30188](https://www.wikidata.org/wiki/Q30188) |
 | 1663 | `jesuita-entrada` | ? |
 | 1673-03-15 | `embarque` | ? |
-| 1673-03-15 | `wicky` | 1153 |
-| 1673-03-15 | `wicky-viagem` | 99 |
+| 1673-03-15 | `wicki` | 1153 |
+| 1673-03-15 | `wicki-viagem` | 99 |
 | 1673-04-18 | `morte` | [No mar, a caminho da China] |
 
 ## 4. Verificação no arquivo pha

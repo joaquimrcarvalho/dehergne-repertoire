@@ -56,8 +56,8 @@ João Lopes, natural do Sabugal, diocese de Lamego (n. 1673), entrou na Companhi
 | 1673 | `nascimento (wikidata)` | [Q992645](https://www.wikidata.org/wiki/Q992645) |
 | 1688-03-16 | `jesuita-entrada` | ? |
 | 1692 | `embarque` | [Para a China] |
-| 1692 | `wicky` | 1315 |
-| 1692 | `wicky-viagem` | 115 |
+| 1692 | `wicki` | 1315 |
+| 1692 | `wicki-viagem` | 115 |
 
 ## 4. Verificação no arquivo pha
 

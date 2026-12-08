@@ -94,8 +94,8 @@ _a completar com a notícia do Dehergne._
 | 1725-02-10 | `nascimento (wikidata)` | [Q543993](https://www.wikidata.org/wiki/Q543993) |
 | 1740-02-25 | `jesuita-entrada` | ? — *obs:* MMHM:p.375 |
 | 1749 | `embarque` | [Para a China] |
-| 1749 | `wicky` | 1955 |
-| 1749 | `wicky-viagem` | 168 |
+| 1749 | `wicki` | 1955 |
+| 1749 | `wicki-viagem` | 168 |
 | 1753 | `chegada` | China |
 | 1753 | `chegada (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
 | 1754-05 | `partida` | Macau |

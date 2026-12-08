@@ -90,8 +90,8 @@ _a completar com a notícia do Dehergne._
 | 1740 | `jesuita-entrada` | ? |
 | 1743 | `jesuita-tarefa` | Pede para ir para a China |
 | 1749 | `embarque` | [Para Goa] |
-| 1749 | `wicky` | 1943 |
-| 1749 | `wicky-viagem` | 168 |
+| 1749 | `wicki` | 1943 |
+| 1749 | `wicki-viagem` | 168 |
 | 1752 | `estadia` | Damão |
 | 1752 | `estadia` | Mysore |
 | 1752 | `estadia (wikidata)` | [Q463252](https://www.wikidata.org/wiki/Q463252) |

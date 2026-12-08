@@ -61,8 +61,8 @@ _a completar com a notícia do Dehergne._
 | 1726-05-06 | `nascimento (wikidata)` | [Q622817](https://www.wikidata.org/wiki/Q622817) |
 | 1747-04-06 | `jesuita-entrada` | ? |
 | 1751 | `embarque` | [Para o Japão] |
-| 1751 | `wicky` | 2005 |
-| 1751 | `wicky-viagem` | 170 |
+| 1751 | `wicki` | 2005 |
+| 1751 | `wicki-viagem` | 170 |
 | 1768 | `estadia` | China |
 | 1768 | `estadia (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
 

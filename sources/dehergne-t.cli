@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=131
+kleio$gacto2.str/translations=133
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin2-62
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-t/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs="""
@@ -27,8 +27,8 @@ kleio$gacto2.str/translations=131
             ls$nascimento/Arzila, diocese de Coimbra# @wikidata:Q595753/16900223
             ls$jesuita-entrada/Évora# @wikidata:Q179948/17070917
             ls$embarque/?/17140412
-            ls$wicky/1582/17140412
-            ls$wicky-viagem/137/17140412
+            ls$wicki/1582/17140412
+            ls$wicki-viagem/137/17140412
             ls$estadia/Goa# @wikidata:Q1171/17170000#marcado da vice-província da China, mas nunca entrou na missão por causa de uma enfermidade e foi mandado para Goa com autorização dos superiores
             ls$estadia/Goa (casa professa)# @wikidata:Q1171/17400000
             ls$jesuita-votos/4V/17250202
@@ -102,15 +102,15 @@ kleio$gacto2.str/translations=131
             ls$nome/Laurentius Tanailha
             ls$nome/Tanalha
             ls$embarque/?/16730315
-            ls$wicky/1130/16730315
-            ls$wicky-viagem/99/16730315
+            ls$wicki/1130/16730315
+            ls$wicki-viagem/99/16730315
             rel$sociabilidade/Companheiro/Prospero Intorcetta/deh-lorenzo-tanaglia-ref1
             ls$morte/[No mar, a caminho da Índia]/16730419#ou 21
             ls$dehergne/823/obs=Tanaglia (Tanailha), Lorenzo (ital.) P. 823 Emb. 15 mars 1673 avec Intorcetta (W 1130: Tanaglia). M. in via, 19 avril 1673 (HS 49, 170v: L. « Tenaglia »). HS 49, 170v le dit M. « in itinere ad Jndios » et le suppose de la province de Malabar. De même Lus. 45, 443 dit le P. Laurentius Tanailha M. « in navigatione ad Indiam, 21 avril 1673. Nous ne trouvons son nom dans aucun des catal. de l'Assistance d'Italie, ni de la province de Sardaigne (ancienne Assistance d'Espagne). Pf. 1091 renvoie à 322 n. et le marque pour la Chine: Tanalha.
 
             referido$Prospero Intorcetta/id=deh-lorenzo-tanaglia-ref1
                ls$embarque/?/16730315
-               ls$wicky-viagem/99/16730315
+               ls$wicki-viagem/99/16730315
 
          n$Tao/id=deh-tao
             ls$dehergne/823a/obs=Tao 823a La notice 409 de Pf., p. 878, est une mauvaise lecture pour Maur Ts'ao, comme le montre RBS 457 (publié le 15 mai 1950 à Shanghai).
@@ -406,7 +406,7 @@ kleio$gacto2.str/translations=131
             ls$dehergne/834c/obs=To (Té), Joseph P. 834c Il est mort en 1754 à Chwansha (Tch'ouan-cha, en dialecte Tsé-souo), Pf. 986. Il n'est pas au catal. de la mission française de déc. 1754 (JS 134, 445v).
 
          n$Bartolomeo Tedeschi/id=deh-bartolomeo-tedeschi
-            ls$nacionalidade/Itália#wicky chama-lhe Daniel e diz que é holandês
+            ls$nacionalidade/Itália#wicki chama-lhe Daniel e diz que é holandês
             ls$jesuita-estatuto/Padre
             ls$nome/Bartolomeo Tedesqui
             ls$nome/Bartolomeo Tedesche
@@ -417,8 +417,8 @@ kleio$gacto2.str/translations=131
             ls$jesuita-entrada/Roma# @wikidata:Q220/15941106
             ls$estadia-x/Coimbra%ouvio philosophia, parte em Roma, parte em Coimbra#@wikidata:Q45412 Segundo o Catálogo do Colégio de Macau, 1604, por Valentim Carvalho, in Schutte, Monumenta historica japoniae I.490/<16000404
             ls$embarque/S. Valentim/16000404#não padre
-            ls$wicky/410/16000404#chama-lhe Daniel
-            ls$wicky-viagem/42/16000404
+            ls$wicki/410/16000404#chama-lhe Daniel
+            ls$wicki-viagem/42/16000404
             ls$chegada/Goa# @wikidata:Q1171/16000900
             ls$estadia/Goa# @wikidata:Q1171/<16010501#até
             ls$estadia/Macau# @wikidata:Q14773/16010901
@@ -438,8 +438,8 @@ kleio$gacto2.str/translations=131
             ls$nascimento/Chaves# @wikidata:Q504580/16700000
             ls$jesuita-entrada/Coimbra# @wikidata:Q45412/16860303
             ls$embarque/?#segundo a entrada de Cicero terá sido em Lisboa/16900408#não padre
-            ls$wicky/1281/16900408
-            ls$wicky-viagem/113/16900408
+            ls$wicki/1281/16900408
+            ls$wicki-viagem/113/16900408
             ls$partida/China# @wikidata:Q148/16960000#le catal. Japon le dit parti dans la mission de Chine en 1696
             ls$estadia/Sião# @wikidata:Q869/16970000
             ls$jesuita-cargo/Superior/16990000
@@ -455,8 +455,8 @@ kleio$gacto2.str/translations=131
             ls$nascimento/Miranda do Douro, diocese de Bragança# @wikidata:Q373475/15360000
             ls$jesuita-entrada/Lisboa#@wikidata:Q597/15510201
             ls$embarque/Esfera/15510310#não padre
-            ls$wicky/34/15510310
-            ls$wicky-viagem/5/15510310
+            ls$wicki/34/15510310
+            ls$wicki-viagem/5/15510310
             ls$estadia/Goa# @wikidata:Q1171/15510900
             ls$estadia/Goa# @wikidata:Q1171/15520400
             ls$estadia/Goa# @wikidata:Q1171/15520200
@@ -574,8 +574,8 @@ kleio$gacto2.str/translations=131
             dá 4‑VIII‑1693 e uma segunda entrada em Évora a 25‑IX‑1697 — esta é uma
             reentrada, não a primeira."""
             ls$embarque/?/16990000#não padre
-            ls$wicky/1399/16990000
-            ls$wicky-viagem/122/16990000
+            ls$wicki/1399/16990000
+            ls$wicki-viagem/122/16990000
             ls$chegada/?/17041012
             ls$estadia/Luichow# @wikidata:Q1209167/17040000
             ls$estadia/Hainan# @wikidata:Q42200/17040000
@@ -666,8 +666,8 @@ kleio$gacto2.str/translations=131
             ls$jesuita-entrada/Brno# [República Checa] @wikidata:Q14960/16841001#ou 16840918
             ls$estadia/Lisboa# @wikidata:Q597/17090408
             ls$embarque/[Para o Japão]/17090408#Emb. en 1709 pour le Japon (W 1540)., part de Lisbonne en mars 1710, arr. en octobre à Macao, dit Le Blanc (M 409, 411)., en fait, il est parti le 8 avril 1709 et arr. à Goa le 12 septembre, en 5 mois (JS 173, 201)
-            ls$wicky/1540/17090408
-            ls$wicky-viagem/132/17090408
+            ls$wicki/1540/17090408
+            ls$wicki-viagem/132/17090408
             ls$chegada/Goa# @wikidata:Q1171/17090912
             ls$chegada/Pequim# @wikidata:Q956/17110700
             ls$profissao/Matemático
@@ -704,8 +704,8 @@ kleio$gacto2.str/translations=131
                indica a sua presença em Coimbra em 1678, mas não
                menciona a observação do eclipse da Lua. Contém bibliografia
             """
-            ls$wicky/1190/16800404
-            ls$wicky-viagem/103/16800404
+            ls$wicki/1190/16800404
+            ls$wicki-viagem/103/16800404
             ls$chegada/Goa# @wikidata:Q1171/16800926
             ls$partida/Japão# @wikidata:Q17/16801200#começa a tentar chegar ao Japão a partir de dezembro, em vão
             ls$chegada/Juthia, Sião# @wikidata:Q203370/16810830#continua a tentar chegar ao Japão
@@ -862,8 +862,8 @@ kleio$gacto2.str/translations=131
             ls$estadia/Bordeaux# @wikidata:Q1479/16540830
             ls$estadia/Lisboa# @wikidata:Q597/16550323
             ls$embarque/S. Francisco/16550323
-            ls$wicky/1001/16550323
-            ls$wicky-viagem/87/16550323
+            ls$wicki/1001/16550323
+            ls$wicki-viagem/87/16550323
             ls$chegada/Macau# @wikidata:Q14773/16560708
             ls$estadia/Tonquim#@wikidata:Q622778/16580000
             ls$estadia/Tonquim#@wikidata:Q622778/16630000#exilado
@@ -906,8 +906,8 @@ kleio$gacto2.str/translations=131
             ls$nascimento/Orvieto# @wikidata:Q541/16160000#cerca de
             ls$jesuita-entrada/Roma% (Noviciado de Sant'Andrea al Quirinale)# @wikidata:Q220/16330528
             ls$embarque/?#Nossa Senhora da Atalaia?/16400326
-            ls$wicky/881/16400326
-            ls$wicky-viagem/75/16400326
+            ls$wicki/881/16400326
+            ls$wicki-viagem/75/16400326
             ls$chegada/Salcete, Índia# @wikidata:Q256847/16410900
             ls$estadia/Malaca# @wikidata:Q61089/16460000
             ls$estadia/Tonquim#@wikidata:Q622778/16470000
@@ -1004,8 +1004,8 @@ kleio$gacto2.str/translations=131
             ls$profissao/Comerciante#durante 5 anos, antes de entrar na Companhia e depois de ter completado 5 anos de estudos
             ls$jesuita-entrada/Tournai# @wikidata:Q173219/15960705
             ls$embarque/S. Carlos/16180400#meados do mês
-            ls$wicky/666/16180400
-            ls$wicky-viagem/57/16180400#meados do mês
+            ls$wicki/666/16180400
+            ls$wicki-viagem/57/16180400#meados do mês
             rel$sociabilidade/Companheiro/Nicolas Trigault/deh-eli-philippe-trigault-irmao
             ls$jesuita-votos/Coadjutor Temporal/16111013
             ls$jesuita-votos-local/Douai# @wikidata:Q193826/16111013
@@ -1014,7 +1014,7 @@ kleio$gacto2.str/translations=131
 
             irmao$Nicolas Trigault/id=deh-eli-philippe-trigault-irmao/obs=Dehergne 850
                ls$embarque/S. Carlos/16180400
-               ls$wicky-viagem/57/16180400#meados do mês
+               ls$wicki-viagem/57/16180400#meados do mês
 
          n$Michel Trigault/id=deh-michel-trigault
             ls$nacionalidade/Flandres
@@ -1033,8 +1033,8 @@ kleio$gacto2.str/translations=131
             (secção iniciada a f. 357v), n.º 168: «I. Miquel Trigaucio, de Flandes,
             d'idade de 17 annos, entrou a 9 de Janr.º de 1618»."""
             ls$embarque/Sacramento/16290403
-            ls$wicky/755/16290403
-            ls$wicky-viagem/67/16290403
+            ls$wicki/755/16290403
+            ls$wicki-viagem/67/16290403
             ls$chegada/?/16300000
             ls$partida/Si-ngan fou, Chen-si# @wikidata:Q5826/16301003
             ls$estadia/Si-ngan fou, Chen-si# @wikidata:Q5826/>16301003:<1648
@@ -1088,8 +1088,8 @@ kleio$gacto2.str/translations=131
             ls$estadia/Portugal# @wikidata:Q45/16060000
             ls$estadia-x/Coimbra#@wikidata:Q45412 Elia, 1942, I:CLXXI "10 meses"/>1606:<16070205
             ls$embarque/Nossa Senhora de Jesus#para Goa/16070205/obs=Em Memorial das Missões q se fizeram desta Provincia desdo Ano de 1541 no qual se começou a fundr a compª em Portugal (Códice CXV 2-8, nº9). (sem data). Biblioteca Pública de Évora, aparece embarcado em 1609. Em 1607 não há nau com esse nome.
-            ls$wicky/531/16070205
-            ls$wicky-viagem/48/16070205
+            ls$wicki/531/16070205
+            ls$wicki-viagem/48/16070205
             ls$chegada/Macau# @wikidata:Q14773/16100000
             ls$estadia/Tchao-k'ing fou (Shiuhing)# @wikidata:Q59164/16101221
             ls$estadia/Nanquim# @wikidata:Q16666/16110300
@@ -1118,8 +1118,8 @@ kleio$gacto2.str/translations=131
             ls$tarefa/Trabalhos de imprensa%oeuvres de presse (Pf. 116)?
             ls$estadia/Lisboa# @wikidata:Q597/16180400#meados
             ls$embarque/S. Carlos#vide entrada de Elie Trigault, seu irmão/16180400#meados do mês
-            ls$wicky/645a/16180400
-            ls$wicky-viagem/57/16180400#meados do mês
+            ls$wicki/645a/16180400
+            ls$wicki-viagem/57/16180400#meados do mês
             ls$jesuita-tarefa/Leva 22 missionários para a China#cinco morrem no mar e só 8 vão para a China/16180000
             ls$estadia/Goa# @wikidata:Q1171/16190500
             ls$chegada/Macau# @wikidata:Q14773/16190722
@@ -1165,8 +1165,8 @@ kleio$gacto2.str/translations=131
             ls$nascimento/Siracusa# @wikidata:Q13670/16871219
             ls$jesuita-entrada/?/17100621
             ls$embarque/?/17180416
-            ls$wicky/1623/17180416
-            ls$wicky-viagem/141/17180416
+            ls$wicki/1623/17180416
+            ls$wicki-viagem/141/17180416
             ls$chegada/Macau# @wikidata:Q14773/17190913
             ls$jesuita-ordenacao-padre/?#Sicília ou Roma?/17150000#cerca de
             ls$estadia/Roma# @wikidata:Q220/17160000
@@ -1214,10 +1214,10 @@ kleio$gacto2.str/translations=131
             ls$nome-chines/Kong K'ai
             ls$nascimento/Sarzana# @wikidata:Q160628/15980000
             ls$jesuita-entrada/Roma# @wikidata:Q220/16221127
-            ls$embarque/Santiago/16270000/obs=este embarque não aparece em Wicky, Dehergne dá como fonte Lus. 44 II, 438v, possível erro.
-            ls$embarque/Santiago%Sacramento#corrigido erro de Dehergne de acordo com Wicky/16290403/obs=segundo Wicky o navio desta viagem corresponde ao Santiago, mas Dehergne regista Sacramento
-            ls$wicky/763/16290403/obs=segundo Wicky o navio desta viagem corresponde ao Santiago, mas Dehergne regista Sacramento
-            ls$wicky-viagem/67/16290403/obs=segundo Wicky o navio desta viagem corresponde ao Santiago, mas Dehergne regista Sacramento
+            ls$embarque/Santiago/16270000/obs=este embarque não aparece em Wicki, Dehergne dá como fonte Lus. 44 II, 438v, possível erro.
+            ls$embarque/Santiago%Sacramento#corrigido erro de Dehergne de acordo com Wicki/16290403/obs=segundo Wicki o navio desta viagem corresponde ao Santiago, mas Dehergne regista Sacramento
+            ls$wicki/763/16290403/obs=segundo Wicki o navio desta viagem corresponde ao Santiago, mas Dehergne regista Sacramento
+            ls$wicki-viagem/67/16290403/obs=segundo Wicki o navio desta viagem corresponde ao Santiago, mas Dehergne regista Sacramento
             ls$chegada/?/16310000
             ls$estadia/Shanghai# @wikidata:Q8686/16310000
             ls$estadia/Shanghai# @wikidata:Q8686/16340000

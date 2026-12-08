@@ -59,8 +59,8 @@ Manuel Pinto II é, na notícia do Dehergne (doc 65, p. 243, impressa 205), um i
 | 163700000 | `nascimento (wikidata)` | [Q36433](https://www.wikidata.org/wiki/Q36433) |
 | 1652-03-14 | `jesuita-entrada` | ? |
 | 1691 | `embarque` | [Para o Japão] |
-| 1691 | `wicky` | 1307 |
-| 1691 | `wicky-viagem` | 114 |
+| 1691 | `wicki` | 1307 |
+| 1691 | `wicki-viagem` | 114 |
 | 1692 | `morte` | [A caminho do Japão] |
 
 ## 4. Verificação no arquivo pha

@@ -69,8 +69,8 @@ _a completar com a notícia do Dehergne._
 | 1777-03 | `estadia` | Lisboa (Forte de S. Julião) |
 | 1777-03 | `estadia (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1777-03 | `morte` | ? |
-| >1755:<1758 | `wicky` | 2120 |
-| >1755:<1758 | `wicky-viagem` | ? |
+| >1755:<1758 | `wicki` | 2120 |
+| >1755:<1758 | `wicki-viagem` | ? |
 
 ## 4. Verificação no arquivo pha
 

@@ -24,7 +24,7 @@ sugere provisoriamente).
 
 Para cada pessoa há um *packet* com a notícia do Dehergne (texto integral, tal
 como está na base Timelink), a cronologia de atributos da base (nascimento,
-estatuto, entrada, embarque, wicky, estadias, morte), a linha da tabela Obsidian
+estatuto, entrada, embarque, wicki, estadias, morte), a linha da tabela Obsidian
 e o caminho da ficha Obsidian:
 
 ```bash

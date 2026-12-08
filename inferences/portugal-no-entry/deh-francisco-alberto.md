@@ -64,8 +64,8 @@ N. Bragança, 24 de Abril de 1695 (diocese de Miranda do Douro). Entrou na Compa
 | 1695-04-24 | `nascimento (wikidata)` | [Q768261](https://www.wikidata.org/wiki/Q768261) |
 | 1710-03-01 | `jesuita-entrada` | ? |
 | 1717-04-17 | `embarque` | [Para a China] |
-| 1717-04-17 | `wicky` | 1621 |
-| 1717-04-17 | `wicky-viagem` | 140 |
+| 1717-04-17 | `wicki` | 1621 |
+| 1717-04-17 | `wicki-viagem` | 140 |
 | 1718-05-27 | `estadia` | Macau |
 | 1718-05-27 | `estadia (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1722 | `estadia` | China |

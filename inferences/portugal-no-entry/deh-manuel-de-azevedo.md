@@ -64,8 +64,8 @@ Nasceu em 1581 na cidade de Viseu; antes de entrar estudava no 1.º curso do Col
 | 1614-02-11 | `jesuita-votos-local` | Évora |
 | 1614-02-11 | `jesuita-votos-local (wikidata)` | [Q179948](https://www.wikidata.org/wiki/Q179948) |
 | 1614-04-08 | `embarque` | S. Filipe |
-| 1614-04-08 | `wicky` | 598 |
-| 1614-04-08 | `wicky-viagem` | 53 |
+| 1614-04-08 | `wicki` | 598 |
+| 1614-04-08 | `wicki-viagem` | 53 |
 | 16140408.16370000 | `estadia (wikidata)` | [Q3827](https://www.wikidata.org/wiki/Q3827) |
 | 16140408.16370000 | `estadia (wikidata)` | [Q14634](https://www.wikidata.org/wiki/Q14634) |
 | 16140408.16370000 | `estadia (wikidata)` | [Q1421494](https://www.wikidata.org/wiki/Q1421494) |

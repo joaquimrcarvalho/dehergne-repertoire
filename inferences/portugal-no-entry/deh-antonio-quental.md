@@ -57,8 +57,8 @@ _a completar com a notícia do Dehergne._
 | — | `jesuita-estatuto` | Escolástico |
 | — | `nacionalidade` | Portugal |
 | 1695 | `embarque` | [Para a China] |
-| 1695 | `wicky` | 1352 |
-| 1695 | `wicky-viagem` | 118 |
+| 1695 | `wicki` | 1352 |
+| 1695 | `wicki-viagem` | 118 |
 | 1695-08-28 | `morte` | [No mar, a caminho da China] |
 
 ## 4. Verificação no arquivo pha

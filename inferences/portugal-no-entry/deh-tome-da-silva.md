@@ -57,8 +57,8 @@ _a completar com a notícia do Dehergne._
 | 1730-03-22 | `nascimento` | Sousa, diocese de Coimbra |
 | 1746-07-19 | `jesuita-entrada` | ? |
 | 1753 | `embarque` | [Para o Japão] |
-| 1753 | `wicky` | 2043 |
-| 1753 | `wicky-viagem` | 172 |
+| 1753 | `wicki` | 2043 |
+| 1753 | `wicki-viagem` | 172 |
 | 1762 | `estadia` | Macau (colégio de S. Paulo) |
 | 1762 | `estadia (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1767-09-06 | `estadia` | Lisboa (Forte de S. Julião) |

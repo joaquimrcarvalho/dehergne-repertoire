@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=81
+kleio$gacto2.str/translations=82
 
    property$multiple-entry-flag/124
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-49
@@ -117,8 +117,8 @@ kleio$gacto2.str/translations=81
             ls$nascimento/Coimbra# @wikidata:Q45412/16210000
             ls$jesuita-entrada/Coimbra# @wikidata:Q45412/16380000
             ls$embarque/[Para a Índia]/16430330#não padre
-            ls$wicky/915/16430330
-            ls$wicky-viagem/77/16430330
+            ls$wicki/915/16430330
+            ls$wicki-viagem/77/16430330
             ls$chegada/Macau# @wikidata:Q14773/16510000
             ls$estadia/Hangchow# @wikidata:Q4970/16550500
             ls$jesuita-tarefa/Escreve a carta anual de 1652-1654/1655000
@@ -192,9 +192,9 @@ kleio$gacto2.str/translations=81
             ls$nome/Emmanuel Joseph
             ls$nascimento/Guimarães%Guemara, diocese de Braga#@wikidata:Q170903/17120826#ou 17290802
             ls$jesuita-entrada/?#não determinado 2026-11-26/17290820#ou 17290802
-            ls$embarque/[Para a China]#segundo Wicky/17350413#não padre
-            ls$wicky/1825/17350413
-            ls$wicky-viagem/154/17350413
+            ls$embarque/[Para a China]#segundo Wicki/17350413#não padre
+            ls$wicki/1825/17350413
+            ls$wicki-viagem/154/17350413
             ls$estadia/Macau (seminário)# @wikidata:Q14773/17370000
             ls$tarefa/Estuda Teologia/17370000
             ls$chegada/Hanchung (Han-tchong fou, Shansi)# @wikidata:Q515573/17400000

@@ -1,4 +1,4 @@
-kleio$gacto2.str/translations=100
+kleio$gacto2.str/translations=101
    link$wikidata/"https://www.wikidata.org/wiki/$1"/id=root-lin1-58
    link$issue/"https://github.com/joaquimrcarvalho/dehergne-repertoire/issues/$1"
    fonte$dehergne-k/1973/Dicionário Biográfico/loc=Online archive.org:details:bhsi37/obs=Dehergne, Joseph, Répertoire des Jésuites de Chine, de 1542 à 1800, 1973. Letra K
@@ -191,8 +191,8 @@ kleio$gacto2.str/translations=100
             ls$nascimento/Burghausen# @wikidata:Q262669/17060108
             ls$jesuita-entrada/Landsberg# @wikidata:Q494299/17270921
             ls$embarque/?/17390000
-            ls$wicky/1880/17390000
-            ls$wicky-viagem/158/17390000
+            ls$wicki/1880/17390000
+            ls$wicki-viagem/158/17390000
             ls$chegada/China# @wikidata:Q148/17400000
             ls$estadia/Cochinchina# @wikidata:Q505503[centrada na atual Da Nang wikidata:Q25282]
             ls$estadia/Japão# @wikidata:Q17
@@ -224,8 +224,8 @@ kleio$gacto2.str/translations=100
             ls$jesuita-entrada/Roma% (Noviciado de Sant'Andrea al Quirinale)# @wikidata:Q220/16490102
             ls$partida/China# @wikidata:Q148/16541200
             ls$embarque/Bom Jesus do Carmo/16560330
-            ls$wicky/1010/16560330
-            ls$wicky-viagem/88/16560330
+            ls$wicki/1010/16560330
+            ls$wicki-viagem/88/16560330
             ls$jesuita-ordenacao-padre/Liège%Coll. Leodiense (Anglorum)#Leodiense é de Liège? @wikidata:Q3992/16540000
             ls$morte/[No mar, perto das Filipinas]# @wikidata:Q928/16581015
             ls$dehergne/429/obs=Keynes, George Brett (angl.) P. 429 Keines., Keyne., Haynes., Giorgio Chinesio. N. 28 février 1629, à Compton [sic, mauvaise lecture pour Taunton?] dans le Somersetshire (Goa 25, 142v). E. 2 janv. 1649, Rome, St André (Rom. 59, 27: Giorgio Chinesio de Cuntonia inglese). Déc. 1654 part pour la Chine (Angl. 11, 136v). Emb. sur le Bom Jésus do Carmo, 30 mars 1656 (W 1010). P. 1654, au « Coll. Leodiense (Anglorum), Georgius Keynes, Sommersettensis » (Angl. 11, 136 et 15, 30). M. en mer, près des Philippines, 15 oct. 1658 (HS 48, 54: Keynesius). Pf. 329 n. 2., H. Foley, Records of the Engl. Province, V p. 298 et VII, p. 416., notes Edm. Lamalle. « My father is Edward Keynes, my mother Anne before marriage Brett ».
@@ -303,8 +303,8 @@ kleio$gacto2.str/translations=100
             ls$nascimento/Kadaň, Boémia# @wikidata:Q158274/15880000#ou 15900000
             ls$jesuita-entrada/Brno# [República Checa] @wikidata:Q14960/16060000
             ls$embarque/S. Carlos/16180400#meados do mês, em 1616 fora designado para o Peru
-            ls$wicky/656/16180400
-            ls$wicky-viagem/57/16180400#meados do mês
+            ls$wicki/656/16180400
+            ls$wicki-viagem/57/16180400#meados do mês
             ls$chegada/Macau# @wikidata:Q14773/16190715
             rel$sociabilidade/Companheiro/Johann Adam Schall von Bell/deh-wenzel-pantaleon-kirwitzer-ref1/data=16190715
             ls$estadia/Kwangtung#@wikidata:Q15175
@@ -325,8 +325,8 @@ kleio$gacto2.str/translations=100
             ls$grau-academico/Mestre em Artes
             ls$jesuita-entrada/Landsberg# @wikidata:Q494299/16961004
             ls$embarque/Sta. Ana#directo para Macau/17160314
-            ls$wicky/1609#segundo Wicky, Dehergne esqueceu-se de colocar o número/17160314
-            ls$wicky-viagem/139/17160314
+            ls$wicki/1609#segundo Wicki, Dehergne esqueceu-se de colocar o número/17160314
+            ls$wicki-viagem/139/17160314
             ls$chegada/Macau# @wikidata:Q14773/17160830
             ls$estadia/Pequim# @wikidata:Q956/17170102
             ls$cargo/Presidente do Tribunal da Matemática de Pequim/17170102
@@ -359,8 +359,8 @@ kleio$gacto2.str/translations=100
             ls$jesuita-entrada/Viena# [Áustria] @wikidata:Q1741/16271016
             ls$embarque/?/16390000/obs=regressa devido a ventos contrários
             ls$embarque/?#Nossa Senhora da Atalaia?/16400326
-            ls$wicky/887/16400326
-            ls$wicky-viagem/75/16400326
+            ls$wicki/887/16400326
+            ls$wicki-viagem/75/16400326
             ls$chegada/Goa# @wikidata:Q1171/16420100
             ls$estadia/Batávia# @wikidata:Q1199713/16420000
             ls$estadia/Batávia# @wikidata:Q1199713/16440000

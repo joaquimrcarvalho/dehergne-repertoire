@@ -15,16 +15,16 @@ ITINERARY_TYPES, ROLE_PHRASES).
 """
 
 import re
-from collections import defaultdict
+
+# from collections import defaultdict
 
 from dehergne_util import (
     build_biography,
-    _note_for_bioitem,
+    # _note_for_bioitem,
     fetch_wikidata_labels,
     relation_label,
 )
 from timelink.kleio.utilities import format_timelink_date as _fmt_tl_date
-
 
 # ---------------------------------------------------------------------------
 # Layer 2: Vocabulary (Dehergne-specific)
@@ -100,10 +100,8 @@ EVENT_TEMPLATES = {
 VOWOS_LABELS = {
     "4V": {"pt": "quatro votos", "en": "four vows (professed)"},
     "3V": {"pt": "três votos", "en": "three vows (simple)"},
-    "coadjutor espiritual": {"pt": "coadjutor espiritual",
-                              "en": "spiritual coadjutor"},
-    "coadjutor temporal": {"pt": "coadjutor temporal",
-                            "en": "temporal coadjutor"},
+    "coadjutor espiritual": {"pt": "coadjutor espiritual", "en": "spiritual coadjutor"},
+    "coadjutor temporal": {"pt": "coadjutor temporal", "en": "temporal coadjutor"},
     "professo": {"pt": "professo", "en": "professed"},
     "simples": {"pt": "votos simples", "en": "simple vows"},
 }
@@ -121,10 +119,8 @@ ESTATUTO_LABELS = {
 
 # Identity attributes (undated) — order matters for the opening line
 IDENTITY_ATTRIBUTES = [
-    ("nome-chines", {"pt": "nome chinês: {value}",
-                      "en": "Chinese name: {value}"}),
-    ("nome-japones", {"pt": "nome japonês: {value}",
-                       "en": "Japanese name: {value}"}),
+    ("nome-chines", {"pt": "nome chinês: {value}", "en": "Chinese name: {value}"}),
+    ("nome-japones", {"pt": "nome japonês: {value}", "en": "Japanese name: {value}"}),
 ]
 
 # Event types that get grouped into itinerary lists when consecutive
@@ -132,14 +128,12 @@ ITINERARY_TYPES = {"estadia"}
 
 # Itinerary sentence templates (for grouped stays)
 ITINERARY_TEMPLATE = {
-    "pt": {"single": "Residiu em {items}.",
-           "multi":  "Residiu em {items}."},
-    "en": {"single": "Resided in {items}.",
-           "multi":  "Resided in {items}."},
+    "pt": {"single": "Residiu em {items}.", "multi": "Residiu em {items}."},
+    "en": {"single": "Resided in {items}.", "multi": "Resided in {items}."},
 }
 
 # Types that are reference IDs (not narrated as events, but may be footnoted)
-REFERENCE_TYPES = {"wicky", "wicky-viagem"}
+REFERENCE_TYPES = {"wicki", "wicki-viagem"}
 
 # Family role values that get a dedicated "Filho de X e de Y" sentence
 FAMILY_ROLES = {"pai", "mae"}
@@ -148,6 +142,7 @@ FAMILY_ROLES = {"pai", "mae"}
 # ---------------------------------------------------------------------------
 # Layer 1: Engine
 # ---------------------------------------------------------------------------
+
 
 def _decoded_votos(value, lang):
     """Decode a jesuita-votos code to a display label."""
@@ -321,6 +316,7 @@ def _group_timeline(timeline):
 # Layer 3: Renderer
 # ---------------------------------------------------------------------------
 
+
 def _build_identity(model, bio, lang, wd_labels):
     """Build the opening identity line.
 
@@ -377,8 +373,14 @@ def _build_identity(model, bio, lang, wd_labels):
             for ex in list(extras):
                 tpl_check = dict((a, l) for a, l in IDENTITY_ATTRIBUTES)
                 if attr_type in tpl_check and any(
-                    kw in ex for kw in ["nome chinês", "Chinese name",
-                                        "nome japonês", "Japanese name"]):
+                    kw in ex
+                    for kw in [
+                        "nome chinês",
+                        "Chinese name",
+                        "nome japonês",
+                        "Japanese name",
+                    ]
+                ):
                     paren_extras.append(ex)
                     extras.remove(ex)
         if paren_extras:
@@ -442,12 +444,18 @@ def _render_relations(relations, lang):
             oid = rel.get("other_id", "")
             links.append(f"[{name}]({oid})")
         if lang == "pt":
-            role_word = "Filho de" if any(
-                r.get("role", "").lower() == "pai" for r in family) else "De"
+            role_word = (
+                "Filho de"
+                if any(r.get("role", "").lower() == "pai" for r in family)
+                else "De"
+            )
             sentences.append(f"{role_word} {' e de '.join(links)}.")
         else:
-            role_word = "Son of" if any(
-                r.get("role", "").lower() == "pai" for r in family) else "Of"
+            role_word = (
+                "Son of"
+                if any(r.get("role", "").lower() == "pai" for r in family)
+                else "Of"
+            )
             sentences.append(f"{role_word} {' and '.join(links)}.")
 
     # other relations
@@ -463,11 +471,9 @@ def _render_relations(relations, lang):
             else:
                 items.append(f"[{name}]({oid}) ({label})")
         if lang == "pt":
-            sentences.append(
-                f"Esteve ligado a {', '.join(items)}.")
+            sentences.append(f"Esteve ligado a {', '.join(items)}.")
         else:
-            sentences.append(
-                f"Connected to {', '.join(items)}.")
+            sentences.append(f"Connected to {', '.join(items)}.")
 
     return " ".join(sentences)
 
@@ -485,7 +491,8 @@ def _render_language(model, bio, grouped_items, wd_labels, lang, votos_lookup):
     for kind, payload in grouped_items:
         if kind == "event":
             sentence = _render_event_sentence(
-                payload, lang, wd_labels, model, votos_lookup)
+                payload, lang, wd_labels, model, votos_lookup
+            )
             if sentence:
                 body.append(sentence)
         elif kind == "group":
@@ -508,6 +515,7 @@ def _render_language(model, bio, grouped_items, wd_labels, lang, votos_lookup):
 # Main entry point
 # ---------------------------------------------------------------------------
 
+
 def generate_biographical_note(model, db=None, languages=("pt", "en")):
     """Generate a bilingual biographical note as a markdown string.
 
@@ -519,8 +527,7 @@ def generate_biographical_note(model, db=None, languages=("pt", "en")):
     Returns a markdown string with ``### Biographical note`` header and
     per-language subsections, or '' if there's not enough data.
     """
-    bio = build_biography(model, follow_identification=(db is not None),
-                          db=db)
+    bio = build_biography(model, follow_identification=(db is not None), db=db)
 
     # collect all QIDs we'll need labels for
     qids = set()
@@ -548,11 +555,16 @@ def generate_biographical_note(model, db=None, languages=("pt", "en")):
 
     # render each language
     lang_sections = []
-    lang_headers = {"pt": "Português", "en": "English",
-                    "es": "Español", "fr": "Français"}
+    lang_headers = {
+        "pt": "Português",
+        "en": "English",
+        "es": "Español",
+        "fr": "Français",
+    }
     for lang in languages:
-        text = _render_language(model, bio, grouped_items, wd_labels, lang,
-                                votos_lookup)
+        text = _render_language(
+            model, bio, grouped_items, wd_labels, lang, votos_lookup
+        )
         if text.strip():
             header = lang_headers.get(lang, lang.title())
             lang_sections.append(f"## {header}\n\n{text}")

@@ -60,8 +60,8 @@ Nasceu em Viana (do Minho) em 1631. Entrou na Companhia em 1650; em 1655 era est
 | 1631 | `nascimento` | Viana |
 | 1650 | `jesuita-entrada` | ? |
 | 1657-04-04 | `embarque` | Bom Jesus da Vidigueira |
-| 1657-04-04 | `wicky` | 1042 |
-| 1657-04-04 | `wicky-viagem` | 89 |
+| 1657-04-04 | `wicki` | 1042 |
+| 1657-04-04 | `wicki-viagem` | 89 |
 | 1660 | `estadia` | Goa |
 | 1660 | `estadia (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |
 | 1667 | `estadia` | Goa |

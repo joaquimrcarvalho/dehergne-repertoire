@@ -69,8 +69,8 @@ Natural de Proença-a-Nova, 1574 (Dehergne cita JS 14, 302 e 25, 79v). Dehergne 
 | 1590-02 | `jesuita-entrada` | Coimbra — *obs:* Dehergne omits place of entry |
 | 1590-02 | `jesuita-entrada (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
 | 1592-04-07 | `embarque` | [Para a Índia] — *obs:* Dehergne supõe que seja o mesmo |
-| 1592-04-07 | `wicky` | 333 |
-| 1592-04-07 | `wicky-viagem` | 35 |
+| 1592-04-07 | `wicki` | 333 |
+| 1592-04-07 | `wicki-viagem` | 35 |
 | 1606-05-14 | `jesuita-votos` | 4V |
 | 1606-05-14 | `jesuita-votos-local` | Macau |
 | 1606-05-14 | `jesuita-votos-local (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |

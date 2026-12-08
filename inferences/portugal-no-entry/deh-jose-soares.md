@@ -65,8 +65,8 @@ José Soares (Suarez), português, natural de Santa Comba Dão, diocese de Coimb
 | 1680 | `chegada` | Macau |
 | 1680 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1680-04-04 | `embarque` | Sto. António |
-| 1680-04-04 | `wicky` | 1197 |
-| 1680-04-04 | `wicky-viagem` | 103 |
+| 1680-04-04 | `wicki` | 1197 |
+| 1680-04-04 | `wicki-viagem` | 103 |
 | 1684-10-02 | `estadia` | Shanghai |
 | 1684-10-02 | `estadia (wikidata)` | [Q8686](https://www.wikidata.org/wiki/Q8686) |
 | 1685 | `estadia` | Yangchow |

@@ -61,8 +61,8 @@ Xavier Duarte (Eduardo Xavier Duarte) nasceu em Coimbra a 11 de Novembro de 1714
 | 1714-11-11 | `nascimento (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
 | 1736-11-03 | `jesuita-entrada` | ? |
 | 1742 | `embarque` | ? |
-| 1742 | `wicky` | 1896 |
-| 1742 | `wicky-viagem` | 161 |
+| 1742 | `wicki` | 1896 |
+| 1742 | `wicki-viagem` | 161 |
 | 1744 | `chegada` | ? |
 | 1751 | `estadia` | Goa |
 | 1751 | `estadia (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |

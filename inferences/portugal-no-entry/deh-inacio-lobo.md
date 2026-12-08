@@ -89,8 +89,8 @@ Inácio Lobo (chinês Lou Na-tsio Liang-Kouei) nasceu em Coimbra em 1603. Segund
             qualify the name with either "P." or "Ir.".
             """ |
 | 1630-04-18 | `embarque` | ? |
-| 1630-04-18 | `wicky` | 804 |
-| 1630-04-18 | `wicky-viagem` | 68 |
+| 1630-04-18 | `wicki` | 804 |
+| 1630-04-18 | `wicki-viagem` | 68 |
 | 1631 | `estadia` | Foochow, Fukien |
 | 1631 | `estadia (wikidata)` | [Q68481](https://www.wikidata.org/wiki/Q68481) |
 | 1631 | `jesuita-ordenacao-padre` | ? |

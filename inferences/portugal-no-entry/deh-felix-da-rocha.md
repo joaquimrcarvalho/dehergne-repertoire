@@ -89,8 +89,8 @@ Félix da Rocha nasceu em Lisboa a 31 de Agosto de 1713 (a data de 1716 na base 
 | 1716-08-31 | `nascimento (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1728-05-01 | `jesuita-entrada` | ? |
 | 1735-04-13 | `embarque` | [Para a China] |
-| 1735-04-13 | `wicky` | 1824 |
-| 1735-04-13 | `wicky-viagem` | 154 |
+| 1735-04-13 | `wicki` | 1824 |
+| 1735-04-13 | `wicki-viagem` | 154 |
 | 1737 | `chegada` | Macau (seminário) |
 | 1737 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1737 | `jesuita-ordenacao-padre` | Macau |

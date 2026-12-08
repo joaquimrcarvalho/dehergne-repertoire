@@ -65,8 +65,8 @@ Manuel de Sousa (Souza), natural de Lisboa (1677), sacerdote. Entrou na Companhi
 | 1677 | `nascimento (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1694-08-25 | `jesuita-entrada` | ? |
 | 1701 | `embarque` | [Para o Japão] |
-| 1701 | `wicky` | 1450 |
-| 1701 | `wicky-viagem` | 124 |
+| 1701 | `wicki` | 1450 |
+| 1701 | `wicki-viagem` | 124 |
 | 1703-11-10 | `chegada` | Macau |
 | 1703-11-10 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1706 | `estadia` | Chinkiang (Tchen-kiang) |

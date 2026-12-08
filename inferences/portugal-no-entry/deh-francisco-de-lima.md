@@ -59,8 +59,8 @@ Francisco de Lima, português, nasceu em Braga a 4 de Outubro de 1688. Entrou na
 | 1688-10-04 | `nascimento (wikidata)` | [Q83247](https://www.wikidata.org/wiki/Q83247) |
 | 1704-12-26 | `jesuita-entrada` | ? |
 | 1716-03-14 | `embarque` | Sta. Ana |
-| 1716-03-14 | `wicky` | 1599 |
-| 1716-03-14 | `wicky-viagem` | 139 |
+| 1716-03-14 | `wicki` | 1599 |
+| 1716-03-14 | `wicki-viagem` | 139 |
 | 1716-08-31 | `chegada` | Macau |
 | 1716-08-31 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1720 | `estadia` | Cochinchina |

@@ -61,8 +61,8 @@ Manuel Teles (Telles), natural de Arraiolos, diocese de Évora (26 de Maio de 16
 | 1699 | `embarque` | ? |
 | 1699 | `jesuita-ordenacao-padre` | Índia |
 | 1699 | `jesuita-ordenacao-padre (wikidata)` | [Q668](https://www.wikidata.org/wiki/Q668) |
-| 1699 | `wicky` | 1399 |
-| 1699 | `wicky-viagem` | 122 |
+| 1699 | `wicki` | 1399 |
+| 1699 | `wicki-viagem` | 122 |
 | 1704 | `estadia` | Luichow |
 | 1704 | `estadia` | Hainan |
 | 1704 | `estadia (wikidata)` | [Q1209167](https://www.wikidata.org/wiki/Q1209167) |

@@ -57,8 +57,8 @@ António Rosado (Rozado), natural de Idanha-a-Nova, diocese da Guarda («Aegitan
 | 1672 | `nascimento (wikidata)` | [Q999446](https://www.wikidata.org/wiki/Q999446) |
 | 1688-04-22 | `jesuita-entrada` | ? |
 | 1694 | `embarque` | [Para a China] |
-| 1694 | `wicky` | 1337 — *obs:* Dehergne não coloca o seu nº de Wicky, informação acrescentada segundo Wicky |
-| 1694 | `wicky-viagem` | 117 — *obs:* Dehergne não coloca o seu nº de Wicky, informação acrescentada segundo Wicky |
+| 1694 | `wicki` | 1337 — *obs:* Dehergne não coloca o seu nº de Wicki, informação acrescentada segundo Wicki |
+| 1694 | `wicki-viagem` | 117 — *obs:* Dehergne não coloca o seu nº de Wicki, informação acrescentada segundo Wicki |
 
 ## 4. Verificação no arquivo pha
 

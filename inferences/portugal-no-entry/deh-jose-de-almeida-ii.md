@@ -63,8 +63,8 @@ José de Almeida (Almeyda), português, natural de Lisboa (19 de Março de 1663 
 | 1685 | `jesuita-ordenacao-padre` | ? |
 | 1690 | `jesuita-ordenacao-padre` | ? |
 | 1690-04-08 | `embarque` | ? |
-| 1690-04-08 | `wicky` | 1278 |
-| 1690-04-08 | `wicky-viagem` | 113 |
+| 1690-04-08 | `wicki` | 1278 |
+| 1690-04-08 | `wicki-viagem` | 113 |
 | 1695 | `chegada` | ? |
 | 1699-08-15 | `jesuita-votos` | 3V |
 | 1699-08-15 | `jesuita-votos-local` | Macau |
