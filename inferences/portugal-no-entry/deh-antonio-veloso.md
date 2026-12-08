@@ -78,8 +78,8 @@ Nasceu em Braga em 1597. Entrou na Companhia a 2 de Setembro de 1615 (Dehergne, 
 | 1615-09-02 | `jesuita-entrada` | Coimbra — *obs:* Dehergne omits place of entry |
 | 1615-09-02 | `jesuita-entrada (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
 | 1624-03-25 | `embarque` | [Para a Índia] |
-| 1624-03-25 | `wicky` | 709 |
-| 1624-03-25 | `wicky-viagem` | 62 |
+| 1624-03-25 | `wicki` | 709 |
+| 1624-03-25 | `wicki-viagem` | 62 |
 | 16240325.3 | `estadia (wikidata)` | [Q1800](https://www.wikidata.org/wiki/Q1800) |
 | 1652 | `jesuita-cargo` | Procurador |
 | 1652 | `partida` | Roma |
@@ -90,8 +90,8 @@ Nasceu em Braga em 1597. Entrou na Companhia a 2 de Setembro de 1615 (Dehergne, 
 | 1656-01-22 | `jesuita-cargo` | Visitador do Japão e da China |
 | 1657-04-04 | `embarque` | S. Lourenço das Almas |
 | 1657-04-04 | `jesuita-cargo` | Procurador da província de Cochim |
-| 1657-04-04 | `wicky` | 1014a |
-| 1657-04-04 | `wicky-viagem` | 89 |
+| 1657-04-04 | `wicki` | 1014a |
+| 1657-04-04 | `wicki-viagem` | 89 |
 | 1657-07-12 | `morte` | [No mar, a caminho da Índia] |
 | <1624 | `jesuita-ordenacao-padre` | ? |
 | >16240325 | `estadia` | Cochim |

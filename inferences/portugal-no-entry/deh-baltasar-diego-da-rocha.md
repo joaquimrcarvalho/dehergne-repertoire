@@ -66,8 +66,8 @@ Nasceu em 1632 no Vimieiro, arcebispado de Évora, filho de Diogo Piteira e Ana 
 | 1649-02-16 | `jesuita-entrada` | ? |
 | 1655 | `jesuita-ordenacao-padre` | ? |
 | 1655-03-23 | `embarque` | S. Francisco |
-| 1655-03-23 | `wicky` | 994 |
-| 1655-03-23 | `wicky-viagem` | 87 |
+| 1655-03-23 | `wicki` | 994 |
+| 1655-03-23 | `wicki-viagem` | 87 |
 | 1664 | `chegada` | Cantão |
 | 1664 | `chegada (wikidata)` | [Q16572](https://www.wikidata.org/wiki/Q16572) |
 | 1665 | `estadia` | Sião |
@@ -80,8 +80,8 @@ Nasceu em 1632 no Vimieiro, arcebispado de Évora, filho de Diogo Piteira e Ana 
 | 1674-08-15 | `jesuita-votos-local` | Macau |
 | 1674-08-15 | `jesuita-votos-local (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1683 | `embarque` | [Para Macau] |
-| 1683 | `wicky` | 1227a |
-| 1683 | `wicky-viagem` | 106 |
+| 1683 | `wicki` | 1227a |
+| 1683 | `wicki-viagem` | 106 |
 | 1694-03-30 | `morte` | Macau |
 | 1694-03-30 | `morte (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 

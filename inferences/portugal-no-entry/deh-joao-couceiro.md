@@ -59,8 +59,8 @@ João Couceiro nasceu em Tentúgal (Tancugal), diocese de Coimbra, em 1633. Segu
 | 1633 | `nascimento (wikidata)` | [Q2119651](https://www.wikidata.org/wiki/Q2119651) |
 | 1649 | `jesuita-entrada` | ? |
 | 1657-04-04 | `embarque` | Bom Jesus da Vidigueira |
-| 1657-04-04 | `wicky` | 1041 |
-| 1657-04-04 | `wicky-viagem` | 89 |
+| 1657-04-04 | `wicki` | 1041 |
+| 1657-04-04 | `wicki-viagem` | 89 |
 | 1660 | `estadia` | Goa |
 | 1660 | `estadia (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |
 | 1660 | `morte` | Goa |

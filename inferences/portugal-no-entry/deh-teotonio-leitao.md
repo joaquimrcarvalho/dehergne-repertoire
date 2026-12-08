@@ -56,8 +56,8 @@ Teotónio Leitão (Leytam), irmão coadjutor. Entrou na Companhia cerca de 1699 
 | — | `nome` | Teotónio Leytam |
 | 1699 | `jesuita-entrada` | ? |
 | 1700-04 | `embarque` | [Para a China] |
-| 1700-04 | `wicky` | 1434 |
-| 1700-04 | `wicky-viagem` | 123 |
+| 1700-04 | `wicki` | 1434 |
+| 1700-04 | `wicki-viagem` | 123 |
 | 1700-06-25 | `morte` | [No mar, a caminho da China] |
 
 ## 4. Verificação no arquivo pha

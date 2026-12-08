@@ -84,8 +84,8 @@ Natural da Covilhã, diocese da Guarda, 1564. Segundo o catálogo de Coimbra de 
             """ |
 | 1588 | `jesuita-entrada (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
 | 1589-04-04 | `embarque` | S. Bernardo |
-| 1589-04-04 | `wicky` | 311 |
-| 1589-04-04 | `wicky-viagem` | 33 |
+| 1589-04-04 | `wicki` | 311 |
+| 1589-04-04 | `wicki-viagem` | 33 |
 | 1595 | `jesuita-ordenacao-padre` | ? |
 | 1608 | `estadia` | Roma |
 | 1608 | `estadia (wikidata)` | [Q220](https://www.wikidata.org/wiki/Q220) |
@@ -94,8 +94,8 @@ Natural da Covilhã, diocese da Guarda, 1564. Segundo o catálogo de Coimbra de 
 | 1611-03-20 | `embarque` | ? |
 | 1611-03-20 | `estadia` | Lisboa |
 | 1611-03-20 | `estadia (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
-| 1611-03-20 | `wicky` | 571a |
-| 1611-03-20 | `wicky-viagem` | 51 |
+| 1611-03-20 | `wicki` | 571a |
+| 1611-03-20 | `wicki-viagem` | 51 |
 | 1615 | `jesuita-cargo` | Provincial do Malabar |
 | 1615-08-08 | `morte` | ? |
 

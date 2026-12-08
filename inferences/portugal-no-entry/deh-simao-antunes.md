@@ -57,8 +57,8 @@ _a completar com a notícia do Dehergne._
 | — | `jesuita-estatuto` | Padre |
 | — | `nacionalidade` | Portugal |
 | 1602-03-25 | `embarque` | Nossa Senhora da Bigonha |
-| 1602-03-25 | `wicky` | 477 |
-| 1602-03-25 | `wicky-viagem` | 44 |
+| 1602-03-25 | `wicki` | 477 |
+| 1602-03-25 | `wicki-viagem` | 44 |
 | 1611 | `morte` | Fukien (Rio de «Tchin Tcheou») |
 | 1611 | `morte (wikidata)` | [Q1031649](https://www.wikidata.org/wiki/Q1031649) |
 

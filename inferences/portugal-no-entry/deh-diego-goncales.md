@@ -8,7 +8,7 @@ entry_place: Évora (Noviciado de Évora)
 entry_date: 1590-04-22
 confidence: alta
 source: "[[0 Portugal no entry]]"
-created: 2026-11-13
+created: 2026-12-08
 tags: [dehergne, jesuita-entrada, portugal, china]
 ---
 
@@ -78,7 +78,7 @@ O suplemento de Janeiro de 1591 aos catálogos de 1590 (ARSI Lus. 44 I, ff. 34-3
 
 - [[0 Portugal no entry]]
 - [[Portugal no entry - sem lugar na BD]]
-- **doc 65** — Dehergne, Joseph. Répertoire des Jésuites de Chine de 1552 à 1800. vol. 37. (Roma : Paris: Institutum historicum ; Letouzey & Ané, 1973). (fetched-from-zotero-unverified (Zotero item 6SXPRBXS; title read on the book's own title page — « de 1552 à 1800 » — and the edition confirmed against AHSI 43 (1974) n. 353. NOTE: this document's file name says «de 1542 à 1800»; the printed title is 1552))
+- **doc 65** — Dehergne, Joseph. Répertoire des Jésuites de Chine de 1552 à 1800. vol. 37. (Roma : Paris: Institutum historicum ; Letouzey & Ané, 1973). (human-confirmed (owner, 2026-11-29; Zotero item 6SXPRBXS; title read on the book's own title page — « de 1552 à 1800 » — and the edition confirmed against AHSI 43 (1974) n. 353. The PDF file name still says «de 1542 à 1800»; the bibliographic title is 1552))
 
 ---
 

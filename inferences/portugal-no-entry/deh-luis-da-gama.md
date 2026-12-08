@@ -67,8 +67,8 @@ Luís da Gama nasceu em 1610 em Lavre, diocese de Évora (ou em Montemor-o-Novo)
 | 1610 | `nascimento (wikidata)` | [Q1997904](https://www.wikidata.org/wiki/Q1997904) |
 | 1625 | `jesuita-entrada` | ? |
 | 1630-04-18 | `embarque` | ? |
-| 1630-04-18 | `wicky` | 789 |
-| 1630-04-18 | `wicky-viagem` | 68 |
+| 1630-04-18 | `wicki` | 789 |
+| 1630-04-18 | `wicki-viagem` | 68 |
 | 1641 | `jesuita-ordenacao-padre` | ? |
 | 1647-10-01 | `jesuita-votos` | 4V |
 | 1647-10-01 | `jesuita-votos-local` | Goa |

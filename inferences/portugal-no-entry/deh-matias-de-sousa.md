@@ -73,9 +73,9 @@ Nasceu em 1597 em Amarante, diocese de Braga. Entrou na Companhia em 1611, com 1
 | 1611 | `idade` | 14 |
 | 1611 | `jesuita-entrada` | Coimbra — *obs:* Dehergne omits place of entry |
 | 1611 | `jesuita-entrada (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
-| 1618-04 | `wicky-viagem` | 57 |
+| 1618-04 | `wicki-viagem` | 57 |
 | 1618-04-16 | `embarque` | S. Carlos |
-| 1618-04-16 | `wicky` | 661 |
+| 1618-04-16 | `wicki` | 661 |
 | 1632-02-02 | `jesuita-votos` | 4V |
 | 1632-02-02 | `jesuita-votos-local` | Lisboa |
 | 1632-02-02 | `jesuita-votos-local (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |

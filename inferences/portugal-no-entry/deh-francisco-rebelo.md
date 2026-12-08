@@ -56,8 +56,8 @@ _a completar com a notícia do Dehergne._
 | — | `nacionalidade` | Portugal |
 | — | `nome` | Francisco Rebello |
 | 1730-04-04 | `embarque` | [Para a China] |
-| 1730-04-04 | `wicky` | 1754 |
-| 1730-04-04 | `wicky-viagem` | 150 |
+| 1730-04-04 | `wicki` | 1754 |
+| 1730-04-04 | `wicki-viagem` | 150 |
 | 1733 | `estadia` | Goa |
 | 1733 | `estadia (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |
 | 1733 | `jesuita-cargo` | Secretário do provincial de Goa |

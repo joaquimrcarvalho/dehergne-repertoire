@@ -62,8 +62,8 @@ João Simões (Simoens) nasceu em Penela, diocese de Coimbra, a 8 de Setembro de
 | 1713-09-08 | `nascimento (wikidata)` | [Q576924](https://www.wikidata.org/wiki/Q576924) |
 | 1734-05-17 | `jesuita-entrada` | ? |
 | 1741 | `embarque` | ? |
-| 1741 | `wicky` | 1888 |
-| 1741 | `wicky-viagem` | 160 |
+| 1741 | `wicki` | 1888 |
+| 1741 | `wicki-viagem` | 160 |
 | 1743 | `chegada` | ? |
 | 1743 | `chegada (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |
 | 1746-04-10 | `estadia` | ? |

@@ -78,8 +78,8 @@ Dionísio (Denis) Ferreira nasceu em Lisboa a 9 de Outubro de 1720 (10 de Outubr
 | 1745 | `chegada` | ? |
 | 1745 | `embarque` | ? |
 | 1745 | `estadia` | Ko-li-tsem do Kiating, Kiangnan |
-| 1745 | `wicky` | 1908 |
-| 1745 | `wicky-viagem` | 164 |
+| 1745 | `wicki` | 1908 |
+| 1745 | `wicki-viagem` | 164 |
 | 1753-12-08 | `estadia` | Ko-li-tsem do Kiating, Kiangnan |
 | 1756 | `estadia` | Macau |
 | 1756 | `estadia (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |

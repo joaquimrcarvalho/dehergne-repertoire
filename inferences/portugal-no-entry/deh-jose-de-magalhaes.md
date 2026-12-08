@@ -61,8 +61,8 @@ Nasceu em Amarante, arcebispado de Braga, em 1636 («Interamnensis», Lus. 45, 1
 | 1636 | `nascimento (wikidata)` | [Q454875](https://www.wikidata.org/wiki/Q454875) |
 | 1649 | `jesuita-entrada` | ? |
 | 1657-04-04 | `embarque` | S. Lourenço das Almas |
-| 1657-04-04 | `wicky` | 1020 |
-| 1657-04-04 | `wicky-viagem` | 89 |
+| 1657-04-04 | `wicki` | 1020 |
+| 1657-04-04 | `wicki-viagem` | 89 |
 | 1659 | `chegada` | Macau |
 | 1659 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1664 | `estadia` | Cantão |

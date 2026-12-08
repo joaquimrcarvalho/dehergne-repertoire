@@ -66,8 +66,8 @@ N. Carcavelos, 4 de Dezembro de 1693 (Dehergne, a partir de JS 134; o catálogo 
 | 1693-12-04 | `nascimento (wikidata)` | [Q663893](https://www.wikidata.org/wiki/Q663893) |
 | 1709-09-01 | `jesuita-entrada` | ? |
 | 1725 | `embarque` | [Para a China] |
-| 1725 | `wicky` | 1690 |
-| 1725 | `wicky-viagem` | 146 |
+| 1725 | `wicki` | 1690 |
+| 1725 | `wicki-viagem` | 146 |
 | 1726-08-26 | `chegada` | China |
 | 1726-08-26 | `chegada (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
 | 1727-02-02 | `jesuita-votos` | 4V |

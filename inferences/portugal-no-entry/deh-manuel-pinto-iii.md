@@ -62,8 +62,8 @@ Manuel Pinto (III), português, nome chinês Ping To Ma-no (Mou, Mou Jo-ché), n
 | 1690-08-04 | `nascimento (wikidata)` | [Q64355](https://www.wikidata.org/wiki/Q64355) |
 | 1704-12-30 | `jesuita-entrada` | ? |
 | 1716-03-14 | `embarque` | Sta. Ana |
-| 1716-03-14 | `wicky` | 1600 |
-| 1716-03-14 | `wicky-viagem` | 139 |
+| 1716-03-14 | `wicki` | 1600 |
+| 1716-03-14 | `wicki-viagem` | 139 |
 | 1716-08-31 | `chegada` | Macau |
 | 1716-08-31 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1719 | `estadia` | China |

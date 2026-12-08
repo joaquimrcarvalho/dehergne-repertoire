@@ -82,8 +82,8 @@ _a completar com a notícia do Dehergne._
 | — | `nacionalidade` | Portugal |
 | — | `nome` | Inácio de Souza |
 | 1734-04-02 | `embarque` | [Para a China] |
-| 1734-04-02 | `wicky` | 1809 |
-| 1734-04-02 | `wicky-viagem` | 153 |
+| 1734-04-02 | `wicki` | 1809 |
+| 1734-04-02 | `wicki-viagem` | 153 |
 | 1734-12-03 | `morte` | Goa (colégio) |
 | 1734-12-03 | `morte (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |
 

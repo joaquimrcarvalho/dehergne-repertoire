@@ -64,8 +64,8 @@ João de Seixas nasceu em Lisboa a 15 de Agosto de 1710 (a inscrição tumular e
 | 1741 | `chegada` | Cochinchina |
 | 1741 | `chegada (wikidata)` | [Q505503](https://www.wikidata.org/wiki/Q505503) |
 | 1741 | `embarque` | ? |
-| 1741 | `wicky` | 1889 |
-| 1741 | `wicky-viagem` | 160 |
+| 1741 | `wicki` | 1889 |
+| 1741 | `wicki-viagem` | 160 |
 | 1742 | `estadia` | China |
 | 1742 | `estadia` | Kiangnan |
 | 1742 | `estadia (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |

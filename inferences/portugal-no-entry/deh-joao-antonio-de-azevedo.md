@@ -55,8 +55,8 @@ _a completar com a notícia do Dehergne._
 | — | `jesuita-estatuto` | Padre |
 | — | `nacionalidade` | Portugal |
 | 1665-04-20 | `embarque` | S. Pedro de Alcântara |
-| 1665-04-20 | `wicky` | 1067 |
-| 1665-04-20 | `wicky-viagem` | 93 |
+| 1665-04-20 | `wicki` | 1067 |
+| 1665-04-20 | `wicki-viagem` | 93 |
 
 ## 4. Verificação no arquivo pha
 

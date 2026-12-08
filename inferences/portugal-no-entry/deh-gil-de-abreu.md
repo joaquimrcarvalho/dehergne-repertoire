@@ -60,9 +60,9 @@ Nasceu em 1593 em Campo Maior, vila do Alentejo, no bispado de Elvas; era sobrin
 | 1593 | `nascimento` | Campo Maior |
 | 1593 | `nascimento (wikidata)` | [Q995297](https://www.wikidata.org/wiki/Q995297) |
 | 1611-07-13 | `jesuita-entrada` | ? |
-| 1618-04 | `wicky-viagem` | 57 |
+| 1618-04 | `wicki-viagem` | 57 |
 | 1618-04-16 | `embarque` | S. Carlos |
-| 1618-04-16 | `wicky` | 660 |
+| 1618-04-16 | `wicki` | 660 |
 | 1624-10 | `morte` | Batavia |
 | 1624-10 | `morte (wikidata)` | [Q1199713](https://www.wikidata.org/wiki/Q1199713) |
 

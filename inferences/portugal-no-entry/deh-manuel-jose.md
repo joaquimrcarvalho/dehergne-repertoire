@@ -80,8 +80,8 @@ Manuel José (Jozé) nasceu em Guemara (Guimara), diocese de Braga, a 26 de Agos
 | 1712-08-26 | `nascimento` | Guemara, diocese de Braga |
 | 1729-08-20 | `jesuita-entrada` | ? |
 | 1735-04-13 | `embarque` | [Para a China] |
-| 1735-04-13 | `wicky` | 1825 |
-| 1735-04-13 | `wicky-viagem` | 154 |
+| 1735-04-13 | `wicki` | 1825 |
+| 1735-04-13 | `wicki-viagem` | 154 |
 | 1737 | `estadia` | Macau (seminário) |
 | 1737 | `estadia (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1737 | `tarefa` | Estuda Teologia |

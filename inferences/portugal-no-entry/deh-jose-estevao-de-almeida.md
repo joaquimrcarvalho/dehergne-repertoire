@@ -68,8 +68,8 @@ José Estêvão de Almeida (Joseph Dalmeida; chinês Mei Kao Yun-Tiao, Yue-Ts'in
 | 1612 | `nascimento (wikidata)` | [Q2258588](https://www.wikidata.org/wiki/Q2258588) |
 | 1628 | `jesuita-entrada` | ? |
 | 1629-04-03 | `embarque` | Sacramento |
-| 1629-04-03 | `wicky` | 773 |
-| 1629-04-03 | `wicky-viagem` | 67 |
+| 1629-04-03 | `wicki` | 773 |
+| 1629-04-03 | `wicki-viagem` | 67 |
 | 1640 | `estadia` | Sian (Si-ngan fou), Shensi |
 | 1640 | `estadia (wikidata)` | [Q5826](https://www.wikidata.org/wiki/Q5826) |
 | 1645 | `estadia` | Puchow, Shansi |

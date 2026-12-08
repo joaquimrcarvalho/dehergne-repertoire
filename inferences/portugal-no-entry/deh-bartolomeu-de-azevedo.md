@@ -64,8 +64,8 @@ Bartolomeu de Azevedo (Acevedo) nasceu em Viana do Castelo, diocese de Braga, a 
 | 1743 | `tarefa` | Estuda Teologia |
 | 1744 | `embarque` | ? |
 | 1744 | `jesuita-ordenacao-padre` | ? |
-| 1745 | `wicky` | 1907 |
-| 1745 | `wicky-viagem` | 164 |
+| 1745 | `wicki` | 1907 |
+| 1745 | `wicki-viagem` | 164 |
 | 1755-10-29 | `morte` | Pequim |
 | 1755-10-29 | `morte (wikidata)` | [Q956](https://www.wikidata.org/wiki/Q956) |
 

@@ -62,8 +62,8 @@ Missionário português na China, conhecido pelo nome chinês Kouo Jo-wang (郭�
 | 1681-11-12 | `jesuita-entrada` | ? |
 | 1692-02-02 | `jesuita-votos` | coadjutor espiritual |
 | 1694 | `embarque` | ? |
-| 1694 | `wicky` | 1331 |
-| 1694 | `wicky-viagem` | 117 |
+| 1694 | `wicki` | 1331 |
+| 1694 | `wicki-viagem` | 117 |
 | 1695-08-15 | `jesuita-votos` | coadjutor espiritual |
 | 1695-12-03 | `chegada` | [À missão] |
 | 1699 | `estadia` | Nankin [Nanjing], Chenkiang (Tchen-kiang)[Zhejiang] e Tanyang, em Kiang-nan [Jiangnan] |

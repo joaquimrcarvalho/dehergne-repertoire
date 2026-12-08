@@ -57,8 +57,8 @@ Manuel Carvalho (II), português, natural de Tancos, diocese de Lisboa (1661). E
 | 1661 | `nascimento (wikidata)` | [Q2296675](https://www.wikidata.org/wiki/Q2296675) |
 | 1678 | `jesuita-entrada` | ? |
 | 1681-03-26 | `embarque` | ? |
-| 1681-03-26 | `wicky` | 1198 |
-| 1681-03-26 | `wicky-viagem` | 104 |
+| 1681-03-26 | `wicki` | 1198 |
+| 1681-03-26 | `wicki-viagem` | 104 |
 
 ## 4. Verificação no arquivo pha
 

@@ -61,8 +61,8 @@ João Duarte (Eduardus), natural de Lisboa, nascido a 27 (ou 17) de Novembro de 
 | 1671-11-27 | `nascimento (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1690-07-17 | `jesuita-entrada` | ? |
 | 1696 | `embarque` | ? |
-| 1696 | `wicky` | 1361 |
-| 1696 | `wicky-viagem` | 119 |
+| 1696 | `wicki` | 1361 |
+| 1696 | `wicki-viagem` | 119 |
 | 1700-04-22 | `chegada` | ? |
 | 1703 | `estadia` | Hunan |
 | 1703 | `estadia (wikidata)` | [Q45761](https://www.wikidata.org/wiki/Q45761) |

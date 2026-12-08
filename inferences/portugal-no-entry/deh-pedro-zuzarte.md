@@ -64,8 +64,8 @@ Pedro Zuzarte nasceu em Loures, diocese de Lisboa, em 1616 (Goa 25, f. 171v, diz
 | 1616 | `nascimento (wikidata)` | [Q917535](https://www.wikidata.org/wiki/Q917535) |
 | 1635 | `jesuita-entrada` | ? |
 | 1645-04-06 | `embarque` | ? |
-| 1645-04-06 | `wicky` | 927 |
-| 1645-04-06 | `wicky-viagem` | 79 |
+| 1645-04-06 | `wicki` | 927 |
+| 1645-04-06 | `wicki-viagem` | 79 |
 | 1652-09-08 | `jesuita-votos` | 4V |
 | 1652-09-08 | `jesuita-votos-local` | Goa |
 | 1652-09-08 | `jesuita-votos-local (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |

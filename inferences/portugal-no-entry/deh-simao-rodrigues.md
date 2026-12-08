@@ -92,8 +92,8 @@ Nasceu em Évora a 28 de Outubro de 1645 («Eborensis»). Entrou na Companhia a 
 | 1659-10-15 | `jesuita-entrada` | ? |
 | 1673 | `jesuita-ordenacao-padre` | ? |
 | 1673-03-15 | `embarque` | ? |
-| 1673-03-15 | `wicky` | 1150 |
-| 1673-03-15 | `wicky-viagem` | 99 |
+| 1673-03-15 | `wicki` | 1150 |
+| 1673-03-15 | `wicki-viagem` | 99 |
 | 1674 | `chegada` | Shanghai |
 | 1674 | `chegada (wikidata)` | [Q8686](https://www.wikidata.org/wiki/Q8686) |
 | 1677 | `estadia` | Foochow, Fukien |

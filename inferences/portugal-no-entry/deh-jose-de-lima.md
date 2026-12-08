@@ -78,9 +78,9 @@ _a completar com a notícia do Dehergne._
             """ |
 | — | `jesuita-estatuto` | Padre |
 | — | `nacionalidade` | Portugal |
-| 1756-12-31 | `wicky-viagem` | ? |
+| 1756-12-31 | `wicki-viagem` | ? |
 | >1755:<1758 | `embarque` | [Para a China] |
-| >1755:<1758 | `wicky` | 2103 |
+| >1755:<1758 | `wicki` | 2103 |
 
 ## 4. Verificação no arquivo pha
 

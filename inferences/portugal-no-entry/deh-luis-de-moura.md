@@ -59,8 +59,8 @@ Luís de Moura nasceu em Lisboa em 1618 (Dehergne) e entrou na Companhia em 1635
 | 1618 | `nascimento (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1635 | `jesuita-entrada` | ? |
 | 1644-04-12 | `embarque` | [Para a China] |
-| 1644-04-12 | `wicky` | 918 |
-| 1644-04-12 | `wicky-viagem` | 78 |
+| 1644-04-12 | `wicki` | 918 |
+| 1644-04-12 | `wicki-viagem` | 78 |
 | 1646-02-28 | `morte` | Japão |
 | 1646-02-28 | `morte (wikidata)` | [Q17](https://www.wikidata.org/wiki/Q17) |
 

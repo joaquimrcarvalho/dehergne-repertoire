@@ -95,8 +95,8 @@ N. Porto, 4 de Fevereiro de 1689 (ou 1690; de pais ingleses — também chamado 
 | 1716 | `estadia` | Cantão |
 | 1716 | `estadia (wikidata)` | [Q16572](https://www.wikidata.org/wiki/Q16572) |
 | 1716-03-14 | `embarque` | Sta. Ana |
-| 1716-03-14 | `wicky` | 1606 |
-| 1716-03-14 | `wicky-viagem` | 139 |
+| 1716-03-14 | `wicki` | 1606 |
+| 1716-03-14 | `wicki-viagem` | 139 |
 | 1716-08-31 | `chegada` | Macau |
 | 1716-08-31 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1722 | `estadia` | Cantão |

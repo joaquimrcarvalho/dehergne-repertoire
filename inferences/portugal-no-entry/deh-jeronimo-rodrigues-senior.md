@@ -61,8 +61,8 @@ Natural de Monforte, diocese de Elvas, 1567/68. Entrou na Companhia em 1585 (nov
 | 1567 | `nascimento (wikidata)` | [Q769062](https://www.wikidata.org/wiki/Q769062) |
 | 1585 | `jesuita-entrada` | ? |
 | 1595-04-15 | `embarque` | ? |
-| 1595-04-15 | `wicky` | 349 |
-| 1595-04-15 | `wicky-viagem` | 38 |
+| 1595-04-15 | `wicki` | 349 |
+| 1595-04-15 | `wicki-viagem` | 38 |
 | 1600-08-13 | `chegada` | Japão |
 | 1600-08-13 | `chegada (wikidata)` | [Q17](https://www.wikidata.org/wiki/Q17) |
 | 1602-12-08 | `jesuita-votos` | 4V |

@@ -61,8 +61,8 @@ António Rodrigues (II), natural da região da Guarda (Aldeia Nova, Fundão, Cov
 | 1624 | `jesuita-entrada` | Coimbra — *obs:* Dehergne omits place of entry |
 | 1624 | `jesuita-entrada (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
 | 1630-04-18 | `embarque` | ? |
-| 1630-04-18 | `wicky` | 778a |
-| 1630-04-18 | `wicky-viagem` | 68 |
+| 1630-04-18 | `wicki` | 778a |
+| 1630-04-18 | `wicki-viagem` | 68 |
 | 1665-04-29 | `morte` | Goa |
 | 1665-04-29 | `morte (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |
 

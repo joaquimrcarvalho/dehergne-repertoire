@@ -63,11 +63,11 @@ _a completar com a notícia do Dehergne._
 | 1754 | `jesuita-ordenacao-padre` | ? |
 | 1754 | `tarefa` | Estuda Teologia - 2º ano |
 | 1755 | `embarque` | [Para a China] |
-| 1756-12-31 | `wicky-viagem` | ? |
+| 1756-12-31 | `wicki-viagem` | ? |
 | 1758 | `embarque` | [Para a China] |
 | 1762-07-05 | `estadia` | Macau (colégio de S. José) |
 | 1762-07-05 | `estadia (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
-| >1755:<1758 | `wicky` | 2108 |
+| >1755:<1758 | `wicki` | 2108 |
 
 ## 4. Verificação no arquivo pha
 

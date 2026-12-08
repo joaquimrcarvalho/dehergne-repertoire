@@ -60,8 +60,8 @@ António de Barros (I), português, natural de Arcos de Valdevez, diocese de Bra
 | 1694 | `embarque` | ? |
 | 1694 | `estadia` | Goa |
 | 1694 | `estadia (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |
-| 1694 | `wicky` | 1335 |
-| 1694 | `wicky-viagem` | 117 |
+| 1694 | `wicki` | 1335 |
+| 1694 | `wicki-viagem` | 117 |
 | 1697-10 | `estadia` | Pequim |
 | 1697-10 | `estadia (wikidata)` | [Q956](https://www.wikidata.org/wiki/Q956) |
 | 1700 | `estadia` | Sian (Si-ngan fou) |

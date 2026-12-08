@@ -83,8 +83,8 @@ _a completar com a notícia do Dehergne._
 | 1743-07-10 | `jesuita-entrada` | ? |
 | 1750 | `jesuita-ordenacao-padre` | ? |
 | 1752 | `embarque` | [Para a China] |
-| 1752 | `wicky` | 2022 |
-| 1752 | `wicky-viagem` | 171 |
+| 1752 | `wicki` | 2022 |
+| 1752 | `wicki-viagem` | 171 |
 | 1754 | `chegada` | China |
 | 1754 | `chegada (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
 | 1761 | `estadia` | Macau |

@@ -85,8 +85,8 @@ Domingos Pinheiro (Pinheyro, Pineiro), português, nasceu em Loures, diocese de 
 | 1722-02-02 | `jesuita-votos-local` | Lisboa |
 | 1722-02-02 | `jesuita-votos-local (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1725 | `embarque` | [Para a China] |
-| 1725 | `wicky` | 1688 |
-| 1725 | `wicky-viagem` | 146 |
+| 1725 | `wicki` | 1688 |
+| 1725 | `wicki-viagem` | 146 |
 | 1726-08-26 | `chegada` | China |
 | 1726-08-26 | `chegada (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
 | 1726-08-26 | `partida` | Pequim |

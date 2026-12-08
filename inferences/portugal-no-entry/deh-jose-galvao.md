@@ -57,8 +57,8 @@ _a completar com a notícia do Dehergne._
 | 1727-04-06 | `nascimento` | ? |
 | 1743-10-16 | `jesuita-entrada` | ? |
 | 1749 | `embarque` | ? |
-| 1749 | `wicky` | 1975 |
-| 1749 | `wicky-viagem` | 168 |
+| 1749 | `wicki` | 1975 |
+| 1749 | `wicki-viagem` | 168 |
 | 1756 | `estadia` | Hengchow, Hukwang — *obs:* Dehergne coloca a dúvida se é Hangchow (Tchö-kiang) ou Hengchow (Hukwang) |
 | 1756 | `estadia (wikidata)` | [Q144663](https://www.wikidata.org/wiki/Q144663) |
 | 1760-11-18 | `morte` | Hangchow |

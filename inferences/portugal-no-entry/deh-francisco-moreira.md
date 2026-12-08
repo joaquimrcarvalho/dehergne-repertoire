@@ -58,8 +58,8 @@ Francisco Moreira (Moreyra), português, nasceu em Coimbra a 27 de Dezembro de 1
 | 1689-12-27 | `nascimento (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
 | 1704-01-01 | `jesuita-entrada` | ? |
 | 1716-03-14 | `embarque` | Sta. Ana |
-| 1716-03-14 | `wicky` | 1602 |
-| 1716-03-14 | `wicky-viagem` | 139 |
+| 1716-03-14 | `wicki` | 1602 |
+| 1716-03-14 | `wicki-viagem` | 139 |
 | 1716-08-31 | `chegada` | Macau |
 | 1716-08-31 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1720 | `estadia` | Cochinchina |

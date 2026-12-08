@@ -58,8 +58,8 @@ N. Arcos de Valdevez, diocese de Braga, 1694 (baptizado a 2-XII-1694). Estudante
 | 1694-09-02 | `nascimento (wikidata)` | [Q490302](https://www.wikidata.org/wiki/Q490302) |
 | 1712-02-12 | `jesuita-entrada` | ? |
 | 1730-04-04 | `embarque` | [Para a China] |
-| 1730-04-04 | `wicky` | 1752 |
-| 1730-04-04 | `wicky-viagem` | 150 |
+| 1730-04-04 | `wicki` | 1752 |
+| 1730-04-04 | `wicki-viagem` | 150 |
 | 1732 | `estadia` | China |
 | 1732 | `estadia (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
 | 1736-02-19 | `morte` | Cochinchina |

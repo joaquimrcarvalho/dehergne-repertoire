@@ -60,8 +60,8 @@ Manuel de Carvalho I nasceu em Lisboa em 1629 (Dehergne) e era irmão coadjutor.
 | 1629 | `nascimento (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1647 | `jesuita-entrada` | ? |
 | 1650-04-20 | `embarque` | ? |
-| 1650-04-20 | `wicky` | 963 |
-| 1650-04-20 | `wicky-viagem` | 83 |
+| 1650-04-20 | `wicki` | 963 |
+| 1650-04-20 | `wicki-viagem` | 83 |
 | 1665 | `jesuita-tarefa` | Sai da Companhia |
 | >16500420:<1665 | `estadia` | China — *obs:* dois anos na missão segundo o catálogo de 1659 |
 

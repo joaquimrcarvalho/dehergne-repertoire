@@ -55,8 +55,8 @@ _a completar com a notícia do Dehergne._
 | — | `jesuita-estatuto` | Frade Coadjutor |
 | — | `nacionalidade` | Portugal |
 | 1738 | `embarque` | [Para o Malabar] |
-| 1738 | `wicky` | 1874 |
-| 1738 | `wicky-viagem` | 157 |
+| 1738 | `wicki` | 1874 |
+| 1738 | `wicki-viagem` | 157 |
 
 ## 4. Verificação no arquivo pha
 

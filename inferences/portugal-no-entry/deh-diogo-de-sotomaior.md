@@ -66,8 +66,8 @@ Diogo de Sotomaior (Sottomayor) nasceu em Viana do Alentejo, «Transtaganus Vian
 | 1635 | `nascimento (wikidata)` | [Q1022265](https://www.wikidata.org/wiki/Q1022265) |
 | 1651 | `jesuita-entrada` | ? |
 | 1661-04-06 | `embarque` | ? |
-| 1661-04-06 | `wicky` | 1059 |
-| 1661-04-06 | `wicky-viagem` | 92 |
+| 1661-04-06 | `wicki` | 1059 |
+| 1661-04-06 | `wicki-viagem` | 92 |
 | 1664 | `estadia` | Macau |
 | 1664 | `estadia (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1665 | `estadia` | Cantão |

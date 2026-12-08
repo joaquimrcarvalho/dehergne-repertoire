@@ -59,8 +59,8 @@ Nasceu em Lisboa em 1635. Entrou na Companhia a 15 de Agosto de 1649, com catorz
 | 1635 | `nascimento (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1649-08-15 | `jesuita-entrada` | ? |
 | 1655-03-23 | `embarque` | Capitaina |
-| 1655-03-23 | `wicky` | 991 |
-| 1655-03-23 | `wicky-viagem` | 87 |
+| 1655-03-23 | `wicki` | 991 |
+| 1655-03-23 | `wicki-viagem` | 87 |
 
 ## 4. Verificação no arquivo pha
 

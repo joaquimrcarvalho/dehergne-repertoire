@@ -60,8 +60,8 @@ António Simões (I) nasceu em Rio de Galinhas, diocese de Coimbra, em 1661. Seg
 | 1678 | `jesuita-entrada` | ? |
 | 1682 | `chegada` | ? |
 | 1682-03-29 | `embarque` | Santiago |
-| 1682-03-29 | `wicky` | 1221 |
-| 1682-03-29 | `wicky-viagem` | 105 |
+| 1682-03-29 | `wicki` | 1221 |
+| 1682-03-29 | `wicki-viagem` | 105 |
 | 1696 | `estadia` | Chengting (Tcheng-ting fou, Hopei) |
 | 1696 | `estadia (wikidata)` | [Q197678](https://www.wikidata.org/wiki/Q197678) |
 | 1710 | `estadia` | Nanchang |

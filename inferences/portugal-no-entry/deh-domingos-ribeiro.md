@@ -55,8 +55,8 @@ _a completar com a notícia do Dehergne._
 | — | `jesuita-estatuto` | Padre |
 | — | `nacionalidade` | Portugal |
 | 1680-04-04 | `embarque` | Sto. António |
-| 1680-04-04 | `wicky` | 1195 |
-| 1680-04-04 | `wicky-viagem` | 103 |
+| 1680-04-04 | `wicki` | 1195 |
+| 1680-04-04 | `wicki-viagem` | 103 |
 | 1681-10-27 | `morte` | Goa |
 | 1681-10-27 | `morte (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |
 

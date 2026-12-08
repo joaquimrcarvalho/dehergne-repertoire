@@ -63,8 +63,8 @@ António Freire (Freyre), português, natural de Braga (n. 1 de Novembro de 1670
 | 1685-07-02 | `jesuita-entrada` | ? |
 | 1702-02-02 | `jesuita-votos` | ? |
 | 1716-03-14 | `embarque` | Sta. Ana |
-| 1716-03-14 | `wicky` | 1597 |
-| 1716-03-14 | `wicky-viagem` | 139 |
+| 1716-03-14 | `wicki` | 1597 |
+| 1716-03-14 | `wicki-viagem` | 139 |
 | 1716-08-31 | `chegada` | Macau |
 | 1716-08-31 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1720 | `estadia` | Cochinchina |

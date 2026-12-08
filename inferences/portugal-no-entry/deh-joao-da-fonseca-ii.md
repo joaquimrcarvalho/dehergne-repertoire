@@ -61,8 +61,8 @@ _a completar com a notícia do Dehergne._
 | 1731-09-12 | `nascimento (wikidata)` | [Q136840240](https://www.wikidata.org/wiki/Q136840240) |
 | 1748-05-18 | `jesuita-entrada` | ? |
 | 1753 | `embarque` | [Para a China] |
-| 1753 | `wicky` | 2042 |
-| 1753 | `wicky-viagem` | 172 |
+| 1753 | `wicki` | 2042 |
+| 1753 | `wicki-viagem` | 172 |
 
 ## 4. Verificação no arquivo pha
 

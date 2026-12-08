@@ -57,8 +57,8 @@ Bernardo Osório, natural de Carapito, diocese de Viseu (1673), escolar. Entrou 
 | 1673 | `nascimento (wikidata)` | [Q1035417](https://www.wikidata.org/wiki/Q1035417) |
 | 1689-03-09 | `jesuita-entrada` | ? |
 | 1692 | `embarque` | [Para a China] |
-| 1692 | `wicky` | 1316 |
-| 1692 | `wicky-viagem` | 115 |
+| 1692 | `wicki` | 1316 |
+| 1692 | `wicki-viagem` | 115 |
 | 1693-05-08 | `morte` | Goa |
 | 1693-05-08 | `morte (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |
 

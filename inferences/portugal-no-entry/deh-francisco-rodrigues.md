@@ -57,8 +57,8 @@ _a completar com a notícia do Dehergne._
 | — | `jesuita-estatuto` | Padre |
 | — | `nacionalidade` | Portugal |
 | 1694 | `embarque` | ? |
-| 1694 | `wicky` | 1339 |
-| 1694 | `wicky-viagem` | 117 |
+| 1694 | `wicki` | 1339 |
+| 1694 | `wicki-viagem` | 117 |
 
 ## 4. Verificação no arquivo pha
 

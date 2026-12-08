@@ -62,8 +62,8 @@ Manuel de Figueiredo era irmão coadjutor temporal e teria nascido em 1589 ou 15
 | 1591 | `nascimento` | S. André de Medi, diocese do Porto |
 | 1611 | `jesuita-entrada` | ? |
 | 1618-04 | `embarque` | Sto. Amaro |
-| 1618-04 | `wicky` | 645 |
-| 1618-04 | `wicky-viagem` | 57 |
+| 1618-04 | `wicki` | 645 |
+| 1618-04 | `wicki-viagem` | 57 |
 | 1622 | `chegada` | Macau |
 | 1622 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1659 | `jesuita-cargo` | Procurador da Vice-província da China |

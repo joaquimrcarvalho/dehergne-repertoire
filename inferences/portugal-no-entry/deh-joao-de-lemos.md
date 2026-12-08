@@ -57,11 +57,11 @@ João de Lemos nasceu em Quintela (Guintella), diocese de Lamego, a 6 de Outubro
 | 1709-10-06 | `nascimento (wikidata)` | [Q111798](https://www.wikidata.org/wiki/Q111798) |
 | 1726-06-02 | `jesuita-entrada` | ? |
 | 1730-04-04 | `embarque` | [Para Goa] |
-| 1730-04-04 | `wicky` | 1744 |
-| 1730-04-04 | `wicky-viagem` | 150 |
+| 1730-04-04 | `wicki` | 1744 |
+| 1730-04-04 | `wicki-viagem` | 150 |
 | 1732-04-25 | `embarque` | [Para o Japão] |
-| 1732-04-25 | `wicky` | 1799 |
-| 1732-04-25 | `wicky-viagem` | 152 |
+| 1732-04-25 | `wicki` | 1799 |
+| 1732-04-25 | `wicki-viagem` | 152 |
 | 1733 | `embarque` | [Para a China] |
 | 1737 | `estadia` | Macau |
 | 1737 | `estadia (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |

@@ -61,8 +61,8 @@ Lucas Correa nasceu em Lisboa em 1612. Entrou na Companhia em 1628, no noviciado
 | 1628 | `jesuita-entrada (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1636 | `estadia` | Braga, Colégio — *obs:* Not in Dehergne, but in Lus. 44 II, 548. |
 | 1641-03-30 | `embarque` | ? |
-| 1641-03-30 | `wicky` | 898 |
-| 1641-03-30 | `wicky-viagem` | 76 |
+| 1641-03-30 | `wicki` | 898 |
+| 1641-03-30 | `wicki-viagem` | 76 |
 | 1648 | `estadia` | Macau (colégio) |
 | 1648 | `estadia (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1650-04-28 | `jesuita-votos` | 4V |

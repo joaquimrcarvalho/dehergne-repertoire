@@ -60,8 +60,8 @@ Paulo de Campos (Campoz) nasceu em Bobadela, bispado de Coimbra, e foi baptizado
 | 1721-07-07 | `nascimento (wikidata)` | [Q888363](https://www.wikidata.org/wiki/Q888363) |
 | 1737-05-02 | `jesuita-entrada` | ? |
 | 1746 | `embarque` | [Para o Japão] |
-| 1746 | `wicky` | 1917 |
-| 1746 | `wicky-viagem` | 165 |
+| 1746 | `wicki` | 1917 |
+| 1746 | `wicki-viagem` | 165 |
 | 1754-08-15 | `jesuita-votos` | 4V |
 | 1754-08-15 | `jesuita-votos-local` | Ké Diet, Tonquim |
 | 1769-11-01 | `morte` | Tonquim |

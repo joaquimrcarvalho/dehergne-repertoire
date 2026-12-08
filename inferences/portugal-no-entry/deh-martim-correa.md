@@ -70,8 +70,8 @@ N. Lisboa, 11 de Novembro de 1699. Entrou na Companhia a 15 de Agosto de 1720. E
 | 1699-11-11 | `nascimento (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1720-08-15 | `jesuita-entrada` | ? |
 | 1725 | `embarque` | [Para a China] |
-| 1725 | `wicky` | 1691 |
-| 1725 | `wicky-viagem` | 146 |
+| 1725 | `wicki` | 1691 |
+| 1725 | `wicki-viagem` | 146 |
 | 1726 | `chegada` | China |
 | 1726 | `chegada (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
 | 1732-08-03 | `jesuita-votos` | Coadjutor Espiritual |

@@ -61,8 +61,8 @@ Mateus Gago nasceu em 1590 em Serpa, diocese de Évora (Dehergne, doc 65, p. 142
 | 1608 | `jesuita-entrada` | Coimbra — *obs:* Dehergne omits place of entry |
 | 1608 | `jesuita-entrada (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
 | 1618-04 | `embarque` | S. Carlos |
-| 1618-04 | `wicky` | 649 |
-| 1618-04 | `wicky-viagem` | 57 |
+| 1618-04 | `wicki` | 649 |
+| 1618-04 | `wicki-viagem` | 57 |
 | 1626-04-23 | `jesuita-votos` | 4V |
 | 1626-04-23 | `jesuita-votos-local` | Rachol |
 | 1626-04-23 | `jesuita-votos-local (wikidata)` | [Q7279550](https://www.wikidata.org/wiki/Q7279550) |

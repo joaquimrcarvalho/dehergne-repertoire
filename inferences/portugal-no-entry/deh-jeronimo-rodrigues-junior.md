@@ -59,8 +59,8 @@ Jerónimo Rodrigues, júnior (Dehergne n.º 703a), português, natural de Montem
 | 1575 | `nascimento (wikidata)` | [Q538407](https://www.wikidata.org/wiki/Q538407) |
 | 1592 | `jesuita-entrada` | ? |
 | 1596-04-10 | `embarque` | Conceição |
-| 1596-04-10 | `wicky` | 354 |
-| 1596-04-10 | `wicky-viagem` | 39 |
+| 1596-04-10 | `wicki` | 354 |
+| 1596-04-10 | `wicki-viagem` | 39 |
 | 1597-07-20 | `chegada` | Macau |
 | 1597-07-20 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1604 | `jesuita-ordenacao-padre` | ? |

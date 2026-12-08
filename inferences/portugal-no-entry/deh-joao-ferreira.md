@@ -65,8 +65,8 @@ Nasceu no Funchal, ilha da Madeira, em 1597; estudava Retórica quando entrou na
             """ |
 | 1614 | `jesuita-entrada (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
 | 1618-04 | `embarque` | S. Carlos |
-| 1618-04 | `wicky` | 663 |
-| 1618-04 | `wicky-viagem` | 57 |
+| 1618-04 | `wicki` | 663 |
+| 1618-04 | `wicki-viagem` | 57 |
 
 ## 4. Verificação no arquivo pha
 

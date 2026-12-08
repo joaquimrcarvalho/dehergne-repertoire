@@ -77,8 +77,8 @@ Manuel de Viegas nasceu em Marvão (Morvam), diocese de Portalegre, a 2 de Julho
 | 1713-07-02 | `nascimento (wikidata)` | [Q988863](https://www.wikidata.org/wiki/Q988863) |
 | 1729-07-31 | `jesuita-entrada` | ? |
 | 1746 | `embarque` | ? |
-| 1746 | `wicky` | 1911 |
-| 1746 | `wicky-viagem` | 165 |
+| 1746 | `wicki` | 1911 |
+| 1746 | `wicki-viagem` | 165 |
 | 1746-08-15 | `jesuita-votos` | 4V |
 | 1746-08-15 | `jesuita-votos-local` | Lisboa (casa professa) |
 | 1746-08-15 | `jesuita-votos-local (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |

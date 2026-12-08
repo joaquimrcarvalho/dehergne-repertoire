@@ -59,8 +59,8 @@ _a completar com a notícia do Dehergne._
 | — | `nome` | Pedro de Mattos |
 | 1695 | `embarque` | [Para a China] |
 | 1695 | `jesuita-ordenacao-padre` | ? |
-| 1695 | `wicky` | 1348 |
-| 1695 | `wicky-viagem` | 118 |
+| 1695 | `wicki` | 1348 |
+| 1695 | `wicki-viagem` | 118 |
 
 ## 4. Verificação no arquivo pha
 

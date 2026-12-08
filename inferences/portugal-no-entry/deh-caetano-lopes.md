@@ -61,8 +61,8 @@ Caetano Lopes (Lopez), português de Lisboa (n. 2 de Julho de 1690), nome chinê
 | 1690-07-02 | `nascimento (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1707-02-17 | `jesuita-entrada` | ? |
 | 1716-03-14 | `embarque` | Sta. Ana |
-| 1716-03-14 | `wicky` | 1601 |
-| 1716-03-14 | `wicky-viagem` | 139 |
+| 1716-03-14 | `wicki` | 1601 |
+| 1716-03-14 | `wicki-viagem` | 139 |
 | 1716-08-31 | `chegada` | Macau |
 | 1716-08-31 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1717 | `estadia` | Cantão |
@@ -86,8 +86,8 @@ Caetano Lopes (Lopez), português de Lisboa (n. 2 de Julho de 1690), nome chinê
 | 1730-04-28 | `estadia (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1730-04-28 | `jesuita-cargo` | Procurador da província do Japão |
 | 1734-04-02 | `embarque` | [Para o Japão] |
-| 1734-04-02 | `wicky` | 1809a |
-| 1734-04-02 | `wicky-viagem` | 153 |
+| 1734-04-02 | `wicki` | 1809a |
+| 1734-04-02 | `wicki-viagem` | 153 |
 | 1735-05-17 | `morte` | Mangalore |
 | 1735-05-17 | `morte (wikidata)` | [Q127041](https://www.wikidata.org/wiki/Q127041) |
 

@@ -83,8 +83,8 @@ _a completar com a notícia do Dehergne._
 | 1745-11-03 | `jesuita-entrada` | ? |
 | 1754 | `embarque` | [Para a China] |
 | 1754 | `jesuita-ordenacao-padre` | ? |
-| 1754 | `wicky` | 2070 |
-| 1754 | `wicky-viagem` | 173 |
+| 1754 | `wicki` | 2070 |
+| 1754 | `wicki-viagem` | 173 |
 | 1755 | `chegada` | China |
 | 1755 | `chegada (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
 | 1759-12-16 | `jesuita-votos` | Coadjutor Espiritual |

@@ -59,8 +59,8 @@ António Dias (II), português, natural de Lavre, diocese de Évora (12 de Dezem
 | 1666-12-12 | `nascimento (wikidata)` | [Q1997904](https://www.wikidata.org/wiki/Q1997904) |
 | 1681-03-26 | `jesuita-entrada` | ? |
 | 1682-03-29 | `embarque` | Santiago |
-| 1682-03-29 | `wicky` | 1216 |
-| 1682-03-29 | `wicky-viagem` | 105 |
+| 1682-03-29 | `wicki` | 1216 |
+| 1682-03-29 | `wicki-viagem` | 105 |
 | 1690000 | `estadia` | Juthia, Sião |
 | 1690 | `estadia (wikidata)` | [Q203370](https://www.wikidata.org/wiki/Q203370) |
 | 1692-08-15 | `jesuita-votos` | 4V |

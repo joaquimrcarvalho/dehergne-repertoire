@@ -55,8 +55,8 @@ _a completar com a notícia do Dehergne._
 | — | `jesuita-estatuto` | Padre |
 | — | `nacionalidade` | Portugal |
 | 1751 | `embarque` | ? |
-| 1751 | `wicky` | 1998 |
-| 1751 | `wicky-viagem` | 170 |
+| 1751 | `wicki` | 1998 |
+| 1751 | `wicki-viagem` | 170 |
 | 1759 | `jesuita-tarefa` | Pede para ir para a China |
 
 ## 4. Verificação no arquivo pha

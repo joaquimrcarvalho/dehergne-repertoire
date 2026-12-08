@@ -59,8 +59,8 @@ _a completar com a notícia do Dehergne._
 | 1729-01-26 | `nascimento (wikidata)` | [Q1024471](https://www.wikidata.org/wiki/Q1024471) |
 | 1746-05-19 | `jesuita-entrada` | ? |
 | 1753 | `embarque` | [Para o Japão] |
-| 1753 | `wicky` | 2044 |
-| 1753 | `wicky-viagem` | 172 |
+| 1753 | `wicki` | 2044 |
+| 1753 | `wicki-viagem` | 172 |
 | 1758-03-16 | `estadia` | Macau |
 | 1758-03-16 | `estadia (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1758-03-16 | `jesuita-tarefa` | Presta juramento |

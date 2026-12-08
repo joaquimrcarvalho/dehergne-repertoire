@@ -60,8 +60,8 @@ João de Abreu nasceu em Elvas em 1635 («Elvensis»). Segundo Dehergne, entrou 
 | 1648 | `jesuita-entrada` | ? |
 | 1656-03-30 | `embarque` | Bom Jesus do Carmo |
 | 1656-03-30 | `jesuita-ordenacao-padre` | ? |
-| 1656-03-30 | `wicky` | 1014 |
-| 1656-03-30 | `wicky-viagem` | 88 |
+| 1656-03-30 | `wicki` | 1014 |
+| 1656-03-30 | `wicki-viagem` | 88 |
 | 1660 | `estadia` | Goa |
 | 1660 | `estadia (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |
 | 1663-06-24 | `morte` | Macau |

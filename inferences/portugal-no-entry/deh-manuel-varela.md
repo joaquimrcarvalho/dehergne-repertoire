@@ -56,8 +56,8 @@ _a completar com a notícia do Dehergne._
 | — | `nacionalidade` | Portugal |
 | — | `nome` | Manuel Varella |
 | 1716-03-14 | `embarque` | Sta. Ana |
-| 1716-03-14 | `wicky` | 1604 |
-| 1716-03-14 | `wicky-viagem` | 139 |
+| 1716-03-14 | `wicki` | 1604 |
+| 1716-03-14 | `wicki-viagem` | 139 |
 | 1716-08-31 | `chegada` | Macau |
 | 1716-08-31 | `chegada (wikidata)` | [Q14773](https://www.wikidata.org/wiki/Q14773) |
 | 1716-09-08 | `morte` | Macau |

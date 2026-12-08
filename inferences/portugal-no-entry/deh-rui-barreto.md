@@ -60,8 +60,8 @@ Natural de Mora, diocese de Évora, 1552. Entrou na Companhia a 28 de dezembro d
 | 1568-12-28 | `jesuita-entrada (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
 | 1579-04-04 | `embarque` | Chagas |
 | 1579-04-04 | `jesuita-ordenacao-padre` | ? |
-| 1579-04-04 | `wicky` | 206 |
-| 1579-04-04 | `wicky-viagem` | 26 |
+| 1579-04-04 | `wicki` | 206 |
+| 1579-04-04 | `wicki-viagem` | 26 |
 | 1587 | `jesuita-cargo` | Procurador nas Índias |
 | 1590-06 | `jesuita-votos` | Coadjutor Espiritual |
 | 1594 | `estadia` | Japão |

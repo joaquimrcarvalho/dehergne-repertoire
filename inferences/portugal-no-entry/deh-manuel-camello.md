@@ -57,8 +57,8 @@ Manuel Camello (Camelo), português, nasceu em 1683 em Penajóia, diocese de Lam
 | 1683 | `nascimento (wikidata)` | [Q64774](https://www.wikidata.org/wiki/Q64774) |
 | 1700 | `jesuita-entrada` | ? |
 | 1701 | `embarque` | [Para a China] |
-| 1701 | `wicky` | 1446 |
-| 1701 | `wicky-viagem` | 124 |
+| 1701 | `wicki` | 1446 |
+| 1701 | `wicki-viagem` | 124 |
 | 1716-12-13 | `jesuita-votos` | 4V |
 | 1716-12-13 | `jesuita-votos-local` | Tanna (colégio) |
 | 1716-12-13 | `jesuita-votos-local (wikidata)` | [Q207749](https://www.wikidata.org/wiki/Q207749) |

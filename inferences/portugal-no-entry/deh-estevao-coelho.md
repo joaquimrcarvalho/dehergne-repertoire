@@ -59,8 +59,8 @@ Estêvão Coelho nasceu em 1586 em Abrantes, diocese da Guarda (Dehergne, doc 65
 | 1586 | `nascimento (wikidata)` | [Q331191](https://www.wikidata.org/wiki/Q331191) |
 | 1604 | `jesuita-entrada` | ? |
 | 1609-03-23 | `embarque` | Nossa Senhora de Jesus |
-| 1609-03-23 | `wicky` | 564 |
-| 1609-03-23 | `wicky-viagem` | 50 |
+| 1609-03-23 | `wicki` | 564 |
+| 1609-03-23 | `wicki-viagem` | 50 |
 | 1610 | `chegada` | China |
 | 1610 | `chegada (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
 | 1616 | `partida` | Malaca |

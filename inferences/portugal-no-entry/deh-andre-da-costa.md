@@ -69,8 +69,8 @@ André da Costa nasceu em Braga em 1662. Entrou na Companhia em 1678/79 e fez o 
 | 1678 | `jesuita-entrada` | ? |
 | 1693 | `jesuita-ordenacao-padre` | ? |
 | 1694 | `embarque` | [Para a China] |
-| 1694 | `wicky` | 1334 |
-| 1694 | `wicky-viagem` | 117 |
+| 1694 | `wicki` | 1334 |
+| 1694 | `wicki-viagem` | 117 |
 | 1712-08-15 | `jesuita-votos` | 4V |
 | 1712-08-15 | `jesuita-votos-local` | Goa (noviciado de Choram) |
 | 1712-08-15 | `jesuita-votos-local (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |

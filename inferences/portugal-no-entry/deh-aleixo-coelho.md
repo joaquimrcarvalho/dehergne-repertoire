@@ -66,8 +66,8 @@ Aleixo Coelho (Coellius, Cuelho; em chinês Mou Ya-li / Kouo) nasceu em Viana do
 | 1667-08-15 | `jesuita-votos-local` | Funchal, ilha da Madeira |
 | 1667-08-15 | `jesuita-votos-local (wikidata)` | [Q25444](https://www.wikidata.org/wiki/Q25444) |
 | 1672-03-01 | `embarque` | ? |
-| 1672-03-01 | `wicky` | 1118 |
-| 1672-03-01 | `wicky-viagem` | 98 |
+| 1672-03-01 | `wicki` | 1118 |
+| 1672-03-01 | `wicki-viagem` | 98 |
 | 1675 | `chegada` | China |
 | 1675 | `chegada (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
 | 1681 | `estadia` | Angola |

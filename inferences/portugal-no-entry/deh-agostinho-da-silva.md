@@ -59,8 +59,8 @@ _a completar com a notícia do Dehergne._
 | 1740 | `jesuita-entrada` | ? |
 | 1748-07-15 | `morte` | ? |
 | 1749 | `embarque` | [Para a China] |
-| 1749 | `wicky` | 1972 |
-| 1749 | `wicky-viagem` | 168 |
+| 1749 | `wicki` | 1972 |
+| 1749 | `wicki-viagem` | 168 |
 
 ## 4. Verificação no arquivo pha
 

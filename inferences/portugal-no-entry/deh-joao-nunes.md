@@ -60,8 +60,8 @@ João Nunes (Nunez), português. Dehergne regista na notícia principal: nascido
 | 1613 | `nascimento (wikidata)` | [Q45815](https://www.wikidata.org/wiki/Q45815) |
 | 1632 | `jesuita-entrada` | ? |
 | 1640-03-26 | `embarque` | Nossa Senhora da Atalaia |
-| 1640-03-26 | `wicky` | 895 |
-| 1640-03-26 | `wicky-viagem` | 75 |
+| 1640-03-26 | `wicki` | 895 |
+| 1640-03-26 | `wicki-viagem` | 75 |
 | 1647 | `chegada` | Hainan |
 | 1647 | `chegada (wikidata)` | [Q42200](https://www.wikidata.org/wiki/Q42200) |
 | 1647-11-01 | `partida` | Tonquim |

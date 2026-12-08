@@ -67,8 +67,8 @@ Nasceu em Lisboa a 9 de Agosto de 1646. Entrou na Companhia a 17 de Dezembro de 
 | 1646-08-09 | `nascimento (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
 | 1661-12-17 | `jesuita-entrada` | ? |
 | 1677-04-19 | `embarque` | S. Pedro |
-| 1677-04-19 | `wicky` | 1178 |
-| 1677-04-19 | `wicky-viagem` | 102 |
+| 1677-04-19 | `wicki` | 1178 |
+| 1677-04-19 | `wicki-viagem` | 102 |
 | 1680-02 | `estadia` | China |
 | 1680-02 | `estadia (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
 | 1680-08-15 | `jesuita-votos` | 4V |

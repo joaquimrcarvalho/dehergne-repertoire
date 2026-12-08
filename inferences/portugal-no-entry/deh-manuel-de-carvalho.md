@@ -57,8 +57,8 @@ N. Porto de Mós, diocese de Leiria, 14 (ou 19) de Janeiro de 1710. Noviciado de
 | 1710-01-14 | `nascimento (wikidata)` | [Q1012710](https://www.wikidata.org/wiki/Q1012710) |
 | 1724-04-02 | `jesuita-entrada` | ? |
 | 1732-04-25 | `embarque` | [Para o Japão] |
-| 1732-04-25 | `wicky` | 1800 |
-| 1732-04-25 | `wicky-viagem` | 152 |
+| 1732-04-25 | `wicki` | 1800 |
+| 1732-04-25 | `wicki-viagem` | 152 |
 | 1736 | `estadia` | Tonquim |
 | 1736 | `estadia (wikidata)` | [Q622778](https://www.wikidata.org/wiki/Q622778) |
 | 1741-11-12 | `jesuita-votos` | Coadjutor Espiritual |

@@ -98,8 +98,8 @@ Feliciano Pacheco nasceu em Braga em 1622. Entrou na Companhia de Jesus em 1636 
 | 1636 | `jesuita-entrada` | Coimbra — *obs:* Dehergne omits place of entry |
 | 1636 | `jesuita-entrada (wikidata)` | [Q45412](https://www.wikidata.org/wiki/Q45412) |
 | 1643-03-30 | `embarque` | ? |
-| 1643-03-30 | `wicky` | 914 |
-| 1643-03-30 | `wicky-viagem` | 77 |
+| 1643-03-30 | `wicki` | 914 |
+| 1643-03-30 | `wicki-viagem` | 77 |
 | 1644 | `estadia` | Índia |
 | 1644 | `estadia (wikidata)` | [Q668](https://www.wikidata.org/wiki/Q668) |
 | 1647 | `estadia` | Goa (colégio de S. Paulo o Novo) |

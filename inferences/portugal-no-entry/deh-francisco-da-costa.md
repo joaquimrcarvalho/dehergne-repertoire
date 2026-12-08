@@ -58,8 +58,8 @@ Francisco da Costa, português, nome chinês Fang, nasceu em Braga a 22 de Abril
 | 1691-04-22 | `nascimento (wikidata)` | [Q83247](https://www.wikidata.org/wiki/Q83247) |
 | 1707-02-09 | `jesuita-entrada` | ? |
 | 1714-04-12 | `embarque` | ? |
-| 1714-04-12 | `wicky` | 1585 |
-| 1714-04-12 | `wicky-viagem` | 137 |
+| 1714-04-12 | `wicki` | 1585 |
+| 1714-04-12 | `wicki-viagem` | 137 |
 | 1717 | `chegada` | ? |
 | 1717 | `estadia` | Cantão |
 | 1717 | `estadia` | Cochinchina |

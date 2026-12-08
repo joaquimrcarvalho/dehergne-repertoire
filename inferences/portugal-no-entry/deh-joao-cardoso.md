@@ -77,8 +77,8 @@ João Cardoso nasceu em 1619 em Setúbal («Transtaganus Setoboligensis»). Dehe
 | 1649-04-15 | `embarque` | ? |
 | 1649-04-15 | `estadia` | Lisboa — *obs:* ver entrada de António Francisco Cardim |
 | 1649-04-15 | `estadia (wikidata)` | [Q597](https://www.wikidata.org/wiki/Q597) |
-| 1649-04-15 | `wicky` | 957 |
-| 1649-04-15 | `wicky-viagem` | 82 |
+| 1649-04-15 | `wicki` | 957 |
+| 1649-04-15 | `wicki-viagem` | 82 |
 | 1655-04-13 | `jesuita-votos` | 4V |
 | 1655-04-13 | `jesuita-votos-local` | Goa |
 | 1655-04-13 | `jesuita-votos-local (wikidata)` | [Q1171](https://www.wikidata.org/wiki/Q1171) |

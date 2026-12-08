@@ -8,7 +8,7 @@ entry_place: Coimbra (Noviciado de Coimbra)
 entry_date: 1736-05-19
 confidence: alta
 source: "[[0 Portugal no entry]]"
-created: 2026-11-12
+created: 2026-12-08
 tags: [dehergne, jesuita-entrada, portugal, china]
 ---
 
@@ -61,8 +61,8 @@ _a completar com a notícia do Dehergne._
 | 1720-07-20 | `nascimento (wikidata)` | [Q83247](https://www.wikidata.org/wiki/Q83247) |
 | 1736-05-19 | `jesuita-entrada` | ? |
 | 1748 | `embarque` | [Para a China] |
-| 1748 | `wicky` | 1941 |
-| 1748 | `wicky-viagem` | 167 |
+| 1748 | `wicki` | 1941 |
+| 1748 | `wicki-viagem` | 167 |
 | 1754 | `estadia` | China central |
 | 1754 | `estadia (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
 | 1757 | `estadia` | Hou-nan |
@@ -92,7 +92,7 @@ O registo dos entrantes da província (BNP, Pombalina 231, f. 136r) regista-o no
 
 - [[0 Portugal no entry]]
 - [[Portugal no entry - sem lugar na BD]]
-- **doc 65** — Dehergne, Joseph. Répertoire des Jésuites de Chine de 1552 à 1800. vol. 37. (Roma : Paris: Institutum historicum ; Letouzey & Ané, 1973). (fetched-from-zotero-unverified (Zotero item 6SXPRBXS; title read on the book's own title page — « de 1552 à 1800 » — and the edition confirmed against AHSI 43 (1974) n. 353. NOTE: this document's file name says «de 1542 à 1800»; the printed title is 1552))
+- **doc 65** — Dehergne, Joseph. Répertoire des Jésuites de Chine de 1552 à 1800. vol. 37. (Roma : Paris: Institutum historicum ; Letouzey & Ané, 1973). (human-confirmed (owner, 2026-11-29; Zotero item 6SXPRBXS; title read on the book's own title page — « de 1552 à 1800 » — and the edition confirmed against AHSI 43 (1974) n. 353. The PDF file name still says «de 1542 à 1800»; the bibliographic title is 1552))
 
 ---
 

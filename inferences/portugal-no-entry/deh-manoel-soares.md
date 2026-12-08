@@ -62,8 +62,8 @@ Manoel Soares nasceu em 1614 na Póvoa, diocese de Portalegre (Dehergne). Entrou
 | 1614 | `nascimento` | Pouva, diocese de Portalegre |
 | 1630 | `jesuita-entrada` | ? |
 | 1655-03-23 | `embarque` | Capitaina |
-| 1655-03-23 | `wicky` | 983 |
-| 1655-03-23 | `wicky-viagem` | 87 |
+| 1655-03-23 | `wicki` | 983 |
+| 1655-03-23 | `wicki-viagem` | 87 |
 | 1665 | `chegada` | Sião |
 | 1665 | `chegada (wikidata)` | [Q869](https://www.wikidata.org/wiki/Q869) |
 | 1685 | `estadia` | Sião |

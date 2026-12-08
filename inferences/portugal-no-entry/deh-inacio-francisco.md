@@ -69,8 +69,8 @@ _a completar com a notícia do Dehergne._
 | 1752 | `chegada` | China |
 | 1752 | `chegada (wikidata)` | [Q148](https://www.wikidata.org/wiki/Q148) |
 | 1752 | `embarque` | [Para a China] |
-| 1752 | `wicky` | 2021 |
-| 1752 | `wicky-viagem` | 171 |
+| 1752 | `wicki` | 2021 |
+| 1752 | `wicki-viagem` | 171 |
 | 1753 | `chegada` | Pequim |
 | 1753 | `chegada (wikidata)` | [Q956](https://www.wikidata.org/wiki/Q956) |
 | 1767-11-04 | `jesuita-votos` | coadjutor espiritual — *obs:* """
